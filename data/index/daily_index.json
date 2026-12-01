@@ -1,7 +1,969 @@
 {
-  "updated_at": "2026-12-01T10:57:12.702949+00:00",
-  "count": 166,
+  "updated_at": "2026-12-01T16:15:51.669804+00:00",
+  "count": 167,
   "briefs": [
+    {
+      "date": "2026-12-02",
+      "title_zh": "AI 新闻简报 · 2026-12-02",
+      "title_en": "English AI News Brief · 2026-12-02",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 138 条，入选 14 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 138 previously displayed items excluded, and 14 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 138,
+      "selected_count": 14,
+      "categories": [
+        "company-industry",
+        "funding-startups",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "funding-startups": "投资与创业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has a release or product update that may affect model capability, developer tooling or AI adoption.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "8ce253a3f85c",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "extracted_excerpt": "A Blog post by Ai2 on Hugging Face",
+          "extracted_text_for_analysis": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge. In other agentic tasks such as coding, automatically synthesizing environments has made it possible to scale agent training. We wanted to bring that approach to deep research, so we developed DR-Anything, which lets researchers automatically generate diverse search tasks and simulated search environments they fully own. Starting with a document collection and a small set of seed questions, DR-Anything builds a local search environment complete with training questions and grading criteria. By moving search offline during training, the framework makes it practical to train agents on more demanding research tasks without incurring costs for web search. It also gives researchers full control over the training environment, as opposed to outsourcing to third-party APIs, enabling principled research on not just taking an environment as given, but designing better training environments to shape the agent. In our experiments, as few as 100 questions were enough to improve an agent’s performance in a new deep research task. Training in these simulated environments transfers to searching on the live web with no observed sim-to-real gap. DR-Tulu2-4B outperforms the strongest open DR baseline, Tongyi DeepResearch with a page summarizer, by 9.7 points on average across ten benchmarks spanning general web, financial, and scientific research. It also outperforms a DR agent built with the much larger Nemotron 3 Super 120B-A12B by more than 8 points on average. We’re releasing the DR Tulu 2 model weights, methodology, DR-Anything training infrastructure, and simulated environments so researchers and developers can reproduce our training, examine the data, and build environments of their own. DR agents answer questions through repeated rounds of searching, reading, and synthesizing information. Most open DR agents, including our original DR Tulu, learn through RL, practicing research tasks and earning rewards based on the quality of their answers. During training, these agents typically search the live web through commercial APIs. A single attempt at a research task often involves more than 100 searches. The costs quickly add up: a single training run can generate roughly 10 million search queries. For our original DR Tulu, search API fees alone came to around $5,000 per training run. DR-Anything instead collects target web pages ahead of time and serves them locally during training, eliminating recurring search API fees and exposure to third-party rate limits and outages. In our experiments, search API costs were $17.52 in simulation compared with $4,548 on the live web, and rollouts waited an average of 0.8 seconds on search rather than 186 seconds, making long-horizon RL feasible. Training updates per hour at different rollout GPU counts. The live-web line models a 300-requests-per-second API limit. Running search environments locally also gives us the flexibility to train on longer, more complex research tasks. While prior open DR agents train with context windows of 16,000 to 64,000 tokens and, in some cases, as few as 10 tool calls per attempt, we trained DR-Tulu2-4B with a 128,000-token context window and up to 150 tool calls per attempt. This gives the agent more room to explore sources, refine its searches, and follow complex trails of evidence. DR-Anything starts with a document collection and a set of seeds, such as names, facts, or documents users have clicked on. From these inputs, the framework builds three components: Training questions and grading criteria. For each seed, a pretrained DR agent searches the collection for related facts and supporting documents. Drawing on this evidence, it generates a training question and either a reference answer for short questions or a grading rubric for longer research reports. A web-like document collection. Training on supporting documents alone would give agents an unrealistically clean search environment. To better reflect the live web, DR-Anything generates potential search queries for each question, retrieves the top 10 web results for each query, and adds those pages to the collection before training begins. A search engine. Our environments use BM25, a deliberately weaker, more efficient retriever, which enables us to scale the size of the environment. In fact, we find that training on such a weaker retriever incentivizes stronger information-seeking ability from the agent, compared to a stronger retriever that makes evidence readily available. For example, starting from the seed “physiological parameters of capybara,” a DR agent searched a collection of scientific papers 35 times and read 17 pages, gathering 75 facts from 50 documents. From those facts, it wrote a question asking whether the greater mass of capybaras in human-modified landscapes can be classified as a nutritional advantage, along with 20 rubric items for grading answers. DR-Anything then simulated 11 queries an agent might run for that question and added 73 mined web pages to the collection. A real example from construction of the Science environment. The same process builds the General Web and Finance environments from their respective documents and seeds. Using DR-Anything, we built three search environments, each designed to develop a different set of research skills: General Web, for connecting evidence across multiple sources; Finance, for finding information in lengthy financial documents;",
+          "title_zh": "Hugging Face 发布AI 代理工程与工具调用能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+              "source_url": "https://huggingface.co/blog/allenai/dr-tulu2"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has a release or product update that may affect model capability, developer tooling or AI adoption.",
+              "source_url": "https://huggingface.co/blog/allenai/dr-tulu2"
+            }
+          ],
+          "slug": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-sim-8ce253a3",
+          "localized_url": "/zh/items/2026-12-02/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-sim-8ce253a3/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "published_at": "Tue, 01 Dec 2026 15:50:26 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9481c9bad7bc",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "extracted_excerpt": "A Blog post by IBM Research on Hugging Face",
+          "extracted_text_for_analysis": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter. An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forgiving of a weak harness. Open-weight models in the 100B range often cannot, and many enterprises must use open-weight models for cost, privacy or on-premises deployment. We wanted to know how much of the gap a harness can close when the model stays the same. VAKRA gave us a way to measure it. VAKRA scores enterprise agents on four capabilities: business intelligence (BI) APIs, Tool Selection tasks, multihop tasks, and multihop tasks across many sources under policy. To keep the comparison fair, we compare CUGA with a reference agent that uses the same model: a LangGraph ReAct agent on GPT-OSS-120B. Our first run used CUGA as it was, with no change. On a sample of tasks, CUGA solved 12% of the Tool Selection tasks and 19% of the multihop tasks. The reference agent solved 50.5% and 25.1%. Each failure that we examined pointed to the harness, not to the model. A model cannot select from hundreds of tools that look almost the same. VAKRA gives the agent a large catalog of APIs, and many of them have similar names and schemas. When all of them go into the prompt, the model selects the wrong tool or makes up arguments. Tool selection needs its own step before the model sees the catalog. Code-first execution commits to a full chain of tool calls before it sees one result. By default, CUGA writes a short Python script that calls several tools in sequence. That works when the steps are independent. In a multihop task, each step needs the output of the step before it, so a script that the model writes in advance often uses wrong values. These tasks need the agent to look at each result before it takes the next step. Here is a real task from the VAKRA training set: \"In the nation where Harvard University is located, what is the percentage of female university students in 2016?\" The task requires two sequential tools: one identifies the university's country, and the other retrieves the percentage for that country and year. In code-first mode, CUGA called both tools without inspecting the intermediate result. The first returned {\"country_name\": \"United States of America\"}, but CUGA passed the entire record to the second tool instead of extracting the country name. The lookup failed. The answer must come from data that the model actually saw. Some runs found the correct data and then gave an answer in the wrong format, or an answer that the data did not support. When a run failed in the middle, the agent sometimes returned nothing that could be scored. Each lesson became a setting that any CUGA deployment can use. 1. Native function calling. This is a second execution mode, next to code-first execution. The agent makes one real tool call, examines the result, and then selects the next call. Use it for tasks that are a conversation with an API. This mode broke the ceiling on multihop tasks. 2. A configurable shortlister. The shortlister reduces the tool catalog to a small set of candidate tools before the model selects one. The strategy that it uses is now a setting for each deployment. You can choose one of three built-in strategies, or plug in your own: llm, where the model picks the tools (the default); embedding, a fast similarity search that needs no model call; and hybrid, where the similarity search shortens the list and then the model picks. 3. A final-answer pipeline. One controlled step produces the answer: a strict output format, deterministic cleanup, and retry gates. The agent gives an answer that you can score, also when the run fails before it finishes. # The CUGA settings for the three configuration points: # # cuga-agent: src/cuga/settings.toml [advanced_features] cuga_lite_execution_mode = \"function_calling\" # default: \"codeact\" (code-first) cuga_lite_step_discipline = \"one_tool_per_step\" # default: \"off\" [shortlister] strategy = \"embedding\" # default: \"llm\"; also \"hybrid\", or your own class top_k = 128 # how many tools the similarity search keeps [final_answer] instructions = \"Answer with the value only.\" # how the model should write the answer function = \"my_package.clean_answer\" # your function that cleans the answer text Which change helped most? We estimate about 45% of the gain from function calling, 30% from the shortlister, 20% from the final-answer pipeline, and 5% from smaller changes. CUGA is a harness for enterprise automation, where an agent does work across business systems. VAKRA is useful to us because its tasks have the same shape as that work. Each configuration point maps to a problem that enterprise teams have: Capability 4 is the closest to real enterprise work: many sources, many steps, and a policy to obey. It is also the capability where CUGA on GPT-OSS-120B scores higher than GPT-5.5 with a ReAct agent, 33.4% against 28.8%. All scores on capability 4 are low, so this capability is not solved. As each fix is a setting, an enterprise team does not have to write a new harness for each workflow. A team can select code-first execution for independent steps and function calling for a chain of dependent steps, in the same deployment. These are the final results on the VAKRA test set. CUGA and the reference agent both use GPT-OSS-120B. * The first-run scores for capabilities 1 and 4 are estimates. Relative to the LangGraph ReAct reference agent, the largest gains are on multihop tasks (+24.9 percentage points), followed by Tool Selection (+17.5 points) and multihop under policy (+14.7 points). On BI APIs, the gain is the smallest (+5.3 points). Figure 1. VAKRA task success by capability. Hatched bars are estimates. The results come from one benchmark and one model, and they have limits. A frontier model still does better on most capabilities. GPT-5.5 with a ReAct agent scores 50.3%, 72.2% and 54.7% on capabilities 1 to 3. CUGA on GPT-OSS-120B scores higher only on capability 4, with 33.4% against 28.8%. A better harness made the gap to the frontier model smaller on an open-weight model. It did not remove the gap. Some numbers are estimates. The first-run scores for capabilities 1 and 4 are estimates, so the gain on those two is approximate. The split of the gain between the three configuration points is also an estimate, because we did not test each one alone.",
+          "title_zh": "Hugging Face 推进AI 代理工程与工具调用能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+            }
+          ],
+          "slug": "harness-engineering-through-configuration-what-vakra-taught-cuga-9481c9ba",
+          "localized_url": "/zh/items/2026-12-02/harness-engineering-through-configuration-what-vakra-taught-cuga-9481c9ba/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Be brief. Be brilliant. Be gone.",
+          "title_original": "Be brief. Be brilliant. Be gone.",
+          "title_en": "Be brief. Be brilliant. Be gone.",
+          "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "How to communicate effectively to executives in high-stakes situations",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "published_at": "Tue, 01 Dec 2026 14:03:50 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "efd89cc73906",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Be brief. Be brilliant. Be gone.",
+              "source_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone"
+            },
+            {
+              "label": "公开摘要",
+              "text": "How to communicate effectively to executives in high-stakes situations",
+              "source_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone"
+            }
+          ],
+          "slug": "be-brief-be-brilliant-be-gone-efd89cc7",
+          "localized_url": "/zh/items/2026-12-02/be-brief-be-brilliant-be-gone-efd89cc7/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "title_original": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "title_en": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "published_at": "Mon, 30 Nov 2026 16:02:00 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "43488b28ee37",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+              "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+              "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+            }
+          ],
+          "slug": "how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use-43488b28",
+          "localized_url": "/zh/items/2026-12-02/how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use-43488b28/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+          "title_original": "How Canva Competes in the AI Era: Models, Evals & MCP",
+          "title_en": "How Canva Competes in the AI Era: Models, Evals & MCP",
+          "summary_zh": "Latent Space 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/canva/",
+          "published_at": "Mon, 30 Nov 2026 15:00:00 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d5107bd9e726",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Latent Space 讨论模型评测与研究方法",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Latent Space，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How Canva Competes in the AI Era: Models, Evals & MCP",
+              "source_url": "https://latent.space/p/canva/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+              "source_url": "https://latent.space/p/canva/"
+            }
+          ],
+          "slug": "how-canva-competes-in-the-ai-era-models-evals-mcp-b146203d",
+          "localized_url": "/zh/items/2026-12-02/how-canva-competes-in-the-ai-era-models-evals-mcp-b146203d/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "title_original": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "title_en": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "summary_zh": "Claude 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "published_at": "Mon, 30 Nov 2026 13:04:13 GMT",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d4370e14114e",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Claude 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Claude，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+              "source_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+              "source_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+            }
+          ],
+          "slug": "my-ai-video-stack-5-workflows-with-gemini-4-neon-and-claude-opus-5-5-d4370e14",
+          "localized_url": "/zh/items/2026-12-02/my-ai-video-stack-5-workflows-with-gemini-4-neon-and-claude-opus-5-5-d4370e14/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Bring your own backend for Vercel Board",
+          "title_original": "Bring your own backend for Vercel Board",
+          "title_en": "Bring your own backend for Vercel Board",
+          "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+          "published_at": "2026-11-30T21:03:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "188223b23386",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Bring your own backend for Vercel Board",
+          "extracted_excerpt": "The Vercel Board SDK and CLI can now plug into a backend you bring. Postgres is the first backend that ships with the SDK, in @vercel/board 0.57.0.",
+          "extracted_text_for_analysis": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API route with postgres(). It requires a blob store for files. vercelBlob() keeps files in a private Vercel Blob store, up to 100 MB each. vercelQueues() runs the board's timers, like scheduled messages, on Vercel Queues. import { board } from \"@vercel/board\";import { postgres } from \"@vercel/board/backend-postgres\";import { vercelBlob } from \"@vercel/board/backend-postgres/blob-vercel\";import { vercelQueues } from \"@vercel/board/backend-postgres/scheduler-vercel\"; export const scheduler = vercelQueues({ topic: \"board\" });export const team = board({ backend: postgres({ blob: vercelBlob(), scheduler }) });export const GET = team.fetch, POST = team.fetch; Mounting a board on Postgres, Vercel Blob, and Vercel Queues Mount the scheduler in a route of its own, and trigger it from the queue topic: export { scheduler as POST } from \"@/app/api/board/[[...path]]/route\"; Mounting the scheduler { \"functions\": { \"app/api/board-scheduler/route.ts\": { \"experimentalTriggers\": [{ \"type\": \"queue/v2beta\", \"topic\": \"board\", \"retryAfterSeconds\": 30 }] } }} Triggering the scheduler from Vercel Queues Install pg, @vercel/blob, and @vercel/queue beside it. postgres() reads DATABASE_URL or POSTGRES_URL, or takes a connectionString or pg pool you pass in. Apply the schema that ships with the package before your first deploy, and use the provider's pooled connection URL, since each instance opens a pool of up to 10 connections. Callers authenticate with OIDC by default. On Vercel, your team's people and the project's own deployments get in, and grants let in other projects and GitHub Actions workflows. Pass authenticate to verify callers your own way, and set url when the board runs outside Vercel. Point vercel board at your route with --url. Update to @vercel/board@0.57.0 or later to use the Postgres backend. Learn more in the Postgres docs.",
+          "title_zh": "Vercel 推进开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            },
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Bring your own backend for Vercel Board",
+              "source_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+            },
+            {
+              "label": "公开摘要",
+              "text": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships",
+              "source_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+            }
+          ],
+          "slug": "bring-your-own-backend-for-vercel-board-188223b2",
+          "localized_url": "/zh/items/2026-12-02/bring-your-own-backend-for-vercel-board-188223b2/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "title_original": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "title_en": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+          "published_at": "2026-11-30T05:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "61b579f136d3",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "extracted_excerpt": "Agents can now investigate firewall traffic and manage OWASP, Bot Protection, and AI Bots rulesets with the Vercel CLI.",
+          "extracted_text_for_analysis": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Copy link to headingInvestigate traffic From a project directory linked with vercel link, run: vercel firewall statusvercel firewall traffic listvercel firewall alerts listvercel firewall bot-management Inspect Firewall configuration and recent activity. Each command supports --json for structured output. Why did denied requests spike on my project in the last hour? Copy link to headingConfigure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project. Turn on AI Bots for this project in log mode so I can review what it would block. Changes are staged as drafts. Review them with vercel firewall diff; vercel firewall publish makes them live only after you approve them. Copy link to headingGet started Update to the latest Vercel CLI and install the Vercel Firewall skill for your coding agent: vercel upgradenpx skills add vercel/vercel-plugin --skill vercel-firewall Update the CLI and install the Vercel Firewall skill. Learn more in the Vercel Firewall CLI reference.",
+          "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Agents can now investigate and manage Vercel Firewall from the CLI",
+              "source_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+            },
+            {
+              "label": "公开摘要",
+              "text": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each",
+              "source_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+            }
+          ],
+          "slug": "agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli-61b579f1",
+          "localized_url": "/zh/items/2026-12-02/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli-61b579f1/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Stream a Vercel Sandbox desktop to your browser",
+          "title_original": "Stream a Vercel Sandbox desktop to your browser",
+          "title_en": "Stream a Vercel Sandbox desktop to your browser",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+          "published_at": "2026-11-30T05:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "277deaee0d59",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Stream a Vercel Sandbox desktop to your browser",
+              "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser"
+            },
+            {
+              "label": "公开摘要",
+              "text": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a",
+              "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser"
+            }
+          ],
+          "slug": "stream-a-vercel-sandbox-desktop-to-your-browser-277deaee",
+          "localized_url": "/zh/items/2026-12-02/stream-a-vercel-sandbox-desktop-to-your-browser-277deaee/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Connect adds a managed AWS connector",
+          "title_original": "Vercel Connect adds a managed AWS connector",
+          "title_en": "Vercel Connect adds a managed AWS connector",
+          "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d103f00c5a5c",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Connect adds a managed AWS connector",
+              "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime,",
+              "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector"
+            }
+          ],
+          "slug": "vercel-connect-adds-a-managed-aws-connector-d103f00c",
+          "localized_url": "/zh/items/2026-12-02/vercel-connect-adds-a-managed-aws-connector-d103f00c/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Sandbox adds session lifecycle webhooks",
+          "title_original": "Vercel Sandbox adds session lifecycle webhooks",
+          "title_en": "Vercel Sandbox adds session lifecycle webhooks",
+          "summary_zh": "Vercel 释放了AI 代理工程与工具调用能力，说明资本仍在寻找可落地的模型、工具链和基础设施机会。",
+          "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "funding-startups",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9cca5721f0cb",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 获得AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“投资与创业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "资本信号会影响人才、算力和生态资源流向，但仍需结合产品留存、客户付费和基础设施成本判断。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Sandbox adds session lifecycle webhooks",
+              "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger",
+              "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+            }
+          ],
+          "slug": "vercel-sandbox-adds-session-lifecycle-webhooks-9cca5721",
+          "localized_url": "/zh/items/2026-12-02/vercel-sandbox-adds-session-lifecycle-webhooks-9cca5721/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Step 5 now available on AI Gateway",
+          "title_original": "Step 5 now available on AI Gateway",
+          "title_en": "Step 5 now available on AI Gateway",
+          "summary_zh": "Vercel AI 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "fdab0ec34597",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 发布AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Step 5 now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your",
+              "source_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "step-5-now-available-on-ai-gateway-fdab0ec3",
+          "localized_url": "/zh/items/2026-12-02/step-5-now-available-on-ai-gateway-fdab0ec3/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Centralized firewall management now in public beta",
+          "title_original": "Centralized firewall management now in public beta",
+          "title_en": "Centralized firewall management now in public beta",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project.",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "3396c2fd2501",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Centralized firewall management now in public beta",
+              "source_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared",
+              "source_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta"
+            }
+          ],
+          "slug": "centralized-firewall-management-now-in-public-beta-3396c2fd",
+          "localized_url": "/zh/items/2026-12-02/centralized-firewall-management-now-in-public-beta-3396c2fd/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "title_original": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "title_en": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "summary_zh": "Microsoft 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used",
+          "source_name": "Microsoft Research Podcast",
+          "source_url": "https://www.microsoft.com/en-us/research/podcast/",
+          "original_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+          "published_at": "Mon, 30 Nov 2026 17:00:54 +0000",
+          "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "The Information"
+          ],
+          "tags": [
+            "research",
+            "podcast",
+            "microsoft"
+          ],
+          "importance_score": 22.0,
+          "freshness_score": 72.0,
+          "credibility_score": 76.0,
+          "duplicate_group_id": "b9352a732319",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Microsoft 讨论模型评测与研究方法",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Microsoft，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：research、podcast、microsoft。",
+            "涉及公司或机构：The Information。"
+          ],
+          "background_zh": "这条内容来自 Microsoft Research Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+              "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers",
+              "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+            }
+          ],
+          "slug": "forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn-83a0658b",
+          "localized_url": "/zh/items/2026-12-02/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn-83a0658b/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-01",
       "title_zh": "AI 新闻简报 · 2026-12-01",

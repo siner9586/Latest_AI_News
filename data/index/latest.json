@@ -1,827 +1,37 @@
 {
-  "date": "2026-12-01",
-  "title_zh": "AI 新闻简报 · 2026-12-01",
-  "title_en": "English AI News Brief · 2026-12-01",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 115 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 115 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2026-12-02",
+  "title_zh": "AI 新闻简报 · 2026-12-02",
+  "title_en": "English AI News Brief · 2026-12-02",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 138 条，入选 14 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 138 previously displayed items excluded, and 14 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 115,
-  "selected_count": 18,
+  "skipped_history_count": 138,
+  "selected_count": 14,
   "categories": [
+    "company-industry",
+    "funding-startups",
     "models-products",
     "podcasts-interviews"
   ],
   "category_labels_zh": {
+    "company-industry": "公司与产业",
+    "funding-startups": "投资与创业",
     "models-products": "模型与产品",
     "podcasts-interviews": "访谈与播客"
   },
   "items": [
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "title_original": "State of Open Source on Hugging Face: Fall 2026",
-      "title_en": "State of Open Source on Hugging Face: Fall 2026",
-      "summary_zh": "Hugging Face 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published_at": "Mon, 30 Nov 2026 22:15:02 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "Hugging Face"
-      ],
-      "tags": [
-        "open-source",
-        "models",
-        "developer"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "e093bb0035b6",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "State of Open Source on Hugging Face: Fall 2026",
-      "extracted_excerpt": "A Blog post by Hugging Face on Hugging Face",
-      "extracted_text_for_analysis": "This post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required increased frequency; this post builds on earlier analyses conducted in Summer 2026, Spring 2026, and in 2025. We share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform. Open models are now being embraced at record speed: Qwen's Qwen3.8-27B earned more than 13,000 Hugging Face likes in its first month — the fastest uptake of any model release ever — passing 18,000 within three months. The majority of the most-liked open models now come from labs based in China: Qwen, Kimi, DeepSeek. Open models overall now trail the proprietary frontier by only a few months at roughly a tenth of the cost. The Western open frontier launched a slew of community favorites this fall: Thinking Machines, Mistral, Meta, NVIDIA, and Reflection accumulated likes quickly. Sovereignty and open source became default partners, with flagship releases from Mistral in France, Apertus in Switzerland, and South Korea’s champions. And the open wave is spreading beyond chatbots: both robotics datasets and evaluations datasets on Hugging Face grew fifteen-fold in a year. The community and repositories are growing faster than ever. The Hub now hosts over three million public models, one million datasets, and one and half million spaces, with estimated repository growth this year being approximately two million repositories in ten months. Open models are competing with leading proprietary systems across coding and tool use, while putting substantial pressure on the price of capable AI. AI World's Composite Leaderboard places leading open releases roughly two to five months behind proprietary models reaching comparable scores, depending on the benchmark. Meanwhile, open models offer competitive capabilities at substantially lower token prices. GLM-5.2, for example, overtook Claude Fable 5 on Design Arena’s single-turn HTML web design evaluation, with listed output-token prices of $4.40 per million versus $50, essentially being a tenth in terms of the cost. The frontier is advancing in affordability as well as capability, making more applications viable within the same budget. Open models have firmly established themselves at or near-frontier in coding and agentic evaluations. In Moonshot’s published evaluation of Kimi K3, the model scores 93.5% on GPQA Diamond, matching GPT-5.5 and approaching GPT-5.6 Sol’s 94.1%. On Terminal-Bench 2.1, it reaches 88.3%, alongside Claude Fable 5 at 88.0% and GPT-5.6 Sol at 88.8%, although these developer-reported terminal results use different harnesses. Independent software engineering evaluations show similar competitiveness: on DeepSWE’s September leaderboard, which uses the same mini-swe-agent harness across models, GLM-5.3 and Kimi K3 both resolve 69% of tasks, compared with Fable 5’s 70% and the leaders’ 74%. Here, the cost advantage also holds at the task level: GLM-5.3 averages $3.99 per task against Fable 5’s $13.41, roughly 70% less for a one-percentage-point difference in completion rate. Catch-up remains uneven, particularly in scientific research. The October release of Artificial Analysis’s Intelligence Index v5 introduced Terminal-Bench-Science and a harder subset of the CritPt physics benchmark, together accounting for a quarter of the index. At launch, the strongest models with released weights, DeepSeek V4.1 Flash 1017 and GLM-5.3, scored 32 overall against Claude Opus 5.5’s 58. On Terminal-Bench-Science, which tests agents on 70 scientific research workflows, DeepSeek V4.1 Flash 1017 led models with downloadable weights at 13%, compared with GPT-6 Astra’s 63%; most tested open models scored below 10%. We expect this gap to narrow however: on domain specific benchmarks such as BioMysteryBench, Kimi K3.1 scores 80.6% compared to Claude Opus 5.5’s 89.3%, and open techniques such as midtraining with scientific data or domain specific harnesses are rapidly narrowing the gap while maintaining scientific openness. In May 2026, Hugging Face surpassed 1.1 million datasets, reflecting the critical importance of shareable data to keep growing AI capabilities in the open. Dataset uploading remains highly decentralized, with 81% of datasets coming from individual users and 19% from organizations. While organizations account for just a small fraction of dataset uploads, they are responsible for half of the Hub’s 3.8 billion all-time downloads, which nearly tripled between February 2025 and September 2026. One of the most notable shifts is the explosion of robotics datasets. Robotics went from ranking 40th of about 50 model tasks in 2022 to 2nd in 2026, with robotics datasets — uploaded by thousands of people recording their own robots — now outnumbering every other task category apart from text generation. The most popular modalities on the Hub range from text, image, audio and video to tabular, time-series, 3D, document and geospatial data. Text remains the largest category, with 63,199 new datasets tagged between August and October, followed by tabular (48,633) and video (22,728). Interestingly, the fastest growing modality is geospatial, with these datasets increasing almost 19-fold year over year. This trend suggests an expanding interest in making real-world geographic and environmental data available for AI development. Model popularity has scaled with growth in general interest in open models. We examine a combination of metrics, including downloads, derivatives, and likes, for top models. Open model popularity combined with increasing numbers of builders is skyrocketing numbers of likes on newly released models in record speed. Geographically, in 2026 the most liked models quickly became majority models developed in China. U.S. models fluctuated in and out of top popularity. Black Forest Lab’s Flux-1 remains highly liked, with new Flux variants and announcements boosting the original repository’s engagement. The speed by which builders are engaging with new models is unprecedented; the now-most-liked model on Hugging Face, Qwen 3.8 27B, released in August 2026, reached almost 19k likes in less than three months. Similarly, Kimi K3, released in July 2026, saw vertical growth in the first month of release. Comparatively, prior to these 2026 releases, engagement steadily climbed then plateaued. Qwen remains the most popular model for builders to create derivatives on top of, with now over 170k derivatives. Open weight models are highly relied upon for conducting research, particularly in top publication venues. At the last NeurIPS, ICLR, and ICML, more published papers named open weight models than closed and three times the publications leverage open only rather than closed only. Of the most popular open harnesses, OpenClaw, Hermes, and opencode remain the most starred on GitHub. Open",
-      "title_zh": "Hugging Face 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。",
-        "涉及公司或机构：Hugging Face。"
-      ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [
-        {
-          "term": "open source",
-          "explanation": "可公开查看、使用或修改的代码与模型资源。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "State of Open Source on Hugging Face: Fall 2026",
-          "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Hugging Face has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-        }
-      ],
-      "slug": "state-of-open-source-on-hugging-face-fall-2026-e093bb00",
-      "localized_url": "/zh/items/2026-12-01/state-of-open-source-on-hugging-face-fall-2026-e093bb00/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "title_original": "Netomi unlocks the agentic web for the enterprise",
-      "title_en": "Netomi unlocks the agentic web for the enterprise",
-      "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/netomi-2026",
-      "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "56ed04547c65",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Netomi unlocks the agentic web for the enterprise",
-      "extracted_excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "extracted_text_for_analysis": "Netomi unlocks the agentic web for the enterprise Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it. For global enterprises, serving millions of customers has required a division of labor. Marketing, commerce, and service each own part of the relationship and measure success against their goals. When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent. An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship. However, exercising that collective judgment for millions of customers exceeds the capacity of human teams. Building on its work to scale agentic systems for global enterprises, Netomi set out to bring that judgment to every customer relationship, using frontier reasoning to weigh trade-offs and act in real time. Netomi(opens in a new window) saw websites and apps as the most consequential place to apply that judgment. Yet existing tools required digital teams to design customer journeys in advance: the paths customers could take, how products and services appeared, and where basic personalization rules could be applied. Those decisions multiply with every customer circumstance teams must anticipate. Attempting to leverage frontier intelligence to shape digital experiences posed technical challenges. Netomi needed to develop a system for reasoning across the whole experience as customers explored, quickly enough to shape what appears in real time and at a cost enterprises could sustain across billions of visits. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models. “Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship.” Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences. It combines three technical breakthroughs developed by Netomi: stream-based agentic systems, graph-structured digital world models, and primed reasoning. “Frontier AI opens the possibility of transforming the entire relationship between a company and its customers. Intelligence that once responded at isolated moments can now shape the experience continuously,” said Nikunj Handa, Head of Product, OpenAI API. He adds, “Netomi’s technical breakthroughs now make it possible for enterprises to bring OpenAI’s frontier intelligence to their whole digital experience within the constraints of the web.” ADX Studio lets enterprises operate their entire digital presence as one intelligent system, continuously adapting to each customer under the brand’s direction. During a visit, Netomi ingests signals from customer data, in-session behavior, and real-world conditions. These can include purchase history, dwell time, and changes in product availability. In moments of ambiguity, Netomi can surface inline conversational elements called “micro-elicits” for explicit feedback. Netomi reasons across those signals in light of enterprise objectives, drawing on approved assets to render the best experience within the brand’s policies. As customers weigh products, Netomi can assemble a side-by-side comparison, give greater prominence to the attributes they keep exploring, and de-emphasize information they repeatedly pass over. Multi-objective optimization weighs each decision’s expected impact across business functions. To grow customer lifetime value, Netomi weighs a promotion’s potential for repeat purchases against the risk of higher returns when deciding who sees it. Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements. Observability and analytics show how the experience adapted and how customers responded. Experience Simulator tests changes before deployment, comparing how experiences adapt to synthetic audiences with different histories, goals, and circumstances. Teams can use results to refine changes and plan live experiments. Netomi’s first breakthrough is its stream-based AI architecture. Turn-based AI is task-oriented. Customer messages and system responses unfold in a linear sequence of turns. A digital experience, however, is a multidimensional environment. Every element occupies a position in space, relative to every other element. A change in the prominence, placement, or behavior of one element reshapes how the customer perceives and interacts with the experience as a whole. To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events. As a customer explores, the runtime tracks which elements are visible, how they are arranged, and how the customer interacts with them. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s objectives. That architecture draws on Netomi’s second breakthrough: a graph-structured digital world model. The model represents a brand’s digital presence, with products, content assets, policies, and actions as distinct nodes. It can span millions of nodes and tens of millions of connections, capturing which content describes each product, which actions customers can take, and which policies govern them. Netomi’s third breakthrough, primed reasoning, builds on that model. Before a customer arrives, Netomi uses OpenAI models to reason through how the brand’s products, content, policies, and actions fit together, storing those conclusions in the digital world model. During a visit, the runtime applies prior reasoning as signals arrive and focuses live reasoning on what has changed. A background layer tracks changing conditions and checks for new information when a decision depends on it. Puneet Mehta, founder of Netomi, said: “Waymo maps the city before the customer’s first ride. We map the brand’s digital presence before the customer’s first visit.” A self-driving car maps roads and traffic rules before a trip, then responds to live signals such as a pedestrian entering a crosswalk. Netomi works similarly: for example, it can map a beauty brand’s lipstick shades, holiday content, and pickup policies before a shopper visits. During the visit, the signals include New Year’s Eve being three days away, the shopper’s saved preference for matte finishes, and the shopper viewing two red lipsticks. Netomi combines those signals with its prepared understanding of the brand to feature a red-lip holiday look and",
-      "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Netomi unlocks the agentic web for the enterprise",
-          "source_url": "https://openai.com/business/customer-stories/netomi-2026"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-          "source_url": "https://openai.com/business/customer-stories/netomi-2026"
-        }
-      ],
-      "slug": "netomi-unlocks-the-agentic-web-for-the-enterprise-56ed0454",
-      "localized_url": "/zh/items/2026-12-01/netomi-unlocks-the-agentic-web-for-the-enterprise-56ed0454/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "People must remain in control of the future",
-      "title_original": "People must remain in control of the future",
-      "title_en": "People must remain in control of the future",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "42e75c4eeacc",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "People must remain in control of the future",
-      "extracted_excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "extracted_text_for_analysis": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people. AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future. We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner. We propose two principles for shaping such standards: First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow. Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment. We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer. Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress. We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "People must remain in control of the future",
-          "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        },
-        {
-          "label": "公开摘要",
-          "text": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        }
-      ],
-      "slug": "people-must-remain-in-control-of-the-future-42e75c4e",
-      "localized_url": "/zh/items/2026-12-01/people-must-remain-in-control-of-the-future-42e75c4e/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "e1c113cf7eac",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "extracted_excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "extracted_text_for_analysis": "Smart Biz iT builds a cyber coach for small businesses with dots Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav. Shawn Thornton is building a cybersecurity product while running the services business behind it. At Detroit-based (opens in a new window)Smart Biz iT(opens in a new window), his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav(opens in a new window), their cyber coach that gives business owners a prioritized security plan. Shawn uses his dot, which he named Alfred, as a chief of staff to help manage client work and SecuriNav development. “My dot filters out the noise and brings me the things that actually need my attention. I still make the calls, but I get to spend more of my time with clients and on the product decisions that need me.” Shawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes. Before dots, Shawn was often jumping between AI chats, tracking progress, and carrying information from one conversation to the next. Keeping work moving required too much manual work. Now Shawn uses his dot to sort incoming requests, organize his schedule, keep track of follow-ups, and coordinate SecuriNav product development. “I really love that my busy business-owner brain can dump things on my dot as they come to mind, and it can work on several things at once without me having to manage every separate chat.” Shawn still sets the priorities and makes the decisions. Alfred makes it easier by gathering information and bringing back what’s ready for review or needs Shawn’s judgment. He says, “I don’t have to keep checking five places to know what needs a decision or a follow-up.” For example, Shawn asked Alfred to gather evidence for an internal security review. Alfred opened a separate task and came back with a clear summary of what it could verify and what still needed a human check. Shawn didn’t have to follow another chat or piece together the results himself. While the team was getting SecuriNav ready for launch, Alfred noticed that the payment flow assumed customers already had an account. A first-time customer couldn’t get all the way from signing up to paying. Alfred caught the bug before launch, giving the team a chance to fix the payment flow before new customers encountered it. “ChatGPT Business Premium and our dots made it easier for our small team to get SecuriNav to beta,” said Shawn. “They helped us shape the product, coordinate the work, and review what we built.” Smart Biz iT asks clients practical questions like, “If someone got into your business email tomorrow, would you know what to do first?” Alfred helped turn those questions into a short checkup and a plan a business owner can actually work through. Most small businesses don’t have a security team to call. That’s why Smart Biz iT built SecuriNav, a cyber coach that helps owners decide what to tackle first and walks them through it in plain language. SecuriNav helps owners respond in the moment and handle the everyday work that makes security issues less likely, like securing email, removing access when someone leaves, or checking that backups actually work. Owners can work through one step at a time and come back to where they left off. Shawn hopes to build on his setup in the future with dots dedicated to engineering, marketing, and security architecture, coordinated through his chief-of-staff dot. He also imagines a dedicated dot for each client, with the context and guidelines for that account. Smart Biz iT’s larger mission is to put strong cybersecurity within reach of small businesses, so they can protect their customers, earn trust, and pursue bigger opportunities. SecuriNav is a step toward that ambition: making practical security guidance available to more founders without a security team of their own. For Shawn, helping small businesses succeed also connects to Detroit’s future: “I believe when small businesses thrive, Detroit thrives.”",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-          "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-        }
-      ],
-      "slug": "smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-e1c113cf",
-      "localized_url": "/zh/items/2026-12-01/smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-dots-e1c113cf/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "title_original": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "published_at": "Tue, 01 Dec 2026 10:00:52 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "bcda3dbe0348",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "extracted_excerpt": "The new NVIDIA Aerial Sense open source portfolio and partner AI-RAN projects are bringing wireless sensing and AI computing to government operations, robot navigation and stadium fan experiences.",
-      "extracted_text_for_analysis": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets and sample applications to help developers build and evaluate sensing services. Using AI techniques including Neural MTI, which helps with detecting and tracking moving targets, NVIDIA estimates up to 1.4x better detection accuracy than non-accelerated methods that combine sensing and communications. The question becomes whether networks can provide these sensing capabilities while continuing to carry communications traffic. Booz Allen is piloting shared AI-RAN — AI-powered radio access network — infrastructure across 10 government field sites, including in three security exercises, to pilot running 5G, sensing and accelerated processing on one platform. DeepSig is developing open dApps for the OCUDU Initiative that bring real-time sensing into radio networks. Unikie is developing an application to detect jamming on Nokia and NVIDIA-powered AI-RAN. WNC is contributing radio hardware for antenna-level sensing, giving developers a path to process raw radio samples with NVIDIA accelerated computing. VIAVI provides solutions to test designs built on Aerial Sense from device to digital twin, including repeatable channel emulation, realistic device and traffic load, and city-scale network simulation. Turning Connected Cameras and Robots Into Operational Insight At AEG Dignity Health Sports Park, home of Major League Soccer’s LA Galaxy, physical AI is helping manage parking in a pilot deployment. T-Mobile provides the service, Nokia integrates its 5G anyRAN software and Vaidio’s vision application runs on the NVIDIA Aerial RAN Computer. Vehicle counts, occupancy information and heatmaps help teams direct fans to open parking spaces and identify blocked emergency lanes or wrong-way vehicles. The venue architecture includes Dell computing systems and NVIDIA RTX PRO GPUs, the NVIDIA Metropolis Blueprint for video search and summarization and NVIDIA Cosmos open world models. Serve Robotics has deployed connected robots for interactive fan experiences on the same platform. NVIDIA Cosmos open world models and Nemotron speech models running on the NVIDIA Aerial RAN Computer at the network edge help them converse with fans nearly 2x faster than running the models in the cloud. Wireless startup Highway 9 Networks is piloting private 5G and edge AI at one of America’s largest automotive manufacturing facilities. NVIDIA Cosmos models run alongside a CUDA-accelerated 5G stack on NVIDIA Aerial RAN Computer, helping autonomous mobile robots reason about their surroundings and plan routes beyond predefined paths while conserving battery life and maintaining reliable connectivity. Building the Path From 5G to 6G Northeastern University and NVIDIA are planning to build an AI-native 6G supercomputing testbed, Colosseum 2.0. The facility will combine NVIDIA AI Aerial open source software, GB300 NVL72 clusters and Aerial RAN Computer systems for training, simulation and wireless emulation. Researchers could simulate the country’s wireless network in a digital twin in under two minutes and validate new models on live networks in hours or days instead of months. Northeastern estimates the facility could serve up to 3,000 researchers in its first three years. Developers can start building today with NVIDIA Aerial Sense software, tools, datasets and sample applications.",
-      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "open source",
-          "explanation": "可公开查看、使用或修改的代码与模型资源。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and",
-          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-        }
-      ],
-      "slug": "nvidia-advances-wireless-networks-as-platforms-for-physical-ai-0c87a819",
-      "localized_url": "/zh/items/2026-12-01/nvidia-advances-wireless-networks-as-platforms-for-physical-ai-0c87a819/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "title_original": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "title_en": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "published_at": "Tue, 01 Dec 2026 10:00:47 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "d1e5c84e59e9",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "extracted_excerpt": "New open toolkit enables developing geospatial agents that run on satellites for time-critical missions like wildfire detection and disaster response.",
-      "extracted_text_for_analysis": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments. It includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks. AWS is exploring deployment options for GeoNeMo across its cloud technologies. Esri is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while Cesium, Leidos, MITRE, NCSA and Planet Labs PBC are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo. Together, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response. “Physical AI is only as trustworthy as the data behind it,” said Roland Barcia, director of worldwide specialist solution architects at AWS. “Spatial Data Management on AWS gives organizations one governed foundation for their spatial and geospatial data, with lineage, provenance and access controls built in — and pairing it with NVIDIA GeoNeMo lets customers turn that trusted data into geospatial intelligence, using the scale of NVIDIA accelerated computing on AWS.” “AI is transforming industries and reshaping our world,” said Jim McKinney, chief technology officer of Esri. “With NVIDIA GeoNeMo, we see an opportunity to bring geospatial data and analysis — the foundation of geographic information systems — to AI models, giving them powerful geospatial reasoning capabilities to help address some of the world’s most pressing challenges.” “GeoNeMo will accelerate the use of agentic and GPU-accelerated 3D geospatial data pipelines, from collection to dissemination,” said Patrick Cozzi, chief platform officer at Bentley Systems and founder of Cesium. “GeoNeMo extends the 3D geospatial ecosystem, complementing visualization and simulation of OpenUSD and 3D Tiles content in Cesium for NVIDIA Omniverse libraries and deterministic optimized stages in Cesium ion’s Composable 3D tiling pipelines.” “MITRE is incredibly excited to extend our collaboration with NVIDIA on GeoNeMo,” said Alex Philp, director of industry engagement at MITRE. “MITRE has been working closely with NVIDIA for many years on geospatial intelligence involving modeling, simulation and visualization. Advancing acceleration, using NVIDIA spatial libraries and accessing edge computing allows us to provide our sponsors with advanced capabilities.” Researchers from the Geospatial Data Science Lab at the University of Wisconsin–Madison, the Wildfire Interdisciplinary Research Center at San José State University and University of Florida are also exploring how GeoNeMo can support wildfire prediction and simulation, disaster risk assessment and response as well as geospatial research. Space Computing Ecosystem Expands An expanding ecosystem of space companies, researchers and startups are building the next generation of orbital services and remote-sensing capabilities with NVIDIA technologies. Loft Orbital and Aethero are among others using the NVIDIA Jetson edge platform to support space computing for work spanning hyperspectral monitoring, imagery analysis and wildfire observation. NVIDIA is working alongside nonprofits Clay, Overture Maps Foundation and Taylor Geospatial to expand open geospatial science, from training Earth observation open models to providing global map data and accelerating mapping research. Members of the NVIDIA Inception program for startups, including Array Labs, Atomic Maps, FireScore.Ai, Globeholder AI, Legend AI, SAND and Wherobots, are also exploring GeoNeMo for geospatial agents, Earth observation and location-based services. Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions.",
-      "title_zh": "NVIDIA 讨论AI 代理工程与工具调用能力",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-          "source_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at",
-          "source_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
-        }
-      ],
-      "slug": "nvidia-geonemo-helps-developers-build-agents-to-speed-geospatial-intelli-b2d05ee9",
-      "localized_url": "/zh/items/2026-12-01/nvidia-geonemo-helps-developers-build-agents-to-speed-geospatial-intelli-b2d05ee9/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "title_original": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "title_en": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "published_at": "Tue, 01 Dec 2026 10:00:31 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "980f5a534700",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "extracted_excerpt": "NVIDIA collaborations span fusion research, materials and fundamental physics — including the new cuPlasma library, which accelerates magnetic-field and radiation plasma simulations.",
-      "extracted_text_for_analysis": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed with Pacific Fusion, Inertia Enterprises, Lawrence Livermore National Laboratory, Savannah River National Laboratory and Princeton Plasma Physics Laboratory. The work is part of NVIDIA’s contribution to the U.S. Department of Energy’s Genesis Mission, bringing computing technology and engineering expertise to America’s universities, national laboratories and industry. It builds on NVIDIA’s $1 billion commitment to U.S. science over five years. “Fusion demands that scientists understand and control matter at some of the most extreme temperatures and pressures on Earth,” said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA. “With cuPlasma, we’re bringing accelerated computing to that work, accelerating science and the arrival of fusion energy.” “Turning fusion research into a practical energy source requires a deeper understanding of the physics across the fuel cycle,” said Roderick Jackson, associate laboratory director for science, energy and innovation at Savannah River National Laboratory. “Through the Genesis Mission, our work with NVIDIA will help researchers connect complex simulations and evaluate the systems needed to fuel future fusion power plants.” “Fusion ignition opened a new chapter in science, with fundamental questions still to be answered about how laser energy interacts with matter and how plasmas behave under extreme conditions,” said Kim Budil, director of Lawrence Livermore National Laboratory. “Our work with NVIDIA supports the spirit of the Genesis Mission by accelerating the calculations that help us investigate that physics and design the next generation of fusion experiments.” Accelerating the Physics of Fusion Fusion releases energy by transforming hydrogen into helium — the process that powers the sun. Reproducing it on Earth requires extraordinary heat and pressure, and often magnetic fields that confine hot plasma. Simulations help scientists understand fusion conditions and refine experimental designs before putting them to the test. cuPlasma accelerates calculations of how plasma interacts with magnetic fields and radiation, delivering up to 60x speedups in 2D simulations on a single GPU. cuPlasma reduced compute time for a 3D plasma simulation spanning more than 2.2 billion computational cells from four months to just over four days — a 30x speedup using 60 NVIDIA Rubin GPUs compared with 60 CPU-based systems. It scales across multiple GPUs and computing nodes with up to 95% efficiency. Pacific Fusion, which is developing a pulser-driven fusion system, is working with NVIDIA on accelerated software for fusion target simulations. The NVIDIA cuPhoton and Omiverse has already turned Pacific Fusion’s simulation data into detailed 3D visualizations using NVIDIA cuPhoton and Omniverse libraries. NVIDIA is also working on laser propagation calculations with Lawrence Livermore National Laboratory for the National Ignition Facility (NIF). Significant speedup would enable higher resolution simulations with more physics for more precise laser pulse shapes on the NIF and greater capacity to narrow in on new laser driver designs. NVIDIA is also working with Princeton Plasma Physics Laboratory to understand instabilities that can disrupt fusion reactions, and Savannah River National Laboratory to model the interacting physics of the fusion fuel cycle through its Fuel Cycle FIRE effort. Supporting Scientific Discovery Through Genesis cuPlasma is one part of NVIDIA’s broader work to bring fusion energy closer. Through the Genesis Mission, NVIDIA is also helping researchers study plasma behavior and build digital twins of fusion machines. Through Genesis Phase I, more than 160 Genesis Phase I projects use NVIDIA technology, and 120 have received NVIDIA support for projects spanning fusion, materials, critical minerals and fundamental physics. At the MIT Plasma Science and Fusion Center, NVIDIA is supporting CATALYST, contributing to the MIT-led goal of accelerating the open source extended plasma MHD simulator M3D-C1 while retaining its high fidelity. Princeton Plasma Physics Laboratory, using cuPhoton to accelerate plasma instability predictions and connect plasma simulation with experimental research. Researchers have completed their first simulations using the open source M3D-C1 plasma simulator on STELLAR-SI, a computing cluster that combines AI, high-performance computing and experimental data to advance fusion research. Through Genesis Phase II, NVIDIA is participating in a Commonwealth Fusion Systems (CFS)-led collaboration developing a digital twin of SPARC, its demonstration fusion machine, alongside four national laboratories and industry partners. CFS already uses Omniverse-based control-room simulation and operator training for dry-run operations. The broader collaboration will combine fusion data, models and visualization pipelines to help researchers plan experiments and accelerate decisions between plasma pulses. Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions. See notice regarding software product information.",
-      "title_zh": "NVIDIA 更新AI 代理工程与工具调用能力",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-          "source_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research,",
-          "source_url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
-        }
-      ],
-      "slug": "nvidia-expands-its-genesis-mission-work-with-new-fusion-technology-to-ad-16dab2de",
-      "localized_url": "/zh/items/2026-12-01/nvidia-expands-its-genesis-mission-work-with-new-fusion-technology-to-ad-16dab2de/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "title_original": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "title_en": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "published_at": "Tue, 01 Dec 2026 10:00:26 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "29773c990f06",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "extracted_excerpt": "From agents guiding laboratory experiments to medical robots bringing specialized care closer to patients, NVIDIA and its collaborators are advancing biomedical research and drug discovery.",
-      "extracted_text_for_analysis": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone having a stroke, reaching specialized care quickly can make a lasting difference. Stroke care is a race against the clock, where every 10-minute delay in treatment adds roughly $10,000 in healthcare costs. Yet half of Americans live more than an hour from a hospital equipped to perform a thrombectomy, the procedure used to remove the blood clot causing the most severe strokes. A stroke is just one example of a time-sensitive condition where specialized care isn’t always within reach. Announced today, NVIDIA is collaborating with Advanced Research Projects Agency for Health, (ARPA-H), to support its Autonomous Interventions and Robotics program, which develops robotic solutions that bring specialized interventions closer to patients. The collaboration gives ARPA-H’s teams access to NVIDIA Isaac for Healthcare, a set of tools to train and test robots before physical trials. The Newton physics engine and NVIDIA Isaac Lab framework provides GPU-accelerated, physics-based simulation frameworks that let developers train and evaluate robotic policies with reinforcement learning at scale. Designing Better Medicines Open models are helping scientists design potential new treatments for patients facing severe disease. NVIDIA CodonFM, a new open model available through NVIDIA BioNeMo, helps improve the genetic instructions that tell cells to produce the protein that gives them their targeting ability. In early tests using CodonFM, modified immune cells made more of the targeting protein and killed the cells they were designed to attack. Therna Biosciences is using CodonFM — along with NVIDIA Nemotron, a family of open AI models — to design individualized RNA medicines for patients without treatment options. Its AI agent platform has identified promising treatment candidates for patients with a rare neurological disorder and a rare lung condition. Ansa Biotechnologies provides advanced technologies for DNA synthesis for therapeutic design, agriculture and vaccines. Through a collaboration with NVIDIA, Ansa synthesized challenging sequences designed by CodonFM which enabled the team to validate that AI-led designs can produce 2-4x as much protein as their natural counterparts. AI Agents Help Researchers Trace the Causes of Disease Researchers are developing AI agents to investigate questions about disease and direct lab experiments. Verily Health today announced it is developing the AI Research Assistant with NVIDIA Agent Toolkit to help scientists investigate the causes of disease and uncover insights that could advance personalized care. The assistant is part of Verily Pre , Verily’s Governed Health Intelligence Platform, providing a Trusted Agentic Environment for biomedical research. With the toolkit, agents can help investigate a researcher’s questions about disease risk, identify genetic changes worth studying and gather supporting scientific evidence. Researchers can then review the findings and choose the next study. Governance is built into Verily Pre and travels with the data, so an agent can only do what the researcher running it is authorized it to do, with all of its work reviewable. The OpenShell secure runtime will add a layer of protection, giving agents controlled access to the tools and data they need to conduct research tasks. Connecting Scientific Questions With Laboratory Instruments Moving from a scientific question to an experiment means translating research plans into instructions for laboratory instruments. Danaher, Medra and Tecan are using Nemotron and OpenShell to turn research plans into instructions for lab instruments. Danaher is developing a workflow in which Anthropic’s Claude agent directs a Leica Microsystems microscope, uses its imaging capabilities, reviews the resulting images and selects what to examine next. Anthropic’s Model Hardware Standard (MHS), now in research preview, is a shared specification for AI agents to safely operate physical devices such as scientific instruments and industrial equipment. Scientists can describe an experiment in natural language, and agents can sequence the steps across connected instruments. Using MHS with OpenShell, laboratories can deploy agents in isolated sandboxes, set and enforce permissions for access to research data and tools, and keep an auditable record of agent activity. Medra’s AI Experimentalist agent interprets its own experimental data, considers why an experiment failed and chooses what to try next, executing each run with Physical AI in MedraLab 001, the largest 24/7 autonomous lab in the United States. In early results, the agent adjusted conditions after a failed PCR run — a technique that copies DNA so scientists can study genes — and raised the success rate from 34% to 78% in one iteration. The agent also directed three consecutive runs of an automated bacterial gene-editing experiment using CRISPR, each exceeding a predefined measure of editing performance. Tecan has demonstrated AI agents directing its Fluent laboratory automation platform. The team also used OpenShell to track and control agentic activities over the network. Building Toward Round-the-Clock Robotic Research Robotics labs are pursuing more efficient testing, which means faster results and more iteration. Xaira is developing robots that move samples between lab instruments to support drug discovery. Using camera images, a fine-tuned NVIDIA Cosmos open world model helps the robots check whether a sample plate has been picked up or an instrument drawer has opened before proceeding. These checks are designed to catch handling errors and support reliable, round-the-clock experimentation. Lila Sciences is connecting scientific AI with robotic labs through Iris, its scientific agent, which links experimental planning with automated equipment and uses results to guide further research. NVIDIA Cosmos and Isaac technologies support robotic perception and handling, while simulation helps develop and test robotic systems before physical deployment. Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions.",
-      "title_zh": "NVIDIA 讨论模型评测与研究方法",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-          "source_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects",
-          "source_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
-        }
-      ],
-      "slug": "patients-move-closer-to-better-treatments-as-nvidia-and-healthcare-leade-ff35a7aa",
-      "localized_url": "/zh/items/2026-12-01/patients-move-closer-to-better-treatments-as-nvidia-and-healthcare-leade-ff35a7aa/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "title_original": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "title_en": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "published_at": "Tue, 01 Dec 2026 10:00:08 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "8048c6442552",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-          "source_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous",
-          "source_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
-        }
-      ],
-      "slug": "from-factory-floors-to-farm-fields-robots-take-on-the-heavy-lifting-with-1dbc30a1",
-      "localized_url": "/zh/items/2026-12-01/from-factory-floors-to-farm-fields-robots-take-on-the-heavy-lifting-with-1dbc30a1/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "title_original": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "title_en": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "published_at": "Tue, 01 Dec 2026 10:00:05 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "edb895ec3c37",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 更新行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-          "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American",
-          "source_url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
-        }
-      ],
-      "slug": "americas-industrial-expansion-accelerates-with-nvidia-and-partners-suppo-21d0a515",
-      "localized_url": "/zh/items/2026-12-01/americas-industrial-expansion-accelerates-with-nvidia-and-partners-suppo-21d0a515/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "title_original": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "title_en": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "published_at": "Tue, 01 Dec 2026 10:00:04 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "63c1a6bc3418",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论模型评测与研究方法",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-          "source_url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks",
-          "source_url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
-        }
-      ],
-      "slug": "nvidia-announces-model-risk-bench-to-help-identify-and-mitigate-safety-r-5bb4e6ec",
-      "localized_url": "/zh/items/2026-12-01/nvidia-announces-model-risk-bench-to-help-identify-and-mitigate-safety-r-5bb4e6ec/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "title_original": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "title_en": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在代码评测可靠性问题，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "published_at": "Tue, 01 Dec 2026 10:00:02 +0000",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA",
-        "Groq"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "e16f5a575d89",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论代码评测可靠性问题",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在代码评测可靠性问题。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA、Groq。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "coding",
-          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-          "source_url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding",
-          "source_url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
-        }
-      ],
-      "slug": "nvidia-strengthens-us-quantum-leadership-with-groq-3-lpx-breakthrough-in-8a04cca3",
-      "localized_url": "/zh/items/2026-12-01/nvidia-strengthens-us-quantum-leadership-with-groq-3-lpx-breakthrough-in-8a04cca3/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
       "summary_en": "Hugging Face Blog has a release or product update that may affect model capability, developer tooling or AI adoption.",
       "source_name": "Hugging Face Blog",
       "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/allenai/olmicro",
-      "published_at": "Mon, 30 Nov 2026 16:17:39 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
+      "original_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
       "category": "models-products",
       "people": [],
       "companies": [],
@@ -833,57 +43,60 @@
       "importance_score": 44.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "4dbb5820bd85",
+      "duplicate_group_id": "8ce253a3f85c",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 发布模型或产品能力更新",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "extracted_excerpt": "A Blog post by Ai2 on Hugging Face",
+      "extracted_text_for_analysis": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge. In other agentic tasks such as coding, automatically synthesizing environments has made it possible to scale agent training. We wanted to bring that approach to deep research, so we developed DR-Anything, which lets researchers automatically generate diverse search tasks and simulated search environments they fully own. Starting with a document collection and a small set of seed questions, DR-Anything builds a local search environment complete with training questions and grading criteria. By moving search offline during training, the framework makes it practical to train agents on more demanding research tasks without incurring costs for web search. It also gives researchers full control over the training environment, as opposed to outsourcing to third-party APIs, enabling principled research on not just taking an environment as given, but designing better training environments to shape the agent. In our experiments, as few as 100 questions were enough to improve an agent’s performance in a new deep research task. Training in these simulated environments transfers to searching on the live web with no observed sim-to-real gap. DR-Tulu2-4B outperforms the strongest open DR baseline, Tongyi DeepResearch with a page summarizer, by 9.7 points on average across ten benchmarks spanning general web, financial, and scientific research. It also outperforms a DR agent built with the much larger Nemotron 3 Super 120B-A12B by more than 8 points on average. We’re releasing the DR Tulu 2 model weights, methodology, DR-Anything training infrastructure, and simulated environments so researchers and developers can reproduce our training, examine the data, and build environments of their own. DR agents answer questions through repeated rounds of searching, reading, and synthesizing information. Most open DR agents, including our original DR Tulu, learn through RL, practicing research tasks and earning rewards based on the quality of their answers. During training, these agents typically search the live web through commercial APIs. A single attempt at a research task often involves more than 100 searches. The costs quickly add up: a single training run can generate roughly 10 million search queries. For our original DR Tulu, search API fees alone came to around $5,000 per training run. DR-Anything instead collects target web pages ahead of time and serves them locally during training, eliminating recurring search API fees and exposure to third-party rate limits and outages. In our experiments, search API costs were $17.52 in simulation compared with $4,548 on the live web, and rollouts waited an average of 0.8 seconds on search rather than 186 seconds, making long-horizon RL feasible. Training updates per hour at different rollout GPU counts. The live-web line models a 300-requests-per-second API limit. Running search environments locally also gives us the flexibility to train on longer, more complex research tasks. While prior open DR agents train with context windows of 16,000 to 64,000 tokens and, in some cases, as few as 10 tool calls per attempt, we trained DR-Tulu2-4B with a 128,000-token context window and up to 150 tool calls per attempt. This gives the agent more room to explore sources, refine its searches, and follow complex trails of evidence. DR-Anything starts with a document collection and a set of seeds, such as names, facts, or documents users have clicked on. From these inputs, the framework builds three components: Training questions and grading criteria. For each seed, a pretrained DR agent searches the collection for related facts and supporting documents. Drawing on this evidence, it generates a training question and either a reference answer for short questions or a grading rubric for longer research reports. A web-like document collection. Training on supporting documents alone would give agents an unrealistically clean search environment. To better reflect the live web, DR-Anything generates potential search queries for each question, retrieves the top 10 web results for each query, and adds those pages to the collection before training begins. A search engine. Our environments use BM25, a deliberately weaker, more efficient retriever, which enables us to scale the size of the environment. In fact, we find that training on such a weaker retriever incentivizes stronger information-seeking ability from the agent, compared to a stronger retriever that makes evidence readily available. For example, starting from the seed “physiological parameters of capybara,” a DR agent searched a collection of scientific papers 35 times and read 17 pages, gathering 75 facts from 50 documents. From those facts, it wrote a question asking whether the greater mass of capybaras in human-modified landscapes can be classified as a nutritional advantage, along with 20 rubric items for grading answers. DR-Anything then simulated 11 queries an agent might run for that question and added 73 mined web pages to the collection. A real example from construction of the Science environment. The same process builds the General Web and Finance environments from their respective documents and seeds. Using DR-Anything, we built three search environments, each designed to develop a different set of research skills: General Web, for connecting evidence across multiple sources; Finance, for finding information in lengthy financial documents;",
+      "title_zh": "Hugging Face 发布AI 代理工程与工具调用能力",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：open-source、models、developer。"
       ],
       "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
       "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "source_url": "https://huggingface.co/blog/allenai/olmicro"
+          "text": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "source_url": "https://huggingface.co/blog/allenai/dr-tulu2"
         },
         {
           "label": "公开摘要",
           "text": "Hugging Face Blog has a release or product update that may affect model capability, developer tooling or AI adoption.",
-          "source_url": "https://huggingface.co/blog/allenai/olmicro"
+          "source_url": "https://huggingface.co/blog/allenai/dr-tulu2"
         }
       ],
-      "slug": "introducing-olmicro-small-efficient-hybrid-models-built-in-the-open-4dbb5820",
-      "localized_url": "/zh/items/2026-12-01/introducing-olmicro-small-efficient-hybrid-models-built-in-the-open-4dbb5820/",
+      "slug": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-sim-8ce253a3",
+      "localized_url": "/zh/items/2026-12-02/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-sim-8ce253a3/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "title_en": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
       "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
       "source_name": "Hugging Face Blog",
       "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published_at": "Mon, 30 Nov 2026 15:10:01 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
+      "original_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
       "category": "models-products",
       "people": [],
       "companies": [],
@@ -895,21 +108,19 @@
       "importance_score": 44.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "7d9b2122caf5",
+      "duplicate_group_id": "9481c9bad7bc",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进模型或产品能力更新",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "extracted_excerpt": "A Blog post by IBM Research on Hugging Face",
+      "extracted_text_for_analysis": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter. An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forgiving of a weak harness. Open-weight models in the 100B range often cannot, and many enterprises must use open-weight models for cost, privacy or on-premises deployment. We wanted to know how much of the gap a harness can close when the model stays the same. VAKRA gave us a way to measure it. VAKRA scores enterprise agents on four capabilities: business intelligence (BI) APIs, Tool Selection tasks, multihop tasks, and multihop tasks across many sources under policy. To keep the comparison fair, we compare CUGA with a reference agent that uses the same model: a LangGraph ReAct agent on GPT-OSS-120B. Our first run used CUGA as it was, with no change. On a sample of tasks, CUGA solved 12% of the Tool Selection tasks and 19% of the multihop tasks. The reference agent solved 50.5% and 25.1%. Each failure that we examined pointed to the harness, not to the model. A model cannot select from hundreds of tools that look almost the same. VAKRA gives the agent a large catalog of APIs, and many of them have similar names and schemas. When all of them go into the prompt, the model selects the wrong tool or makes up arguments. Tool selection needs its own step before the model sees the catalog. Code-first execution commits to a full chain of tool calls before it sees one result. By default, CUGA writes a short Python script that calls several tools in sequence. That works when the steps are independent. In a multihop task, each step needs the output of the step before it, so a script that the model writes in advance often uses wrong values. These tasks need the agent to look at each result before it takes the next step. Here is a real task from the VAKRA training set: \"In the nation where Harvard University is located, what is the percentage of female university students in 2016?\" The task requires two sequential tools: one identifies the university's country, and the other retrieves the percentage for that country and year. In code-first mode, CUGA called both tools without inspecting the intermediate result. The first returned {\"country_name\": \"United States of America\"}, but CUGA passed the entire record to the second tool instead of extracting the country name. The lookup failed. The answer must come from data that the model actually saw. Some runs found the correct data and then gave an answer in the wrong format, or an answer that the data did not support. When a run failed in the middle, the agent sometimes returned nothing that could be scored. Each lesson became a setting that any CUGA deployment can use. 1. Native function calling. This is a second execution mode, next to code-first execution. The agent makes one real tool call, examines the result, and then selects the next call. Use it for tasks that are a conversation with an API. This mode broke the ceiling on multihop tasks. 2. A configurable shortlister. The shortlister reduces the tool catalog to a small set of candidate tools before the model selects one. The strategy that it uses is now a setting for each deployment. You can choose one of three built-in strategies, or plug in your own: llm, where the model picks the tools (the default); embedding, a fast similarity search that needs no model call; and hybrid, where the similarity search shortens the list and then the model picks. 3. A final-answer pipeline. One controlled step produces the answer: a strict output format, deterministic cleanup, and retry gates. The agent gives an answer that you can score, also when the run fails before it finishes. # The CUGA settings for the three configuration points: # # cuga-agent: src/cuga/settings.toml [advanced_features] cuga_lite_execution_mode = \"function_calling\" # default: \"codeact\" (code-first) cuga_lite_step_discipline = \"one_tool_per_step\" # default: \"off\" [shortlister] strategy = \"embedding\" # default: \"llm\"; also \"hybrid\", or your own class top_k = 128 # how many tools the similarity search keeps [final_answer] instructions = \"Answer with the value only.\" # how the model should write the answer function = \"my_package.clean_answer\" # your function that cleans the answer text Which change helped most? We estimate about 45% of the gain from function calling, 30% from the shortlister, 20% from the final-answer pipeline, and 5% from smaller changes. CUGA is a harness for enterprise automation, where an agent does work across business systems. VAKRA is useful to us because its tasks have the same shape as that work. Each configuration point maps to a problem that enterprise teams have: Capability 4 is the closest to real enterprise work: many sources, many steps, and a policy to obey. It is also the capability where CUGA on GPT-OSS-120B scores higher than GPT-5.5 with a ReAct agent, 33.4% against 28.8%. All scores on capability 4 are low, so this capability is not solved. As each fix is a setting, an enterprise team does not have to write a new harness for each workflow. A team can select code-first execution for independent steps and function calling for a chain of dependent steps, in the same deployment. These are the final results on the VAKRA test set. CUGA and the reference agent both use GPT-OSS-120B. * The first-run scores for capabilities 1 and 4 are estimates. Relative to the LangGraph ReAct reference agent, the largest gains are on multihop tasks (+24.9 percentage points), followed by Tool Selection (+17.5 points) and multihop under policy (+14.7 points). On BI APIs, the gain is the smallest (+5.3 points). Figure 1. VAKRA task success by capability. Hatched bars are estimates. The results come from one benchmark and one model, and they have limits. A frontier model still does better on most capabilities. GPT-5.5 with a ReAct agent scores 50.3%, 72.2% and 54.7% on capabilities 1 to 3. CUGA on GPT-OSS-120B scores higher only on capability 4, with 33.4% against 28.8%. A better harness made the gap to the frontier model smaller on an open-weight model. It did not remove the gap. Some numbers are estimates. The first-run scores for capabilities 1 and 4 are estimates, so the gain on those two is approximate. The split of the gain between the three configuration points is also an estimate, because we did not test each one alone.",
+      "title_zh": "Hugging Face 推进AI 代理工程与工具调用能力",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：open-source、models、developer。"
@@ -920,46 +131,47 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "text": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
         },
         {
           "label": "公开摘要",
           "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
         }
       ],
-      "slug": "granite-docling-v2-compact-vision-language-models-for-end-to-end-documen-7d9b2122",
-      "localized_url": "/zh/items/2026-12-01/granite-docling-v2-compact-vision-language-models-for-end-to-end-documen-7d9b2122/",
+      "slug": "harness-engineering-through-configuration-what-vakra-taught-cuga-9481c9ba",
+      "localized_url": "/zh/items/2026-12-02/harness-engineering-through-configuration-what-vakra-taught-cuga-9481c9ba/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "title_original": "AutoFA: Towards Targeted AI Improvement",
-      "title_en": "AutoFA: Towards Targeted AI Improvement",
-      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/nvidia/autofa",
-      "published_at": "Mon, 30 Nov 2026 13:56:10 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
+      "title": "Be brief. Be brilliant. Be gone.",
+      "title_original": "Be brief. Be brilliant. Be gone.",
+      "title_en": "Be brief. Be brilliant. Be gone.",
+      "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "How to communicate effectively to executives in high-stakes situations",
+      "source_name": "Lenny's Podcast",
+      "source_url": "https://www.lennysnewsletter.com/",
+      "original_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "published_at": "Tue, 01 Dec 2026 14:03:50 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "podcasts-interviews",
       "people": [],
       "companies": [],
       "tags": [
-        "open-source",
-        "models",
-        "developer"
+        "podcast",
+        "product",
+        "ai-products",
+        "startups"
       ],
-      "importance_score": 44.0,
+      "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "39c5aa0c0843",
+      "duplicate_group_id": "efd89cc73906",
       "language": "en",
-      "source_type": "company_blog",
+      "source_type": "podcast",
       "translation_status": "fallback",
       "extraction_status": "partial",
       "quality_warnings": [
@@ -968,60 +180,61 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
+        "相关标签包括：podcast、product、ai-products、startups。"
       ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
       "terms_zh": [],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "AutoFA: Towards Targeted AI Improvement",
-          "source_url": "https://huggingface.co/blog/nvidia/autofa"
+          "text": "Be brief. Be brilliant. Be gone.",
+          "source_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone"
         },
         {
           "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/nvidia/autofa"
+          "text": "How to communicate effectively to executives in high-stakes situations",
+          "source_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone"
         }
       ],
-      "slug": "autofa-towards-targeted-ai-improvement-39c5aa0c",
-      "localized_url": "/zh/items/2026-12-01/autofa-towards-targeted-ai-improvement-39c5aa0c/",
-      "source_license_mode": "official_public",
+      "slug": "be-brief-be-brilliant-be-gone-efd89cc7",
+      "localized_url": "/zh/items/2026-12-02/be-brief-be-brilliant-be-gone-efd89cc7/",
+      "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Edge AI in wonderland",
-      "title_original": "Edge AI in wonderland",
-      "title_en": "Edge AI in wonderland",
-      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published_at": "Mon, 30 Nov 2026 11:16:32 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
-      "category": "models-products",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "title_original": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "title_en": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "source_name": "Lenny's Podcast",
+      "source_url": "https://www.lennysnewsletter.com/",
+      "original_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "published_at": "Mon, 30 Nov 2026 16:02:00 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "podcasts-interviews",
       "people": [],
       "companies": [],
       "tags": [
-        "open-source",
-        "models",
-        "developer"
+        "podcast",
+        "product",
+        "ai-products",
+        "startups"
       ],
-      "importance_score": 44.0,
+      "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "3032eb2f1af8",
+      "duplicate_group_id": "43488b28ee37",
       "language": "en",
-      "source_type": "company_blog",
+      "source_type": "podcast",
       "translation_status": "fallback",
       "extraction_status": "partial",
       "quality_warnings": [
@@ -1030,46 +243,46 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
+        "相关标签包括：podcast、product、ai-products、startups。"
       ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
       "terms_zh": [],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Edge AI in wonderland",
-          "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+          "text": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
         },
         {
           "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+          "text": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
         }
       ],
-      "slug": "edge-ai-in-wonderland-3032eb2f",
-      "localized_url": "/zh/items/2026-12-01/edge-ai-in-wonderland-3032eb2f/",
-      "source_license_mode": "official_public",
+      "slug": "how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use-43488b28",
+      "localized_url": "/zh/items/2026-12-02/how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-actually-use-43488b28/",
+      "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "title_original": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "title_en": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "title_original": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "title_en": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "summary_zh": "Latent Space 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
       "source_name": "Latent Space",
       "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "published_at": "Mon, 30 Nov 2026 22:02:40 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
+      "original_url": "https://latent.space/p/canva/",
+      "published_at": "Mon, 30 Nov 2026 15:00:00 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
@@ -1081,7 +294,7 @@
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "022ac7a78f7e",
+      "duplicate_group_id": "d5107bd9e726",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -1092,10 +305,10 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
+      "title_zh": "Latent Space 讨论模型评测与研究方法",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
+        "主体是 Latent Space，核心变化集中在模型评测与研究方法。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：llm、agents、ai-engineering。"
@@ -1115,44 +328,45 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-          "source_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+          "text": "How Canva Competes in the AI Era: Models, Evals & MCP",
+          "source_url": "https://latent.space/p/canva/"
         },
         {
           "label": "公开摘要",
-          "text": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-          "source_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+          "text": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+          "source_url": "https://latent.space/p/canva/"
         }
       ],
-      "slug": "ainews-situational-awareness-2-years-in-to-the-decade-ahead-91211e9b",
-      "localized_url": "/zh/items/2026-12-01/ainews-situational-awareness-2-years-in-to-the-decade-ahead-91211e9b/",
+      "slug": "how-canva-competes-in-the-ai-era-models-evals-mcp-b146203d",
+      "localized_url": "/zh/items/2026-12-02/how-canva-competes-in-the-ai-era-models-evals-mcp-b146203d/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "title_original": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "title_en": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "summary_zh": "Google 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-      "published_at": "Mon, 30 Nov 2026 18:51:36 GMT",
-      "fetched_at": "2026-12-01T10:57:11.319702+00:00",
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "title_original": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "title_en": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "summary_zh": "Claude 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+      "source_name": "Lenny's Podcast",
+      "source_url": "https://www.lennysnewsletter.com/",
+      "original_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "published_at": "Mon, 30 Nov 2026 13:04:13 GMT",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
       "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
+        "podcast",
+        "product",
+        "ai-products",
+        "startups"
       ],
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "177193510e3d",
+      "duplicate_group_id": "d4370e14114e",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -1163,16 +377,143 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Google 讨论模型评测与研究方法",
+      "title_zh": "Claude 讨论行业访谈中的判断与经验",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Google，核心变化集中在模型评测与研究方法。",
+        "主体是 Claude，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。"
+        "相关标签包括：podcast、product、ai-products、startups。"
       ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
       "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "source_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with"
+        }
+      ],
+      "slug": "my-ai-video-stack-5-workflows-with-gemini-4-neon-and-claude-opus-5-5-d4370e14",
+      "localized_url": "/zh/items/2026-12-02/my-ai-video-stack-5-workflows-with-gemini-4-neon-and-claude-opus-5-5-d4370e14/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Bring your own backend for Vercel Board",
+      "title_original": "Bring your own backend for Vercel Board",
+      "title_en": "Bring your own backend for Vercel Board",
+      "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "published_at": "2026-11-30T21:03:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "188223b23386",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Bring your own backend for Vercel Board",
+      "extracted_excerpt": "The Vercel Board SDK and CLI can now plug into a backend you bring. Postgres is the first backend that ships with the SDK, in @vercel/board 0.57.0.",
+      "extracted_text_for_analysis": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API route with postgres(). It requires a blob store for files. vercelBlob() keeps files in a private Vercel Blob store, up to 100 MB each. vercelQueues() runs the board's timers, like scheduled messages, on Vercel Queues. import { board } from \"@vercel/board\";import { postgres } from \"@vercel/board/backend-postgres\";import { vercelBlob } from \"@vercel/board/backend-postgres/blob-vercel\";import { vercelQueues } from \"@vercel/board/backend-postgres/scheduler-vercel\"; export const scheduler = vercelQueues({ topic: \"board\" });export const team = board({ backend: postgres({ blob: vercelBlob(), scheduler }) });export const GET = team.fetch, POST = team.fetch; Mounting a board on Postgres, Vercel Blob, and Vercel Queues Mount the scheduler in a route of its own, and trigger it from the queue topic: export { scheduler as POST } from \"@/app/api/board/[[...path]]/route\"; Mounting the scheduler { \"functions\": { \"app/api/board-scheduler/route.ts\": { \"experimentalTriggers\": [{ \"type\": \"queue/v2beta\", \"topic\": \"board\", \"retryAfterSeconds\": 30 }] } }} Triggering the scheduler from Vercel Queues Install pg, @vercel/blob, and @vercel/queue beside it. postgres() reads DATABASE_URL or POSTGRES_URL, or takes a connectionString or pg pool you pass in. Apply the schema that ships with the package before your first deploy, and use the provider's pooled connection URL, since each instance opens a pool of up to 10 connections. Callers authenticate with OIDC by default. On Vercel, your team's people and the project's own deployments get in, and grants let in other projects and GitHub Actions workflows. Pass authenticate to verify callers your own way, and set url when the board runs outside Vercel. Point vercel board at your route with --url. Update to @vercel/board@0.57.0 or later to use the Postgres backend. Learn more in the Postgres docs.",
+      "title_zh": "Vercel 推进开发者接口与平台能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        },
+        {
+          "term": "API",
+          "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Bring your own backend for Vercel Board",
+          "source_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+        },
+        {
+          "label": "公开摘要",
+          "text": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships",
+          "source_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+        }
+      ],
+      "slug": "bring-your-own-backend-for-vercel-board-188223b2",
+      "localized_url": "/zh/items/2026-12-02/bring-your-own-backend-for-vercel-board-188223b2/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "title_original": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "title_en": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "published_at": "2026-11-30T05:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "61b579f136d3",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "extracted_excerpt": "Agents can now investigate firewall traffic and manage OWASP, Bot Protection, and AI Bots rulesets with the Vercel CLI.",
+      "extracted_text_for_analysis": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Copy link to headingInvestigate traffic From a project directory linked with vercel link, run: vercel firewall statusvercel firewall traffic listvercel firewall alerts listvercel firewall bot-management Inspect Firewall configuration and recent activity. Each command supports --json for structured output. Why did denied requests spike on my project in the last hour? Copy link to headingConfigure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project. Turn on AI Bots for this project in log mode so I can review what it would block. Changes are staged as drafts. Review them with vercel firewall diff; vercel firewall publish makes them live only after you approve them. Copy link to headingGet started Update to the latest Vercel CLI and install the Vercel Firewall skill for your coding agent: vercel upgradenpx skills add vercel/vercel-plugin --skill vercel-firewall Update the CLI and install the Vercel Firewall skill. Learn more in the Vercel Firewall CLI reference.",
+      "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
       "terms_zh": [
         {
           "term": "AI Agent",
@@ -1181,23 +522,438 @@
         {
           "term": "AI Agent",
           "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
         }
       ],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-          "source_url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+          "text": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "source_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
         },
         {
           "label": "公开摘要",
-          "text": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent",
-          "source_url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+          "text": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each",
+          "source_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
         }
       ],
-      "slug": "your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-goog-72f9b325",
-      "localized_url": "/zh/items/2026-12-01/your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-goog-72f9b325/",
-      "source_license_mode": "summary_only",
+      "slug": "agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli-61b579f1",
+      "localized_url": "/zh/items/2026-12-02/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli-61b579f1/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "title_original": "Stream a Vercel Sandbox desktop to your browser",
+      "title_en": "Stream a Vercel Sandbox desktop to your browser",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "published_at": "2026-11-30T05:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "277deaee0d59",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Stream a Vercel Sandbox desktop to your browser",
+          "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser"
+        },
+        {
+          "label": "公开摘要",
+          "text": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a",
+          "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser"
+        }
+      ],
+      "slug": "stream-a-vercel-sandbox-desktop-to-your-browser-277deaee",
+      "localized_url": "/zh/items/2026-12-02/stream-a-vercel-sandbox-desktop-to-your-browser-277deaee/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Connect adds a managed AWS connector",
+      "title_original": "Vercel Connect adds a managed AWS connector",
+      "title_en": "Vercel Connect adds a managed AWS connector",
+      "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "d103f00c5a5c",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel Connect adds a managed AWS connector",
+          "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime,",
+          "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector"
+        }
+      ],
+      "slug": "vercel-connect-adds-a-managed-aws-connector-d103f00c",
+      "localized_url": "/zh/items/2026-12-02/vercel-connect-adds-a-managed-aws-connector-d103f00c/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "title_original": "Vercel Sandbox adds session lifecycle webhooks",
+      "title_en": "Vercel Sandbox adds session lifecycle webhooks",
+      "summary_zh": "Vercel 释放了AI 代理工程与工具调用能力，说明资本仍在寻找可落地的模型、工具链和基础设施机会。",
+      "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "funding-startups",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "9cca5721f0cb",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 获得AI 代理工程与工具调用能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“投资与创业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "资本信号会影响人才、算力和生态资源流向，但仍需结合产品留存、客户付费和基础设施成本判断。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel Sandbox adds session lifecycle webhooks",
+          "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger",
+          "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+        }
+      ],
+      "slug": "vercel-sandbox-adds-session-lifecycle-webhooks-9cca5721",
+      "localized_url": "/zh/items/2026-12-02/vercel-sandbox-adds-session-lifecycle-webhooks-9cca5721/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Step 5 now available on AI Gateway",
+      "title_original": "Step 5 now available on AI Gateway",
+      "title_en": "Step 5 now available on AI Gateway",
+      "summary_zh": "Vercel AI 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "fdab0ec34597",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel AI 发布AI 代理工程与工具调用能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel AI，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Step 5 now available on AI Gateway",
+          "source_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your",
+          "source_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"
+        }
+      ],
+      "slug": "step-5-now-available-on-ai-gateway-fdab0ec3",
+      "localized_url": "/zh/items/2026-12-02/step-5-now-available-on-ai-gateway-fdab0ec3/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Centralized firewall management now in public beta",
+      "title_original": "Centralized firewall management now in public beta",
+      "title_en": "Centralized firewall management now in public beta",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project.",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "3396c2fd2501",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Centralized firewall management now in public beta",
+          "source_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared",
+          "source_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta"
+        }
+      ],
+      "slug": "centralized-firewall-management-now-in-public-beta-3396c2fd",
+      "localized_url": "/zh/items/2026-12-02/centralized-firewall-management-now-in-public-beta-3396c2fd/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "title_original": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "title_en": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary_zh": "Microsoft 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used",
+      "source_name": "Microsoft Research Podcast",
+      "source_url": "https://www.microsoft.com/en-us/research/podcast/",
+      "original_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "published_at": "Mon, 30 Nov 2026 17:00:54 +0000",
+      "fetched_at": "2026-12-01T16:15:50.450278+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "The Information"
+      ],
+      "tags": [
+        "research",
+        "podcast",
+        "microsoft"
+      ],
+      "importance_score": 22.0,
+      "freshness_score": 72.0,
+      "credibility_score": 76.0,
+      "duplicate_group_id": "b9352a732319",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Microsoft 讨论模型评测与研究方法",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Microsoft，核心变化集中在模型评测与研究方法。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：research、podcast、microsoft。",
+        "涉及公司或机构：The Information。"
+      ],
+      "background_zh": "这条内容来自 Microsoft Research Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ],
+      "slug": "forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn-83a0658b",
+      "localized_url": "/zh/items/2026-12-02/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn-83a0658b/",
+      "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     }
