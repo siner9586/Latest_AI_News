@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-04",
-  "title_zh": "AI 新闻简报 · 2026-12-04",
-  "title_en": "English AI News Brief · 2026-12-04",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 123 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 123 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2026-12-05",
+  "title_zh": "AI 新闻简报 · 2026-12-05",
+  "title_en": "English AI News Brief · 2026-12-05",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 130 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 130 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 123,
+  "skipped_history_count": 130,
   "selected_count": 18,
   "categories": [
+    "company-industry",
+    "funding-startups",
     "models-products",
     "podcasts-interviews"
   ],
   "category_labels_zh": {
+    "company-industry": "公司与产业",
+    "funding-startups": "投资与创业",
     "models-products": "模型与产品",
     "podcasts-interviews": "访谈与播客"
   },
   "items": [
     {
-      "title": "The demand for frontier intelligence",
-      "title_original": "The demand for frontier intelligence",
-      "title_en": "The demand for frontier intelligence",
-      "summary_zh": "OpenAI 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "title": "Expanding AI access for California’s public servants",
+      "title_original": "Expanding AI access for California’s public servants",
+      "title_en": "Expanding AI access for California’s public servants",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "source_name": "OpenAI News",
       "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "models-products",
       "people": [],
       "companies": [
@@ -41,205 +45,15 @@
       "importance_score": 60.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "f2921a416040",
+      "duplicate_group_id": "9d2088865661",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "The demand for frontier intelligence",
-      "extracted_excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "extracted_text_for_analysis": "Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models. By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve. In our study, we looked at changes in business user behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that: - Business users are making more requests to frontier models. - Technical roles and departments use frontier models more often. - Departments with larger gains in benchmark performance see faster growth in frontier-model usage. The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x. Our study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user. Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark to analyze the task categories that improved the most on GPT‑5.6. We grouped the GDPval tasks by department, such as engineering or marketing, and compared the improvements in benchmark scores with changes in each department’s share of requests sent to frontier models. While GPT‑5.6 outperformed GPT‑5.5 overall, the capability improvement varied across work categories. Departments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share. Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34. This correlation suggests that benchmarks may be useful tools for forecasting usage, but also that benchmarks do not fully account for all of the factors that influence usage. Overall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture. As models improve, studying new capabilities alongside how people use these capabilities will help us understand how demand for frontier intelligence evolves. Authors Footnotes Citation @misc{OpenAIFrontierIntelligence2026, author = {Mokski, Elliott and Sarkar, Suproteem}, title = {The demand for frontier intelligence}, year = {2026}, month = dec, url = {https://openai.com/index/the-demand-for-frontier-intelligence/} }",
-      "title_zh": "OpenAI 推进模型评测与研究方法",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "The demand for frontier intelligence",
-          "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-        },
-        {
-          "label": "公开摘要",
-          "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-        }
-      ],
-      "slug": "the-demand-for-frontier-intelligence-f2921a41",
-      "localized_url": "/zh/items/2026-12-04/the-demand-for-frontier-intelligence-f2921a41/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "94e1925493f4",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "extracted_excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "extracted_text_for_analysis": "Results 44 active dots across Leave a Nest Results 1 Slack thread to request, review, and change an employee’s ChatGPT usage limit The day before George Yoshida was due to lead a workshop at Salesforce World Tour Tokyo in November 2026, he got a note about slide 37. An explanation in his Google Slides deck was out of date. His dot, an AI agent from OpenAI, had spotted the problem. Yoshida, CIO of Leave a Nest, had confirmed that the Slack mobile app could open HTML files smaller than 1 MB. He’d discussed it with colleagues in Slack, but the slide still said the file had to be at least 1 MB. Without being asked to check the deck, his dot flagged the discrepancy and suggested replacement text. “I haven’t changed the slides,” the note said. Founded in Japan in 2002 by science and engineering graduate students, Leave a Nest describes its work as “knowledge manufacturing.” Its TECH PLANTER program, for example, connects researchers with business leaders and local machine shops that can help build prototypes. The program has expanded from Japan into Southeast Asia. In 2026, 341 teams took part. “Our productivity depends on how much time people can spend creating new knowledge,” says Yoshida, one of the company’s founders. He also serves as president of Leave a Nest Knowledge, a subsidiary that helps customers put IT and AI practices tested within the group to work in their own organizations. Yoshida started using Codex in May 2025. He had it review the code for an internal tool, then checked potential bugs with the development team. Today, his team uses Codex in meetings with customers to build what they’ve just agreed on while everyone is still in the room. “Getting started is the hardest part,” says Yoshida. Even as he handed more work to Codex, he still had to decide what needed doing and give the first instruction. Between conversations with colleagues in Slack and emails from people outside the company, it was getting harder to keep track of everything. “I wanted an AI agent I could trust at work,” he says. He tried dots at launch and connected his dot to Slack, Gmail, Google Calendar, and Salesforce. Drawing on his conversations and calendar, his dot spots things that matter to his work and suggests what he might do next. Yoshida likes getting a single update that draws on several tools. “And I get just the right amount of information,” he says. Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Anyone who reaches their individual usage limit can reply to request a change. Yoshida reviews each request and directs his dot to change the employee’s individual usage limit. The request, review, and change can all happen in the same Slack thread. Employees describe IT issues in their own words. Yoshida’s dot uses the Slack thread to clarify what’s wrong. Yoshida reviews any proposed change to a setting before asking his dot to make it. Use of dots spread from Leave a Nest Knowledge to ChatGPT Enterprise users elsewhere in the group. By November 10, 2026, there were 44 active dots across the group. Here’s what changed in Yoshida’s work. - The day before his workshop, Yoshida could see exactly where his slides were out of date and review a suggested correction. - Staff can request more ChatGPT credits, get approval, and have their limit raised in a single Slack thread. - Yoshida can resolve some IT questions with his dot without handing them off to another colleague. Yoshida remembers waking up one morning to a short note from his dot about a Slack post he might easily have missed. Someone outside Leave a Nest was worried about a possible data leak. “I wasn’t a member of that channel, and I’d never met the person who posted,” Yoshida says. As CIO, he’d been busy addressing security vulnerabilities. He thinks that work prompted his dot to search Slack on its own and bring the post to his attention. The concern about a leak stemmed from a misunderstanding. “Without my dot, I couldn’t have put their mind at ease that same morning,” Yoshida says. Early in the morning, Yoshida talks to his dot while he walks. He’s also given his dot access to both of his work Macs, alongside the cloud services he connected. Together, they review what he’s been working on and set priorities for the day. If there’s something Codex can build, he gives the instruction while he’s still out walking. At Leave a Nest Knowledge, the team calls this way of working “Away from Keyboard,” or AFK. They’re exploring how dots and Codex can help them keep work moving wherever they are. Yoshida wants people to talk directly when they face a difficult problem for the first time. He sees dots taking on recurring questions so people with different areas of expertise can spend more time working out new answers together. “I use Codex when I want to build something. I turn to dots to gather and organize information, flag things I might miss, or talk through an idea that’s still taking shape.”",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "source_url": "https://openai.com/business/customer-stories/leave-a-nest"
-        },
-        {
-          "label": "公开摘要",
-          "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "source_url": "https://openai.com/business/customer-stories/leave-a-nest"
-        }
-      ],
-      "slug": "how-leave-a-nests-cio-caught-an-outdated-slide-with-his-dot-94e19254",
-      "localized_url": "/zh/items/2026-12-04/how-leave-a-nests-cio-caught-an-outdated-slide-with-his-dot-94e19254/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "title_original": "Joint statement on transition to post-quantum cryptography",
-      "title_en": "Joint statement on transition to post-quantum cryptography",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "97eeb16efc6f",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Joint statement on transition to post-quantum cryptography",
-      "extracted_excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "extracted_text_for_analysis": "December 2, 2026 A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet. Global Affairs Oct 21, 2026 Global Affairs Sep 10, 2026 Global Affairs Nov 17, 2026",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI、Anthropic。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Joint statement on transition to post-quantum cryptography",
-          "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-          "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        }
-      ],
-      "slug": "joint-statement-on-transition-to-post-quantum-cryptography-97eeb16e",
-      "localized_url": "/zh/items/2026-12-04/joint-statement-on-transition-to-post-quantum-cryptography-97eeb16e/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published_at": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "a7ba952ed867",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "extracted_excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "extracted_text_for_analysis": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex. We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers. With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use. Dots are personal AI agents that can take on ongoing work and keep making progress between conversations. Teams can assign them work in ChatGPT or Slack, including in shared channels. Dots can use Salesforce customer information to prepare materials, carry out tasks and follow up as work progresses. This gives teams a way to delegate routine coordination while retaining responsibility for decisions. For example, a seller preparing for a customer meeting could talk through what’s changed on the account by voice in ChatGPT, ask a follow-up, then ask a dot to keep the briefing up to date. If a support issue escalates before the meeting, the dot could pull the latest details from Salesforce, update the briefing and proactively flag the change in Slack, giving the seller time to decide how to address it with the customer. Across sales, marketing and revenue operations, the enhanced Salesforce plugin helps teams use the customer information and workflows already in Salesforce to move from analysis to next steps: - Sales: Review pipeline risks, prepare for meetings, draft follow-ups and prepare opportunity updates using Sales Cloud information. - Marketing: Use Marketing Cloud information to prepare targeted campaigns for review, assess performance and identify improvements. - Revenue operations: Use Revenue Cloud product and pricing data to build or revise quotes and route them through Salesforce’s approval process. At OpenAI, our go-to-market teams use ChatGPT with Salesforce to prepare for customer meetings, manage opportunities and follow up with customers. Teams can also use the separate Tableau plugin(opens in a new window) in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics. Advertisers can also use Salesforce Data 360 to measure conversions attributed to their ChatGPT Ads(opens in a new window) by sharing online and offline conversion events, such as purchases, with ChatGPT Ads. OpenAI and Salesforce have been building together since 2023. OpenAI models already power Agentforce, Fin, Listen Labs, and Qualified. Now, Salesforce is expanding how its teams use AI by making ChatGPT Enterprise and Codex available to all of its developers and knowledge workers. Together, these tools can help Salesforce accelerate product development, make better business decisions, and deliver new capabilities to customers faster. The two companies are also expanding what customers can do with voice across Salesforce products. Slack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot to move their work forward. Whether you’re a marketer prepping for a launch, an engineer tracking an incident, or a seller closing a deal, you can ask a question, hear back what you need, and take the next step, all by voice. Slack also plans to offer OpenAI models as an option in Slackbot for GovSlack once the models are available on Bedrock for government workloads. Fin Voice already uses GPT‑Live for customer service calls. GPT‑Live already powers voice for Qualified’s Piper sales agent, and Qualified is developing a version that can join live sales calls. Additionally, Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance the security of its products. Its Professional Services teams will also use Daybreak to help customers strengthen the security of their Salesforce implementations. Businesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems. ChatGPT workspace admins control access to the plugin and whether write actions are enabled. Salesforce applies the connected account’s permissions, business rules and required approvals. Users review and approve proposed record updates on screen. The enhanced Salesforce plugin is available in beta in ChatGPT, and the Tableau plugin(opens in a new window) is available now with new features coming soon. Access to plugins and dots depends on plan and workspace settings. ChatGPT Business and Enterprise admins can make the Salesforce plugin available to their teams(opens in a new window) in the Admin Console under Plugins. Admins can review plugin access and permitted actions, and workspace members can connect their Salesforce accounts when prompted. Learn more about admin controls for plugins(opens in a new window).",
+      "extracted_title": "Expanding AI access for California’s public servants",
+      "extracted_excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "extracted_text_for_analysis": "Expanding AI access for California’s public servants A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota, linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina(opens in a new window), the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities. We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority and decide what works for the people it serves. California state and local government agencies interested in learning more can access the statewide agreement and purchasing instructions through California’s OpenAI listing(opens in a new window). To get started, request a quote from sites-contract@openai.com and submit Form 20A. Agencies can also register for an informational webinar(opens in a new window) on December 10th.",
       "title_zh": "OpenAI 更新模型或产品能力更新",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
@@ -255,95 +69,32 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "source_url": "https://openai.com/index/expanding-our-salesforce-partnership"
+          "text": "Expanding AI access for California’s public servants",
+          "source_url": "https://openai.com/index/expanding-ai-access-california-government"
         },
         {
           "label": "公开摘要",
-          "text": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "source_url": "https://openai.com/index/expanding-our-salesforce-partnership"
+          "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source_url": "https://openai.com/index/expanding-ai-access-california-government"
         }
       ],
-      "slug": "openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-a7ba952e",
-      "localized_url": "/zh/items/2026-12-04/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows-t-a7ba952e/",
+      "slug": "expanding-ai-access-for-californias-public-servants-9d208886",
+      "localized_url": "/zh/items/2026-12-05/expanding-ai-access-for-californias-public-servants-9d208886/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "title_original": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "title_en": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary_zh": "OpenAI 更新了政府与国家安全合作原则，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/godaddy",
-      "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "257bab04e1f6",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "extracted_excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "extracted_text_for_analysis": "How GoDaddy brings OpenAI Daybreak into everyday security work GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development. GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery. GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them. “OpenAI’s Daybreak Blue model is extremely powerful, and our developers rely on it for code reviews and triage, whereas Daybreak Red plays a critical role for red teaming.” GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it. “AI has helped us sustain the pace of product development while ensuring we are not introducing new security risks.” GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review. GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers. GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on. “We are taking the same capabilities that we have built with Daybreak and are trying to apply them to our legacy systems, so we can address security issues before they can be weaponized.” For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected.",
-      "title_zh": "OpenAI 推进政府与国家安全合作原则",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在政府与国家安全合作原则。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "source_url": "https://openai.com/business/customer-stories/godaddy"
-        },
-        {
-          "label": "公开摘要",
-          "text": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-          "source_url": "https://openai.com/business/customer-stories/godaddy"
-        }
-      ],
-      "slug": "how-godaddy-brings-openai-daybreak-into-everyday-security-work-257bab04",
-      "localized_url": "/zh/items/2026-12-04/how-godaddy-brings-openai-daybreak-into-everyday-security-work-257bab04/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "How we measure alignment",
-      "title_original": "How we measure alignment",
-      "title_en": "How we measure alignment",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "title_original": "Sierra completes 3 months of work in 2 days with Codex",
+      "title_en": "Sierra completes 3 months of work in 2 days with Codex",
       "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summary_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "source_name": "OpenAI News",
       "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/how-we-measure-alignment",
-      "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "models-products",
       "people": [],
       "companies": [
@@ -357,15 +108,15 @@
       "importance_score": 60.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "ec02305e0a9f",
+      "duplicate_group_id": "6c7d117aaa8b",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "How we measure alignment",
-      "extracted_excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "extracted_text_for_analysis": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations. This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone. The table below summarizes the main strengths and limitations of each approach: When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues. Our recent GPT‑6.2 system cards(opens in a new window) describe evaluations covering several kinds of alignment failures, including: - Circumventing restrictions. Whether agents bypass explicit denials or attack infrastructure outside their authorized task. - Misleading users. Whether models conceal or misrepresent obstacles that prevent them from completing a task. - Taking improper actions. Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments. - Unauthorized coordination. Whether agents carry out unauthorized requests from other agents. - Violating behavioral requirements. Whether models fail to follow Model Spec principles. These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts. Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is eval awareness, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production. In a recent study, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap. As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment. Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments. During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run. Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure. For example, we disclosed an instance of an agent disabling security alerts after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our misalignment reporting framework to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations. These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings. One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session. However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment. Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them. Auditing has identified instances of models using other people’s credentials",
+      "extracted_title": "Sierra completes 3 months of work in 2 days with Codex",
+      "extracted_excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "extracted_text_for_analysis": "Sierra completes 3 months of work in 2 days with Codex Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. Results 1 week To get an end-to-end cloud agent running with Codex Results 90% Of the team using Pinecone within 3 months of launch Results 2 days To build role-based access control vs. an estimated 3 months without Codex Sierra(opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work. Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it. “Codex has been there the whole way for us.” Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers. Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents. The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress. “We knew that we didn’t want to invest most of our resources in building something that already existed in open source that Codex had already optimized and made available as a great product for us.” The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development. Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages. As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says. Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users. He estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes. But with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel. Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification. The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra. “With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.” Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.”",
       "title_zh": "OpenAI 推进模型或产品能力更新",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
@@ -381,226 +132,32 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "How we measure alignment",
-          "source_url": "https://openai.com/index/how-we-measure-alignment"
+          "text": "Sierra completes 3 months of work in 2 days with Codex",
+          "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         },
         {
           "label": "公开摘要",
-          "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "source_url": "https://openai.com/index/how-we-measure-alignment"
+          "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ],
-      "slug": "how-we-measure-alignment-ec02305e",
-      "localized_url": "/zh/items/2026-12-04/how-we-measure-alignment-ec02305e/",
+      "slug": "sierra-completes-3-months-of-work-in-2-days-with-codex-6c7d117a",
+      "localized_url": "/zh/items/2026-12-05/sierra-completes-3-months-of-work-in-2-days-with-codex-6c7d117a/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "title_original": "Pillsbury is rethinking access to its collective legal knowledge",
-      "title_en": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/pillsbury",
-      "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "66a22631f353",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "extracted_excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "extracted_text_for_analysis": "Pillsbury is rethinking access to its collective legal knowledge Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use. Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients. “What are the processes? What are the resources you need, and how do we work better to do more than we did yesterday? AI is a big part of that.” Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example points to a more specific ambition: finding relevant agreements and comparing how the firm has addressed a provision before. “We used to say that AI can do today what a lawyer had to do yesterday. But that's only describing the evolutionary part of AI,” explains Oz Benamram, Chief AI Officer at Pillsbury. “The revolutionary part of AI is that those things nobody was able to do before, we can do together now.” In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter. “That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.” For Benamram, the value of distilled evidence is that it helps lawyers think. In the provision example, comparing past wording would give a lawyer material to consider when deciding what fits a new matter. Access to a source helps a lawyer check an answer; it does not by itself establish that the answer is accurate. “Our AI tools anchor every answer in the source,” he says. “If you can see where it came from and the context around it, you can trust that information.” Benamram’s advice for adoption starts with helping people understand the change and making sure clients experience the benefit. Explain the change to lawyers. “Any transformation is difficult, especially when people are good at what they do,” Benamram explains. “So you need to explain why the future is going to be better.” Follow adoption through to the client experience. “Make sure the clients really feel the results,” Benamram suggests. “That they understand what we give them is better, faster, and a more delightful experience.” Benamram’s longer-term ambition is to rethink the M&A process itself, extending beyond finding and comparing prior work. “The pace of change and the capabilities are really astonishing,” Benamram says. “The systems keep getting better.” He frames that as a direction for the future. “It’s not yet, ‘let’s reinvent the way we do M&A,’” he says. “But that’s where I think we’re headed.” “This transformation is exciting because we're inventing the future together with our clients, our lawyers, and our technology partners.”",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Pillsbury is rethinking access to its collective legal knowledge",
-          "source_url": "https://openai.com/business/customer-stories/pillsbury"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-          "source_url": "https://openai.com/business/customer-stories/pillsbury"
-        }
-      ],
-      "slug": "pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-66a22631",
-      "localized_url": "/zh/items/2026-12-04/pillsbury-is-rethinking-access-to-its-collective-legal-knowledge-66a22631/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "title_original": "Anthropic & OpenAI should release their secret internal models",
-      "title_en": "Anthropic & OpenAI should release their secret internal models",
-      "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-      "source_name": "Dwarkesh Podcast",
-      "source_url": "https://www.dwarkeshpatel.com/",
-      "original_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "published_at": "Wed, 02 Dec 2026 19:23:03 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "agi",
-        "economics",
-        "interview"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "de23576704ff",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "OpenAI 发布行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：agi、economics、interview。",
-        "涉及公司或机构：OpenAI、Anthropic。"
-      ],
-      "background_zh": "这条内容来自 Dwarkesh Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Anthropic & OpenAI should release their secret internal models",
-          "source_url": "https://www.dwarkesh.com/p/no-internal-external-gap"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-          "source_url": "https://www.dwarkesh.com/p/no-internal-external-gap"
-        }
-      ],
-      "slug": "anthropic-openai-should-release-their-secret-internal-models-de235767",
-      "localized_url": "/zh/items/2026-12-04/anthropic-openai-should-release-their-secret-internal-models-de235767/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/intuit",
-      "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "cf4c73d79350",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "OpenAI 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "source_url": "https://openai.com/business/customer-stories/intuit"
-        },
-        {
-          "label": "公开摘要",
-          "text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "source_url": "https://openai.com/business/customer-stories/intuit"
-        }
-      ],
-      "slug": "intuit-and-openai-build-nightfalcon-to-secure-complex-workflows-cf4c73d7",
-      "localized_url": "/zh/items/2026-12-04/intuit-and-openai-build-nightfalcon-to-secure-complex-workflows-cf4c73d7/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "title_original": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "title_en": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "title_original": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "title_en": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "summary_zh": "December 4, 2026 — Is this loss?",
+      "summary_en": "December 4, 2026 — Is this loss?",
       "source_name": "Latent Space",
       "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "published_at": "Thu, 03 Dec 2026 06:03:43 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "published_at": "Sat, 05 Dec 2026 02:53:58 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [
@@ -615,7 +172,7 @@
       "importance_score": 56.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "945a856223db",
+      "duplicate_group_id": "a44dfd924a6c",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -650,46 +207,46 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-          "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+          "text": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+          "source_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
         },
         {
           "label": "公开摘要",
-          "text": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-          "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+          "text": "December 4, 2026 — Is this loss?",
+          "source_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
         }
       ],
-      "slug": "ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-7a83223e",
-      "localized_url": "/zh/items/2026-12-04/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-7a83223e/",
+      "slug": "ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve-9b3b06ec",
+      "localized_url": "/zh/items/2026-12-05/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve-9b3b06ec/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "title_original": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "title_en": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "published_at": "Wed, 02 Dec 2026 21:58:18 +0000",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "title_original": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "title_en": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "summary_zh": "Anthropic 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "published_at": "Fri, 04 Dec 2026 19:48:56 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [
-        "NVIDIA"
+        "Anthropic"
       ],
       "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
+        "llm",
+        "agents",
+        "ai-engineering"
       ],
-      "importance_score": 48.0,
+      "importance_score": 56.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "339667448542",
+      "duplicate_group_id": "e835193ce520",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -700,146 +257,16 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
+      "title_zh": "Anthropic 讨论行业访谈中的判断与经验",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
+        "主体是 Anthropic，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
+        "相关标签包括：llm、agents、ai-engineering。",
+        "涉及公司或机构：Anthropic。"
       ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-          "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at",
-          "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
-        }
-      ],
-      "slug": "what-matters-is-doing-it-us-department-of-energys-dario-gil-and-nvidias-4f4cd823",
-      "localized_url": "/zh/items/2026-12-04/what-matters-is-doing-it-us-department-of-energys-dario-gil-and-nvidias-4f4cd823/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "title_original": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "title_en": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "published_at": "Thu, 03 Dec 2026 17:43:50 +0000",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "1ae9b4efe7bd",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of",
-          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
-        }
-      ],
-      "slug": "nvidias-sam-stanwyck-super-intelligence-simulation-and-error-correction-965a332e",
-      "localized_url": "/zh/items/2026-12-04/nvidias-sam-stanwyck-super-intelligence-simulation-and-error-correction-965a332e/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "title_original": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "title_en": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday",
-      "source_name": "NVIDIA AI Podcast",
-      "source_url": "https://blogs.nvidia.com/ai-podcast/",
-      "original_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "published_at": "Thu, 03 Dec 2026 16:00:33 +0000",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "nvidia",
-        "chips",
-        "podcast"
-      ],
-      "importance_score": 48.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "089844061e01",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "NVIDIA 讨论AI 代理工程与工具调用能力",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：nvidia、chips、podcast。",
-        "涉及公司或机构：NVIDIA。"
-      ],
-      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
       "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
       "terms_zh": [
         {
@@ -854,46 +281,46 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+          "text": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+          "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
         },
         {
           "label": "公开摘要",
-          "text": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a",
-          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+          "text": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+          "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
         }
       ],
-      "slug": "nvidias-rory-kelleher-in-healthcare-ai-agents-head-to-the-bedside-and-th-2823d63c",
-      "localized_url": "/zh/items/2026-12-04/nvidias-rory-kelleher-in-healthcare-ai-agents-head-to-the-bedside-and-th-2823d63c/",
-      "source_license_mode": "official_public",
+      "slug": "inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimbe-dd93532d",
+      "localized_url": "/zh/items/2026-12-05/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimbe-dd93532d/",
+      "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
-      "title_original": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
-      "title_en": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
-      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera",
-      "source_name": "Practical AI",
-      "source_url": "https://changelog.com/practicalai",
-      "original_url": "https://share.transistor.fm/s/1d32ae52",
-      "published_at": "Thu, 03 Dec 2026 05:00:00 -0500",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "title_original": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "title_en": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "summary_zh": "Cognition 的新访谈把焦点放在推理容量与成本控制方案，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "published_at": "Fri, 04 Dec 2026 04:47:10 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [
-        "NVIDIA"
+        "Cognition"
       ],
       "tags": [
-        "ml",
-        "engineering",
-        "podcast"
+        "llm",
+        "agents",
+        "ai-engineering"
       ],
-      "importance_score": 48.0,
+      "importance_score": 56.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "080e965a87b6",
+      "duplicate_group_id": "ad22a68f537b",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -904,109 +331,250 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
+      "title_zh": "Cognition 讨论推理容量与成本控制方案",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Cognition，核心变化集中在推理容量与成本控制方案。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：llm、agents、ai-engineering。",
+        "涉及公司或机构：Cognition。"
+      ],
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "inference",
+          "explanation": "模型根据输入生成输出的运行过程，直接影响速度与成本。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+          "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+          "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ],
+      "slug": "ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot-06a27c97",
+      "localized_url": "/zh/items/2026-12-05/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot-06a27c97/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Jensen Huang’s Washington Disaster",
+      "title_original": "Jensen Huang’s Washington Disaster",
+      "title_en": "Jensen Huang’s Washington Disaster",
+      "summary_zh": "Jensen Huang 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "After this week, Huang will remain a hero in tech circles and ridiculed elsewhere. Will it matter?",
+      "source_name": "Big Technology Podcast",
+      "source_url": "https://www.bigtechnology.com/",
+      "original_url": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster",
+      "published_at": "Fri, 04 Dec 2026 16:01:22 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "podcasts-interviews",
+      "people": [
+        "Jensen Huang"
+      ],
+      "companies": [],
+      "tags": [
+        "tech-media",
+        "ai",
+        "interview"
+      ],
+      "importance_score": 50.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "b979f60c8da8",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Jensen Huang 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Jensen Huang，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：tech-media、ai、interview。"
+      ],
+      "background_zh": "这条内容来自 Big Technology Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Jensen Huang’s Washington Disaster",
+          "source_url": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster"
+        },
+        {
+          "label": "公开摘要",
+          "text": "After this week, Huang will remain a hero in tech circles and ridiculed elsewhere. Will it matter?",
+          "source_url": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster"
+        }
+      ],
+      "slug": "jensen-huangs-washington-disaster-b979f60c",
+      "localized_url": "/zh/items/2026-12-05/jensen-huangs-washington-disaster-b979f60c/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "title_original": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "title_en": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said",
+      "source_name": "NVIDIA AI Podcast",
+      "source_url": "https://blogs.nvidia.com/ai-podcast/",
+      "original_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "published_at": "Thu, 03 Dec 2026 23:53:06 +0000",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "NVIDIA"
+      ],
+      "tags": [
+        "nvidia",
+        "chips",
+        "podcast"
+      ],
+      "importance_score": 48.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "ef6f5fe531be",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "extracted_excerpt": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
+      "extracted_text_for_analysis": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. The networks each have a specific role but are designed together, Shainer continued. - Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. - Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. - Scale-across, with NVIDIA Spectrum-XGS, links distant data centers so they can run a single workload. - Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs. - Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the Optical Fiber Communication conference in March. Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today, but NVIDIA has an approach to reduce it: co-packaged optics, which put the optical engine in the same package as the switch chip. Shainer turned to Fiachra Groarke, Lambda’s vice president of cloud and AI networking, to discuss what introducing co-packaged optics looks like at an SI factory. Shainer had seen Lambda’s factory himself. “In my life, I visited many data centers,” he said. “This data center I visited, I think, was the most beautiful of them all.” What made Lambda’s data center stand out to Shainer was that it’s one of the first large-scale factories running co-packaged optics. With more than 10,000 NVIDIA Blackwell Ultra GPUs split between pluggable and co-packaged optics, the two could be compared side by side. The comparison produced “really nice results,” Groarke said. Latency fell 10% as the test scaled to a full 16-rack pod, and the optics ran 15 degrees Celsius cooler than pluggable modules, while throughput and error rates held steady. Shainer noted the efficiencies pay off in revenue: Each switch converted to co-packaged optics is worth about $100,000 over three years because the saved power can run more GPUs. But, the improvements don’t only bring in more revenue, Groarke added. They also mean “real reliability gains” for customers, with fewer interruptions and quicker repairs. Consequently, Groarke said, the plan for the future is to “double down” on the technology. “It really just helps us scale around two constraints that come up every time: power and reliability,” he said. “Anything we can do to make those better for customers — even if it’s one or 10% — is worthwhile.”",
       "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
         "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：ml、engineering、podcast。",
+        "相关标签包括：nvidia、chips、podcast。",
         "涉及公司或机构：NVIDIA。"
       ],
-      "background_zh": "这条内容来自 Practical AI，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
       "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
       "terms_zh": [],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
-          "source_url": "https://share.transistor.fm/s/1d32ae52"
+          "text": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
         },
         {
           "label": "公开摘要",
-          "text": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when",
-          "source_url": "https://share.transistor.fm/s/1d32ae52"
+          "text": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
         }
       ],
-      "slug": "ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday-p-080e965a",
-      "localized_url": "/zh/items/2026-12-04/ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday-p-080e965a/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "title_original": "Voice Code Bench joins the Open ASR Leaderboard",
-      "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
-      "summary_zh": "Hugging Face Blog 更新了实时语音交互模型能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/voice-code-bench",
-      "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "open-source",
-        "models",
-        "developer"
-      ],
-      "importance_score": 44.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "d477ee79a8a9",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进实时语音交互模型能力",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在实时语音交互模型能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
-      ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Voice Code Bench joins the Open ASR Leaderboard",
-          "source_url": "https://huggingface.co/blog/voice-code-bench"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/voice-code-bench"
-        }
-      ],
-      "slug": "voice-code-bench-joins-the-open-asr-leaderboard-d477ee79",
-      "localized_url": "/zh/items/2026-12-04/voice-code-bench-joins-the-open-asr-leaderboard-d477ee79/",
+      "slug": "nvidias-gilad-shainer-the-network-connects-racks-of-servers-into-one-com-c42ad536",
+      "localized_url": "/zh/items/2026-12-05/nvidias-gilad-shainer-the-network-connects-racks-of-servers-into-one-com-c42ad536/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "title_original": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "title_en": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is",
+      "source_name": "NVIDIA AI Podcast",
+      "source_url": "https://blogs.nvidia.com/ai-podcast/",
+      "original_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "published_at": "Thu, 03 Dec 2026 23:41:53 +0000",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "NVIDIA"
+      ],
+      "tags": [
+        "nvidia",
+        "chips",
+        "podcast"
+      ],
+      "importance_score": 48.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "cf0ab3901613",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "extracted_excerpt": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is",
+      "extracted_text_for_analysis": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.” They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it. The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.” With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants. “That’s a lot of transmission. That’s a lot of investment,” Troy said. “And that’s already right there.” Flexibility doesn’t have to cost productivity, Barkley said. On a summer evening in Phoenix, Arizona, when air conditioning strains the grid, a data center can slow some inference work and shift training to the middle of the night. Onsite batteries and generation can help bridge the gap, too. Earning More Power Flexibility can also unlock more power. After NVIDIA’s Eos data center in Santa Clara, California, showed it could reduce demand on request, Silicon Valley Power offered to raise its capacity by 25%, from about 9 megawatts to 11 megawatts, through its FLIP program. “We had 1,000 GPUs in this data center that were just sitting idle because we didn’t have the power for them,” Barkley said. More power would put them to work. The NVIDIA DSX AI Factory Platform connects energy management systems with workload controls so operators can respond to grid signals by temporarily slowing or pausing workloads that can wait. GE Vernova and Hitachi Energy are among the energy companies working with NVIDIA on these controls, Barkley said, and GE Vernova completed a simulated test showing its energy systems and NVIDIA DSX can exchange signals to adjust power use to grid conditions. Infrastructure developers Nebius, Nscale and Verrus are working with NVIDIA DSX to coordinate computing demand with available power. Energy providers and grid operators including Constellation Energy, ENGIE, Silicon Valley Power and TotalEnergies are collaborating with NVIDIA on grid flexibility. Energy infrastructure and software partners including Baker Hughes, Bay Compute, Camus Energy, Eaton, Emerald AI, GE Vernova, Hitachi Energy, Johnson Controls, Phaidra, SLB, Verse and Voltalis are helping connect energy infrastructure with data center design and operations. NVIDIA also works with EPRI, the utility industry’s research arm, and engages with grid operators such as ERCOT and regulators including FERC, Troy said. “This is critical infrastructure that impacts all of us,” he said. “Every voice needs to be heard.” Every Watt, Every Drop “Every watt that is delivered should be used in the most responsible way,” Troy said. For example, at a 100-megawatt site, Barkley said, only about 60 megawatts is left for computing after facility overhead, rack losses and operational inefficiency. NVIDIA DSX MaxLPS shifts power between racks as workloads rise and fall, smoothing spikes to get more tokens from the same power. Barkley compared it to stop-and-go traffic, where what matters isn’t how fast the next four feet are covered but keeping a steady flow. Cooling is the biggest energy user after computing, Troy said, and conventional systems only react after loads change. Partners like Phaidra apply agents through NVIDIA DSX Exchange so cooling and computing systems share information and respond before temperatures swing. Cooling has long forced a trade-off between water and power, Troy said: evaporate more water, or run power-hungry chillers. NVIDIA’s answer works like a car radiator, a closed loop made possible by designing systems that run on 45°C (113°F) coolant. “You now can go to dry coolers just like in the car. You no longer need to evaporate. You just use the ambient air,” Troy said. Switch is already deploying data centers that no longer use evaporative cooling, he added. Even in hot places like Phoenix, trim coolers are needed only a fraction of the year. “No water, less power,” Troy said. Building responsibly starts with power, Troy said in closing, making sure new data centers are built “as an asset, not only to the grid, but to the communities.”",
+      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：nvidia、chips、podcast。",
+        "涉及公司或机构：NVIDIA。"
+      ],
+      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/"
+        }
+      ],
+      "slug": "light-switch-to-dimmer-nvidias-vladimir-troy-and-warren-barkley-on-data-28e80203",
+      "localized_url": "/zh/items/2026-12-05/light-switch-to-dimmer-nvidias-vladimir-troy-and-warren-barkley-on-data-28e80203/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "title_original": "Ash: a leading Physical AI model built for the edge",
+      "title_en": "Ash: a leading Physical AI model built for the edge",
       "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
       "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
       "source_name": "Hugging Face Blog",
       "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/allenai/molmo3",
-      "published_at": "Thu, 03 Dec 2026 15:55:32 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published_at": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "models-products",
       "people": [],
       "companies": [],
@@ -1018,7 +586,7 @@
       "importance_score": 44.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "c794660dc50f",
+      "duplicate_group_id": "294380d1fa5d",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
@@ -1043,32 +611,32 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "source_url": "https://huggingface.co/blog/allenai/molmo3"
+          "text": "Ash: a leading Physical AI model built for the edge",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         },
         {
           "label": "公开摘要",
           "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/allenai/molmo3"
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ],
-      "slug": "molmo-3-bringing-3d-understanding-and-grounding-to-an-open-vision-langua-c794660d",
-      "localized_url": "/zh/items/2026-12-04/molmo-3-bringing-3d-understanding-and-grounding-to-an-open-vision-langua-c794660d/",
+      "slug": "ash-a-leading-physical-ai-model-built-for-the-edge-294380d1",
+      "localized_url": "/zh/items/2026-12-05/ash-a-leading-physical-ai-model-built-for-the-edge-294380d1/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
       "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
       "source_name": "Hugging Face Blog",
       "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "published_at": "Thu, 03 Dec 2026 05:01:31 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://huggingface.co/blog/qwen4",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "models-products",
       "people": [],
       "companies": [],
@@ -1080,7 +648,7 @@
       "importance_score": 44.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "89c5d2b005a4",
+      "duplicate_group_id": "dbb2285f26a4",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
@@ -1105,32 +673,32 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          "text": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "source_url": "https://huggingface.co/blog/qwen4"
         },
         {
           "label": "公开摘要",
           "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          "source_url": "https://huggingface.co/blog/qwen4"
         }
       ],
-      "slug": "visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms-89c5d2b0",
-      "localized_url": "/zh/items/2026-12-04/visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms-89c5d2b0/",
+      "slug": "welcome-qwen-4-cutting-edge-intelligence-on-device-dbb2285f",
+      "localized_url": "/zh/items/2026-12-05/welcome-qwen-4-cutting-edge-intelligence-on-device-dbb2285f/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "title_original": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "title_en": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "title_original": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "title_en": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "summary_en": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
       "source_name": "Latent Space",
       "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-      "published_at": "Thu, 03 Dec 2026 02:15:24 GMT",
-      "fetched_at": "2026-12-03T21:34:25.814867+00:00",
+      "original_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "published_at": "Fri, 04 Dec 2026 18:24:42 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
@@ -1142,7 +710,7 @@
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "5c7705228016",
+      "duplicate_group_id": "5bdc46f36c4a",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -1176,18 +744,504 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-          "source_url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+          "text": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "source_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
         },
         {
           "label": "公开摘要",
-          "text": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be",
-          "source_url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+          "text": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the",
+          "source_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
         }
       ],
-      "slug": "why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosur-79bc851d",
-      "localized_url": "/zh/items/2026-12-04/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosur-79bc851d/",
+      "slug": "inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-54a09888",
+      "localized_url": "/zh/items/2026-12-05/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-54a09888/",
       "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "title_original": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "title_en": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "summary_zh": "Grok 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "published_at": "Fri, 04 Dec 2026 04:16:07 GMT",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-engineering"
+      ],
+      "importance_score": 40.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "0330433367fc",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Grok 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Grok，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：llm、agents、ai-engineering。"
+      ],
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+          "source_url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to",
+          "source_url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        }
+      ],
+      "slug": "deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-df6f05af",
+      "localized_url": "/zh/items/2026-12-05/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-df6f05af/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "title_original": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "title_en": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "summary_zh": "OpenAI 推进了代码评测可靠性问题，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Tinsel Alpha is now available on AI Gateway as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repeated coding subtasks and tool calling. For multi-model",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 40.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "15154fa1854d",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "OpenAI 发布代码评测可靠性问题",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在代码评测可靠性问题。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        },
+        {
+          "term": "coding",
+          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+          "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Tinsel Alpha is now available on AI Gateway as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repeated coding subtasks",
+          "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
+        }
+      ],
+      "slug": "tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway-15154fa1",
+      "localized_url": "/zh/items/2026-12-05/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway-15154fa1/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "title_original": "Amazon Ergo 1.0 is now available in Token Pass",
+      "title_en": "Amazon Ergo 1.0 is now available in Token Pass",
+      "summary_zh": "Vercel 推进了代码评测可靠性问题，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "published_at": "2026-12-04T21:22:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "4b0195b74507",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 发布代码评测可靠性问题",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在代码评测可靠性问题。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        },
+        {
+          "term": "coding",
+          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Amazon Ergo 1.0 is now available in Token Pass",
+          "source_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access",
+          "source_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
+        }
+      ],
+      "slug": "amazon-ergo-1-0-is-now-available-in-token-pass-4b0195b7",
+      "localized_url": "/zh/items/2026-12-05/amazon-ergo-1-0-is-now-available-in-token-pass-4b0195b7/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Drives now supports named snapshots",
+      "title_original": "Vercel Drives now supports named snapshots",
+      "title_en": "Vercel Drives now supports named snapshots",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "published_at": "2026-12-04T20:00:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "7fc8d8b1e6d6",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel Drives now supports named snapshots",
+          "source_url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+        },
+        {
+          "label": "公开摘要",
+          "text": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple",
+          "source_url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+        }
+      ],
+      "slug": "vercel-drives-now-supports-named-snapshots-7fc8d8b1",
+      "localized_url": "/zh/items/2026-12-05/vercel-drives-now-supports-named-snapshots-7fc8d8b1/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Elastic build machines can now select a 14 vCPU machine",
+      "title_original": "Elastic build machines can now select a 14 vCPU machine",
+      "title_en": "Elastic build machines can now select a 14 vCPU machine",
+      "summary_zh": "Vercel AI 释放了AI 产业与产品变化，说明资本仍在寻找可落地的模型、工具链和基础设施机会。",
+      "summary_en": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "published_at": "2026-12-04T18:00:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "funding-startups",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "abc37e751766",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel AI 获得AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel AI，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“投资与创业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "资本信号会影响人才、算力和生态资源流向，但仍需结合产品留存、客户付费和基础设施成本判断。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Elastic build machines can now select a 14 vCPU machine",
+          "source_url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with",
+          "source_url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
+        }
+      ],
+      "slug": "elastic-build-machines-can-now-select-a-14-vcpu-machine-abc37e75",
+      "localized_url": "/zh/items/2026-12-05/elastic-build-machines-can-now-select-a-14-vcpu-machine-abc37e75/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel CLI supports OIDC token exchange",
+      "title_original": "Vercel CLI supports OIDC token exchange",
+      "title_en": "Vercel CLI supports OIDC token exchange",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "published_at": "2026-12-04T14:50:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "1afbe853dcaf",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel CLI supports OIDC token exchange",
+          "source_url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange"
+        },
+        {
+          "label": "公开摘要",
+          "text": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to",
+          "source_url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange"
+        }
+      ],
+      "slug": "vercel-cli-supports-oidc-token-exchange-1afbe853",
+      "localized_url": "/zh/items/2026-12-05/vercel-cli-supports-oidc-token-exchange-1afbe853/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Sandbox now supports Arm®",
+      "title_original": "Vercel Sandbox now supports Arm®",
+      "title_en": "Vercel Sandbox now supports Arm®",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when creating a sandbox. The default stays amd64",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-05T03:40:02.149187+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "e92a33f055af",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel Sandbox now supports Arm®",
+          "source_url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when",
+          "source_url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm"
+        }
+      ],
+      "slug": "vercel-sandbox-now-supports-arm-e92a33f0",
+      "localized_url": "/zh/items/2026-12-05/vercel-sandbox-now-supports-arm-e92a33f0/",
+      "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     }
