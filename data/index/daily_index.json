@@ -1,7 +1,357 @@
 {
-  "updated_at": "2026-12-05T03:40:03.348804+00:00",
-  "count": 170,
+  "updated_at": "2026-12-06T03:17:07.413090+00:00",
+  "count": 171,
   "briefs": [
+    {
+      "date": "2026-12-06",
+      "title_zh": "AI 新闻简报 · 2026-12-06",
+      "title_en": "English AI News Brief · 2026-12-06",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 147 条，入选 5 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 147 previously displayed items excluded, and 5 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 147,
+      "selected_count": 5,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "fetched_at": "2026-12-06T03:17:06.147590+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI",
+            "Anthropic"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "819f28e69b8a",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "extracted_excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "extracted_text_for_analysis": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement(opens in a new window). We strongly support the government’s call(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography(opens in a new window). AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier. We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week(opens in a new window), slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI、Anthropic。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+              "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+              "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            }
+          ],
+          "slug": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-819f28e6",
+          "localized_url": "/zh/items/2026-12-06/joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogr-819f28e6/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "title_original": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "title_en": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "summary_zh": "Community Wisdom 308",
+          "summary_en": "Community Wisdom 308",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "published_at": "Sat, 05 Dec 2026 17:02:08 GMT",
+          "fetched_at": "2026-12-06T03:17:06.147590+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "3fb5e55cf48d",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance",
+              "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Community Wisdom 308",
+              "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy"
+            }
+          ],
+          "slug": "community-wisdom-missing-the-joy-of-building-career-growth-vs-financial-3fb5e55c",
+          "localized_url": "/zh/items/2026-12-06/community-wisdom-missing-the-joy-of-building-career-growth-vs-financial-3fb5e55c/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "StepFun Step 5 API: pricing, context window and code",
+          "title_original": "StepFun Step 5 API: pricing, context window and code",
+          "title_en": "StepFun Step 5 API: pricing, context window and code",
+          "summary_zh": "Together AI 更新了开发者接口与平台能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+          "source_name": "Together AI Blog",
+          "source_url": "https://www.together.ai/blog",
+          "original_url": "https://www.together.ai/blog/step-5-api",
+          "published_at": "Sat, 05 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-06T03:17:06.147590+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "Together AI"
+          ],
+          "tags": [
+            "infra",
+            "models"
+          ],
+          "importance_score": 26.0,
+          "freshness_score": 72.0,
+          "credibility_score": 76.0,
+          "duplicate_group_id": "4fae83403793",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "StepFun Step 5 API: pricing, context window and code",
+          "extracted_excerpt": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+          "extracted_text_for_analysis": "- What Step 5 is: Step 5 is StepFun's flagship model for agentic work, with a 1M-token context window and text and image input. - Step 5 API pricing: On Together AI, Step 5 costs \\$1.00 per 1M input tokens, \\$0.10 per 1M cached input tokens and \\$2.70 per 1M output tokens. - How to call it: Send the model string stepfun-ai/Step-5 to the chat completions API on Together Serverless Inference with your API key. - What a job costs: A request with 10,000 input and 2,000 output tokens costs \\$0.0154, and a first read of a 200,000-token document costs \\$0.2054. Step 5 is a model from StepFun with a 1M-token context window, and you can call it on Together Serverless Inference with the model string stepfun-ai/Step-5. This guide covers what Step 5 is, what it costs per token and per job, how the results StepFun reports for it compare with Step 5 Preview, and three requests with code: a chat completion, a tool call and an image request. It also reports what we measured on the endpoint: how often follow-up requests read from cache, what one request of 894,064 input tokens cost, and how the tool-calling sample behaved across repeated runs. What Step 5 is StepFun describes Step 5 as an upgraded version of its flagship model for agentic work, shaped by developer and user feedback on Step 5 Preview (StepFun's announcement). When Step 5 reasons before it answers, the reply returns that reasoning in a reasoning_content field next to the answer, and the usage block of every reply reports the token counts for the request. Step 5 API pricing Those token counts are what Step 5 is billed on, at three rates on serverless inference. The cached rate comes from prompt caching, which is automatic. When a request starts with the same tokens as an earlier request, the shared prefix is read from cache and billed at \\$0.10 per 1M tokens, so reference material belongs at the start of a prompt and the question at the end. We tested that shape in nine series of requests. Each series opened with a first request of about 39,000 tokens whose reference text was new to the endpoint, and every follow-up began with the same reference text and ended with a short question or the next turn of a conversation, sent 3 to 11 seconds after the request before it. The series ran from one follow-up to 20, for 60 follow-ups in all, and 52 of them read about 95% of their input tokens from cache. The eight that read 0 tokens from cache were each the first or second follow-up in their series. Seven of the 15 first and second follow-ups read from cache, and so did all 45 requests from the third follow-up on. Caching is best effort, and cache entries typically last about an hour. The usage block of each reply reports the split. This one is from a follow-up request that read from cache, with a prompt of 38,752 tokens in total, trimmed to its token counts: At the three rates, that request cost \\$0.0059 for input and output together. Its output count includes the model's reasoning, which was 93 of the 123 tokens. The first request in the same series sent 38,757 input tokens with 0 cached, returned 62 output tokens and cost \\$0.0389. What a Step 5 job costs A job's cost is its input tokens and its output tokens, reasoning included, each multiplied by its rate. The table works that out for five sizes of job. The 2,000 output tokens in each row are an example size with reasoning included, so scale a row by the completion_tokens your own requests return. The cached row takes its share from our 38,752-token test, where the cache covered 36,864 tokens and the remaining 1,888, the question among them, were billed at the input rate. We also ran one request near the size of the last row: 894,064 input tokens of reference text, with one fact placed in the middle and a question about it at the end. Step 5 returned the fact in 48 output tokens, and the request cost \\$0.8942, of which \\$0.8941 was input. Step 5 vs Step 5 Preview How many output tokens a task takes is one of the measures in StepFun's announcement, which compares Step 5 with Step 5 Preview, the release it follows, on StepFun's own evaluations. With each score, the announcement gives the change in output tokens per task as a percentage, and the table lists three of those evaluations as StepFun reports them. Those per-task figures come from StepFun's evaluations. For a task of your own, the count is the sum of completion_tokens across the requests the task makes, and each request in the next section returns that field. Call the Step 5 API We ran each code sample in this section against stepfun-ai/Step-5 on serverless inference as written. Each one reads a Together AI API key from the TOGETHER_API_KEY environment variable. A chat completion is one POST request: The reply holds the answer in choices[0].message.content and the reasoning in choices[0].message.reasoning_content. For this prompt, the usage block reported 42 input tokens and 522 output tokens, 402 of them reasoning, which comes to about \\$0.0015. The same request with the Together Python SDK, after pip install together. Our runs used together 3.6.0: Clients built on the OpenAI SDK take the same request once the base URL is set to https://api.together.ai/v1 and the API key is your Together AI key. Tool calling with Step 5 Step 5 supports function calling through the standard tools parameter. When a reply contains tool calls, append that reply to the message history as returned, add one tool message for each call, and call the model again until it answers in text. The sample runs that loop with a stand-in function for the database. We ran this sample 20 times. In 19 runs the first reply called run_sql with a query that joins the two tables and totals each customer's orders, and the loop ended on the second call with an answer in text. In the other run Step 5 answered in text on the first call, and the loop printed that answer. Appending the reply as returned keeps its reasoning_content in the history, and the sample prints whether the field is present. It was present in 13 of the 19 tool-call replies, and in the other six the field was null. Reasoning that you send back in the history is billed as input on later calls. Image input with Step 5 Step 5 accepts an image as an image_url block in the message content, next to the text of the question: For this screenshot of a project board, Step 5 returned the four column titles, To Do, In Progress, Review, Done. Try Step 5 on Together AI To try the model in the browser, open Step 5 in the playground. For production traffic, the rate limits page in the docs covers how serverless inference responds under high demand and how to retry. Where the numbers come from The prices and limits in this guide are Together AI's current rates for Step 5 as of December 2026, and the pricing page shows the live rates if they change. The scores and token figures for Step 5 and Step 5 Preview are StepFun's, from its announcement. Job costs are those rates multiplied by token counts, and the costs",
+          "title_zh": "Together AI 推进开发者接口与平台能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Together AI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Together AI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：infra、models。",
+            "涉及公司或机构：Together AI。"
+          ],
+          "background_zh": "这条内容来自 Together AI Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "StepFun Step 5 API: pricing, context window and code",
+              "source_url": "https://www.together.ai/blog/step-5-api"
+            },
+            {
+              "label": "公开摘要",
+              "text": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+              "source_url": "https://www.together.ai/blog/step-5-api"
+            }
+          ],
+          "slug": "stepfun-step-5-api-pricing-context-window-and-code-4fae8340",
+          "localized_url": "/zh/items/2026-12-06/stepfun-step-5-api-pricing-context-window-and-code-4fae8340/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Connect adds Jira webhook events",
+          "title_original": "Vercel Connect adds Jira webhook events",
+          "title_en": "Vercel Connect adds Jira webhook events",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+          "published_at": "2026-12-04T00:00:00.000Z",
+          "fetched_at": "2026-12-06T03:17:06.147590+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b4f3a6c185ef",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Vercel Connect adds Jira webhook events",
+          "extracted_excerpt": "Vercel Connect now supports webhook triggers for Jira, covering all 20 dynamic webhook events with automatic webhook renewal.",
+          "extracted_text_for_analysis": "Vercel Connect now supports webhook triggers for Jira. Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days, but Connect uses your token to renew them automatically. To enable triggers from the CLI, pass your Jira site ID, JQL filter, and events in a file with --trigger-input, then attach a project to receive them. Run vercel connect create jira --help --json to see the fields the file expects. vercel connect create jira --name acme-jiravercel connect update jira/acme-jira --triggers --trigger-input @triggers.jsonvercel connect attach jira/acme-jira --triggers --trigger-path /api/jira-events Create a Jira connector and authorize it, then enable triggers and attach a project. Read the Connect triggers documentation and the Vercel Connect CLI reference to get started.",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Connect adds Jira webhook events",
+              "source_url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across",
+              "source_url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events"
+            }
+          ],
+          "slug": "vercel-connect-adds-jira-webhook-events-b4f3a6c1",
+          "localized_url": "/zh/items/2026-12-06/vercel-connect-adds-jira-webhook-events-b4f3a6c1/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel CDN adds cache bypass rules for frameworks",
+          "title_original": "Vercel CDN adds cache bypass rules for frameworks",
+          "title_en": "Vercel CDN adds cache bypass rules for frameworks",
+          "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+          "published_at": "2026-12-03T18:08:00.000Z",
+          "fetched_at": "2026-12-06T03:17:06.147590+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "92b4b5db7977",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Vercel CDN adds cache bypass rules for frameworks",
+          "extracted_excerpt": "Frameworks can now add afterCacheBypass rules through the Build Output API that serve or bypass a cached page based on request and cached response headers.",
+          "extracted_text_for_analysis": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API, which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching. { \"version\": 3, \"afterCacheBypass\": [ { \"name\": \"HTML Limited Bots\", \"hasAll\": [ { \"type\": \"request.header\", \"key\": \"user-agent\", \"value\": { \"re\": \"Bingbot|Discordbot|Slackbot|Twitterbot|WhatsApp\" } }, { \"type\": \"cache.response.header\", \"key\": \"x-has-head-metadata\", \"value\": { \"eq\": \"0\" } } ] } ]} Bypass the cache for HTML-limited bots when the cached page is missing metadata Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with x-vercel-cache: BYPASS. If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or server-rendered pages. Next.js is the first framework to use these rules. Previously, on partially prerendered pages, Next.js bypassed the cache for every request from HTML-limited bots such as Bingbot and Slackbot. These bots need complete metadata, and Next.js could not tell whether the cached page included it. Next.js 16.5 bypasses only when the metadata is missing, with no configuration beyond upgrading. On nextjs.org, over 70% of those requests are now cache hits. Read the afterCacheBypass documentation to configure your first rule.",
+          "title_zh": "Vercel 推进开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            },
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel CDN adds cache bypass rules for frameworks",
+              "source_url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can",
+              "source_url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+            }
+          ],
+          "slug": "vercel-cdn-adds-cache-bypass-rules-for-frameworks-92b4b5db",
+          "localized_url": "/zh/items/2026-12-06/vercel-cdn-adds-cache-bypass-rules-for-frameworks-92b4b5db/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-05",
       "title_zh": "AI 新闻简报 · 2026-12-05",
