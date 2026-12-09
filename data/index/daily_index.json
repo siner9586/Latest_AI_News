@@ -1,7 +1,962 @@
 {
-  "updated_at": "2026-12-08T07:44:55.449824+00:00",
-  "count": 173,
+  "updated_at": "2026-12-09T06:47:32.994524+00:00",
+  "count": 174,
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "title_zh": "AI 新闻简报 · 2026-12-09",
+      "title_en": "English AI News Brief · 2026-12-09",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 136 条，入选 14 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 136 previously displayed items excluded, and 14 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 136,
+      "selected_count": 14,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "title_original": "Scaling a coordinated response to critical vulnerabilities",
+          "title_en": "Scaling a coordinated response to critical vulnerabilities",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "32a73805d662",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Scaling a coordinated response to critical vulnerabilities",
+          "extracted_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "extracted_text_for_analysis": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers. We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it. Some of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them. We’re continuing to coordinate the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready. Recently, Adam Kues of Searchlight Cyber’s research team(opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers. The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because the two products use that software differently, confirming that one was vulnerable told us relatively little about the risk to the other. This is where AI can take on some of the most labor-intensive work in a security investigation. Researchers often need to install and configure multiple versions of the same software, compare how they behave and verify which versions and configurations are affected. We used Codex to analyze the binaries for both products and independently verified our findings in controlled research environments on systems we owned. On the Exchange server we tested, an attacker could run code without signing in (unauthenticated remote code execution, or RCE). On the SharePoint server we tested, doing so required an account with permission to add or edit site content. For a security team responsible for both systems, that distinction can change which servers they prioritize and how they protect them. We jointly reported our findings to Microsoft with Searchlight Cyber and notified the U.S. Cybersecurity and Infrastructure Security Agency (CISA). While Microsoft developed a patch, we also used Codex to design and test temporary protections in our lab. This work is especially important for organizations that may need time to test and deploy a security update across their systems. We expect discoveries like these to become increasingly common as AI gives researchers the ability to revisit decades of software and uncover flaws that might otherwise remain undiscovered for years. Attackers will increasingly have access to these capabilities, too. That gives defenders a narrowing window to get ahead. For vulnerabilities in widely used software, how quickly defenders can act often depends on how quickly many different organizations can work together. In October, we shared how researchers at Calif used one of our models to discover a critical vulnerability in PHP, one of the most widely used programming languages on the web. PHP’s maintainers led the fixes. We helped coordinate the response with Wiz, Cloudflare and others, worked with maintainers to test fixes and released a tool to help organizations identify potentially vulnerable versions of PHP. We want more of the people responsible for securing the world’s software to have access to the same capabilities that are accelerating vulnerability discovery. That’s why we’ve recently expanded Daybreak access for trusted security researchers, security companies, open source maintainers and organizations protecting essential services. Through Patch the Planet(opens in a new window), we’re helping open source maintainers investigate vulnerabilities and develop and test patches. With commercial software vendors and security providers, we’re working to assess the impact of vulnerabilities across products, coordinate disclosure and get fixes to customers faster. Because so much of the internet runs on shared software, a single discovery can help protect people and organizations around the world, including those without dedicated security teams of their own. For a small business running its own email server, the work of several research teams can arrive in the form of a single security update. As our models improve, one of the most important measures of progress will be how much we can shorten the time between discovering a vulnerability and getting a fix onto the systems people rely on. We’re grateful to Searchlight Cyber for sharing their discovery and working alongside us, and to Microsoft for moving quickly to protect customers.",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Scaling a coordinated response to critical vulnerabilities",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+              "source_url": "https://openai.com/index/vulnerability-response-with-ai"
+            }
+          ],
+          "slug": "scaling-a-coordinated-response-to-critical-vulnerabilities-32a73805",
+          "localized_url": "/zh/items/2026-12-09/scaling-a-coordinated-response-to-critical-vulnerabilities-32a73805/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "title_original": "Millennium expands access to OpenAI models and expertise",
+          "title_en": "Millennium expands access to OpenAI models and expertise",
+          "summary_zh": "OpenAI 更新了融资与资本投入信号，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/millennium-expands-openai-access",
+          "published_at": "Tue, 08 Dec 2026 05:00:00 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9d8294588bf0",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Millennium expands access to OpenAI models and expertise",
+          "extracted_excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "extracted_text_for_analysis": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm’s commitment to making leading commercial AI tools available to its employees. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact. The agreement with Millennium adds to OpenAI’s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more.",
+          "title_zh": "OpenAI 更新融资与资本投入信号",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在融资与资本投入信号。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Millennium expands access to OpenAI models and expertise",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+              "source_url": "https://openai.com/index/millennium-expands-openai-access"
+            }
+          ],
+          "slug": "millennium-expands-access-to-openai-models-and-expertise-9d829458",
+          "localized_url": "/zh/items/2026-12-09/millennium-expands-access-to-openai-models-and-expertise-9d829458/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "title_original": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "OpenAI",
+            "Perplexity"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "cc87b25e8611",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "extracted_excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "extracted_text_for_analysis": "Perplexity builds and secures AI search with Codex and Daybreak Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Perplexity(opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer. Computer coordinates models, including GPT‑6 Astra and GPT‑6 Sol, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. “We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.” “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task. Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says. Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important. Perplexity’s engineering team uses Codex and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate. He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.” Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate. Perplexity has been testing Cyber models and the Daybreak cybersecurity platform in extensive security reviews of its product and infrastructure. “Cyber and Daybreak have been a huge value to our security team.” Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address. From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’",
+          "title_zh": "OpenAI 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI、Perplexity。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+            },
+            {
+              "label": "公开摘要",
+              "text": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+              "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+            }
+          ],
+          "slug": "perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-cc87b25e",
+          "localized_url": "/zh/items/2026-12-09/perplexity-builds-and-secures-ai-search-with-codex-and-daybreak-cc87b25e/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "title_original": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "title_en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "summary_zh": "NVIDIA 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by",
+          "source_name": "NVIDIA AI Podcast",
+          "source_url": "https://blogs.nvidia.com/ai-podcast/",
+          "original_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "published_at": "Tue, 08 Dec 2026 16:12:03 +0000",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "NVIDIA",
+            "Perplexity"
+          ],
+          "tags": [
+            "nvidia",
+            "chips",
+            "podcast"
+          ],
+          "importance_score": 48.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "c04126a69788",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "extracted_excerpt": "NVIDIA accelerated computing and Nemotron open models power Perplexity’s agents from the cloud to the desktop, helping NVIDIA employees work faster while keeping agent access controlled.",
+          "extracted_text_for_analysis": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving thousands of sign-ups within four days. Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent. For enterprises, each layer handles a distinct part of the job: generating answers, choosing where work runs and controlling what an agent can access. Running Agents in the Cloud and on Device Orchestrating and running models at scale requires high-throughput, low-latency infrastructure across both the data center and the desktop. Perplexity uses NVIDIA technology for each: - Accelerated Cloud Inference: Perplexity’s core search engine, live web index and Perplexity API Platform run on NVIDIA GPUs in the cloud and are optimized with NVIDIA Dynamo, NVIDIA FlashInfer and custom NVIDIA CuTeDSL kernels. These software and silicon optimizations deliver the token throughput and cost efficiency needed to route complex enterprise queries across multiple models simultaneously. - Local-First Agents on NVIDIA: For teams running sensitive workloads on premises, Perplexity Portable Computer runs directly on DGX Spark and RTX Spark. Running Portable Computer locally enables zero-marginal-cost inference and keeps data fully private, while letting users enable hybrid escalation from local to cloud models when broader research is required. Open Models and Controls for Agent Access NVIDIA Nemotron powers key capabilities across Perplexity’s stack: - Multi-Model Orchestration: Nemotron open models including Nemotron 3.5 Super VL and Nemotron 3 Ultra are integrated into Perplexity Search — delivering advanced reasoning, efficient inference, and dynamic routing to the right model for each task. - Powering Local Agents: On NVIDIA DGX Spark, Portable Computer supports Nemotron 3.5 Bolt for local agent orchestration alongside the NVIDIA Nemotron 3.5 ASR model, allowing users to dictate prompts over private codebases and documents without data ever leaving the device. Perplexity is a member of the Nemotron Coalition and a contributor to the upcoming NVIDIA Nemotron 4 model family, announced at NVIDIA GTC Washington, D.C. Also announced at the event, Perplexity is harnessing OpenShell secure runtime to enforce isolated sandbox execution and policy governance for Perplexity Portable Computer on Windows. OpenShell establishes strict boundaries around file-system and network access, ensuring agent interactions with enterprise systems remain secure, auditable and compliant. NVIDIA Teams Put Perplexity Computer to Work Following an internal pilot, which ran more than two million sessions averaging 15 agent actions each, teams across worldwide field operations, GeForce business planning, autonomous vehicle engineering and IT are using Perplexity Computer to turn multi-step research and reporting into automated workflows: - Field and Executive Strategy: Teams connect internal context with external research to compress weekly strategic reporting from over an hour to minutes, while raising the accuracy of matching retail product listings from 95% to 99%. - Compliance and Operations Automation: Teams are using Perplexity Computer to automate cookie compliance checks, draft annual reviews, complete expense reports offline and create all-hands videos and presentations from existing materials. Together, NVIDIA and Perplexity are advancing the Perplexity Computer — from Nemotron open models and the OpenShell secure runtime to running agents at scale on the NVIDIA accelerated computing platform. Read Perplexity’s customer story on how NVIDIA teams use Perplexity Enterprise, and explore OpenShell and NVIDIA Nemotron to build secure enterprise agents.",
+          "title_zh": "NVIDIA 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：nvidia、chips、podcast。",
+            "涉及公司或机构：NVIDIA、Perplexity。"
+          ],
+          "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps",
+              "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+            }
+          ],
+          "slug": "perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-produc-f86062a3",
+          "localized_url": "/zh/items/2026-12-09/perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-produc-f86062a3/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "title_original": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/allenai/specter3",
+          "published_at": "Tue, 08 Dec 2026 20:06:21 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "7f54199f24ce",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "extracted_excerpt": "A Blog post by Ai2 on Hugging Face",
+          "extracted_text_for_analysis": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent can answer a question, it needs to find the right evidence. That might mean retrieving a related paper from a large corpus or a specific passage within one. Patent search poses a similar challenge, where prior work relevant to a claim might appear in another patent or a scientific paper. SPECTER3 builds on SPECTER2, our popular scientific embedding model. SPECTER2 has been downloaded more than 12 million times from Hugging Face. OpenReview, a platform that helps scientific conferences handle submissions, assign reviewers, and coordinate peer review, offers SPECTER2 as an option for matching submissions with reviewers based on their publication records. Since its release in 2023, SPECTER2 has remained one of the most widely used embedding models for scientific papers, supporting literature search, paper recommendation, and reviewer matching. With SPECTER3, we’re releasing four embedding models of varying sizes – from 270 million parameters up to 4 billion – alongside training datasets and evaluation code. We hope these resources will help researchers and developers build more effective scientific search tools and evaluate their ability to retrieve relevant evidence across different tasks and domains. The original SPECTER, released in 2020, was built on SciBERT, a language model trained on scientific text. We further trained it on the Semantic Scholar citation graph with paper titles and abstracts, teaching the model to produce similar representations for papers linked by citations. SPECTER has supported our Semantic Scholar search engine, powering features including research feeds, author name disambiguation, and paper clustering. SPECTER2 expanded this approach with task-specific adapters, allowing the model to generate different representations depending on the task type. SPECTER2 later replaced SPECTER in our internal applications. Semantic Scholar shares SPECTER2 paper embeddings through its APIs and datasets. Since SPECTER2’s release in 2023, advances in language models and representation learning have changed how we train embedding models and also the research tools that use them. Our Asta research assistants, including Paper Finder, which finds papers relevant to complex research questions, and Theorizer, which draws on scientific literature to propose explanations researchers can examine and test, depend on retrieving the right papers and passages. Off-the-shelf embedding models built on large language models now outperform SPECTER2 on scientific retrieval, but they’re trained on general-purpose queries rather than the actual tasks scientific search depends on. Building a new model also let us rethink several aspects of SPECTER2’s design. SPECTER2 reads up to 512 tokens of a document, while SPECTER3 can read whole papers of up to 32,000 tokens. SPECTER2 uses adapters to switch between tasks, while SPECTER3 follows task instructions. In literature search, the query is a question or another request for information. SPECTER3 embeds each query with a task-specific instruction and compares it with papers that were embedded once without prompts. By contrast, in paper recommendation, the query is itself a paper, so SPECTER3 can use a single stored embedding for both the query paper and search candidates. SPECTER3 is also trained with a compression-aware objective, which matters for a search index the size of Semantic Scholar’s. On the data side, SPECTER3 draws on real natural-language research queries and relevance signals from opt-in Asta logs alongside the citation relationships used to train the earlier SPECTER models. This time we also trained on patents, recently added to the Semantic Scholar corpus. These relevance signals include citations, clicks, and quoted sections. We fine-tuned four models for scientific and patent retrieval: - SPECTER3-small and SPECTER3-base from Microsoft’s 270M and 0.6B Harrier models, respectively. - SPECTER3-large from Octen-Embedding-4B. - SPECTER3-late from Perplexity’s pplx-embed-v2-late-0.6b. It uses late interaction, comparing vectors for individual tokens so it can match specific parts of a query to parts of a document. Among the small, base, and large models, the smaller models offer lower computational and memory requirements, while the larger models provide more capacity for complex retrieval tasks but at a higher cost. For this new iteration of the SPECTER models, we adopted the latest practices in training embedding models: contrastive learning via the InfoNCE objective (which pulls matching query–document pairs closer together in vector space while pushing non-matching ones from queries in the same training batch apart), custom prompts for each search task, long-context processing for full-text papers up to 32,000 tokens, and distillation (training the embedder to mimic relevance scores from a stronger reranking model). We also experimented with compression techniques like Matryoshka learning, which produces useful embeddings at multiple dimensions, and evaluated binary quantization that uses 32x fewer bits per dimension. Both approaches give developers options for reducing the storage requirements of large search indexes while balancing retrieval quality. Along with SPECTER2, we had released SciRepEval, the collection of tasks it was trained and evaluated on. Continuing the tradition, we release SPECTER-Bench, with 2x as many retrieval tasks including patents and the latest papers from the Semantic Scholar corpus, queries from the Asta logs that retrieval-augmented generation (RAG) agents care about, and the ability to benchmark long-context retrieval. SPECTER-Bench also filters false negatives, as explained below, resulting in a higher-quality benchmark. The major challenge in training scientific embedding models is determining which documents are actually relevant to the query. These relevance signals are incomplete; a paper that wasn’t cited, clicked, or quoted may still contain useful evidence. Treating it as irrelevant during training can teach a model to rank useful results lower. For each query, we used BM25, a keyword-based search method, to add candidate documents from other queries in the same task to the pool of potential",
+          "title_zh": "Hugging Face 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "SPECTER3: Embeddings for scientific search and patent retrieval",
+              "source_url": "https://huggingface.co/blog/allenai/specter3"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/allenai/specter3"
+            }
+          ],
+          "slug": "specter3-embeddings-for-scientific-search-and-patent-retrieval-7f54199f",
+          "localized_url": "/zh/items/2026-12-09/specter3-embeddings-for-scientific-search-and-patent-retrieval-7f54199f/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "title_original": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "title_en": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "summary_zh": "Latent Space 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/apify/",
+          "published_at": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "250573c39c7c",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Latent Space 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Latent Space，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+              "source_url": "https://latent.space/p/apify/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the",
+              "source_url": "https://latent.space/p/apify/"
+            }
+          ],
+          "slug": "the-state-of-agentic-commerce-jan-curn-ceo-of-apify-59671022",
+          "localized_url": "/zh/items/2026-12-09/the-state-of-agentic-commerce-jan-curn-ceo-of-apify-59671022/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+          "title_original": "How Web Time Travel Helps Post-Train Models in Forecasting",
+          "title_en": "How Web Time Travel Helps Post-Train Models in Forecasting",
+          "summary_zh": "Latent Space 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/time-travel/",
+          "published_at": "Tue, 08 Dec 2026 15:00:00 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "bf2cfc9bf99b",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Latent Space 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Latent Space，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How Web Time Travel Helps Post-Train Models in Forecasting",
+              "source_url": "https://latent.space/p/time-travel/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+              "source_url": "https://latent.space/p/time-travel/"
+            }
+          ],
+          "slug": "how-web-time-travel-helps-post-train-models-in-forecasting-6537a95c",
+          "localized_url": "/zh/items/2026-12-09/how-web-time-travel-helps-post-train-models-in-forecasting-6537a95c/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "The management training you never got",
+          "title_original": "The management training you never got",
+          "title_en": "The management training you never got",
+          "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "published_at": "Tue, 08 Dec 2026 14:31:17 GMT",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "aaf665b8f75b",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The management training you never got",
+              "source_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+              "source_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
+            }
+          ],
+          "slug": "the-management-training-you-never-got-aaf665b8",
+          "localized_url": "/zh/items/2026-12-09/the-management-training-you-never-got-aaf665b8/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "title_original": "Nano Banana 3 brings precise creative control to your images",
+          "title_en": "Nano Banana 3 brings precise creative control to your images",
+          "summary_zh": "DeepMind 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Google DeepMind Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_name": "Google DeepMind Podcast",
+          "source_url": "https://deepmind.google/discover/the-podcast/",
+          "original_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "published_at": "Tue, 08 Dec 2026 14:20:38 +0000",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "deepmind",
+            "research",
+            "podcast"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "dae8af6d8553",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "DeepMind 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 DeepMind，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：deepmind、research、podcast。"
+          ],
+          "background_zh": "这条内容来自 Google DeepMind Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Nano Banana 3 brings precise creative control to your images",
+              "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Google DeepMind Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+              "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+            }
+          ],
+          "slug": "nano-banana-3-brings-precise-creative-control-to-your-images-00e8920e",
+          "localized_url": "/zh/items/2026-12-09/nano-banana-3-brings-precise-creative-control-to-your-images-00e8920e/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Gemini Nano Banana 3 now available on AI Gateway",
+          "title_original": "Gemini Nano Banana 3 now available on AI Gateway",
+          "title_en": "Gemini Nano Banana 3 now available on AI Gateway",
+          "summary_zh": "Gemini 更新了开发者接口与平台能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 36.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "2f7c9ee230a9",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Gemini 发布开发者接口与平台能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Gemini 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Gemini，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Gemini Nano Banana 3 now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use",
+              "source_url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "gemini-nano-banana-3-now-available-on-ai-gateway-2f7c9ee2",
+          "localized_url": "/zh/items/2026-12-09/gemini-nano-banana-3-now-available-on-ai-gateway-2f7c9ee2/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+          "title_original": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+          "title_en": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+          "summary_zh": "Benchmark 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Self-attention dominates the compute bill for AI video. On Wan 14B it takes more than 86%, and its cost grows with the square of the token count. Mohsen Ghafoorian of Qualcomm AI Research explains how his team splits the difference between full softmax",
+          "source_name": "TWIML AI Podcast",
+          "source_url": "https://twimlai.com/podcast/twimlai/",
+          "original_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+          "published_at": "Tue, 08 Dec 2026 22:54:00 -0000",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "Benchmark"
+          ],
+          "tags": [
+            "ml",
+            "podcast",
+            "research"
+          ],
+          "importance_score": 32.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9e41a8b61f90",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Benchmark 讨论模型评测与研究方法",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Benchmark，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：ml、podcast、research。",
+            "涉及公司或机构：Benchmark。"
+          ],
+          "background_zh": "这条内容来自 TWIML AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+              "source_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Self-attention dominates the compute bill for AI video. On Wan 14B it takes more than 86%, and its cost grows with the square of the token count. Mohsen Ghafoorian of Qualcomm AI Research explains how his team splits",
+              "source_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation"
+            }
+          ],
+          "slug": "the-hidden-attention-tax-in-ai-video-generation-with-mohsen-ghafoorian-7-9e41a8b6",
+          "localized_url": "/zh/items/2026-12-09/the-hidden-attention-tax-in-ai-video-generation-with-mohsen-ghafoorian-7-9e41a8b6/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Giving new grads tokens to build the future",
+          "title_original": "Giving new grads tokens to build the future",
+          "title_en": "Giving new grads tokens to build the future",
+          "summary_zh": "Vercel AI 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+          "published_at": "2026-12-08T21:34:00.000Z",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "e76b85449966",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Giving new grads tokens to build the future",
+              "source_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
+            },
+            {
+              "label": "公开摘要",
+              "text": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work.",
+              "source_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
+            }
+          ],
+          "slug": "giving-new-grads-tokens-to-build-the-future-e76b8544",
+          "localized_url": "/zh/items/2026-12-09/giving-new-grads-tokens-to-build-the-future-e76b8544/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Toolbar now supports custom commands",
+          "title_original": "Vercel Toolbar now supports custom commands",
+          "title_en": "Vercel Toolbar now supports custom commands",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form.",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+          "published_at": "2026-12-08T16:25:00.000Z",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "669a4c7529f8",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 更新AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Toolbar now supports custom commands",
+              "source_url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands"
+            },
+            {
+              "label": "公开摘要",
+              "text": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to",
+              "source_url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands"
+            }
+          ],
+          "slug": "vercel-toolbar-now-supports-custom-commands-669a4c75",
+          "localized_url": "/zh/items/2026-12-09/vercel-toolbar-now-supports-custom-commands-669a4c75/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Muse Ember 1.1 now available on AI Gateway for free",
+          "title_original": "Muse Ember 1.1 now available on AI Gateway for free",
+          "title_en": "Muse Ember 1.1 now available on AI Gateway for free",
+          "summary_zh": "Meta 推进了代码评测可靠性问题，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows,",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "fetched_at": "2026-12-09T06:47:31.887952+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "ce40665c3058",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Meta 发布代码评测可靠性问题",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Meta，核心变化集中在代码评测可靠性问题。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            },
+            {
+              "term": "coding",
+              "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Muse Ember 1.1 now available on AI Gateway for free",
+              "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for",
+              "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+            }
+          ],
+          "slug": "muse-ember-1-1-now-available-on-ai-gateway-for-free-ce40665c",
+          "localized_url": "/zh/items/2026-12-09/muse-ember-1-1-now-available-on-ai-gateway-for-free-ce40665c/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-08",
       "title_zh": "AI 新闻简报 · 2026-12-08",
