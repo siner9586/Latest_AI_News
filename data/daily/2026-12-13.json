@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-13",
+  "title_zh": "AI 新闻简报 · 2026-12-13",
+  "title_en": "English AI News Brief · 2026-12-13",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 142 条，入选 10 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 142 previously displayed items excluded, and 10 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "source_count": 181,
+  "candidate_count": 152,
+  "skipped_history_count": 142,
+  "selected_count": 10,
+  "categories": [
+    "company-industry",
+    "models-products",
+    "podcasts-interviews"
+  ],
+  "category_labels_zh": {
+    "company-industry": "公司与产业",
+    "models-products": "模型与产品",
+    "podcasts-interviews": "访谈与播客"
+  },
+  "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "title_original": "Introducing GPT‑6.3 Astra",
+      "title_en": "Introducing GPT‑6.3 Astra",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "a0beaac744c1",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Introducing GPT‑6.3 Astra",
+      "extracted_excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "extracted_text_for_analysis": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas. And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. Software and hardware engineering Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons. GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own. GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API. Physical engineering GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda. Visual and audio intelligence Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen. GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange. We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced. Creating and communicating with video GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life. At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life. Professional work GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack. GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors. It will also power Astra for Law, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research. Persistent mode With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next. For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty. We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at",
+      "title_zh": "OpenAI 发布模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Introducing GPT‑6.3 Astra",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "label": "公开摘要",
+          "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "slug": "introducing-gpt6-3-astra-a0beaac7",
+      "localized_url": "/zh/items/2026-12-13/introducing-gpt6-3-astra-a0beaac7/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "e9e709dd7903",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "extracted_excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "extracted_text_for_analysis": "146 Bugs found in about 3 weeks of live testing ~8x Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October 17 High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity. The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users. “Every vulnerability we fix makes Firefox safer for our users. OpenAI cyber models, like GPT-6 Cyber, help our engineers find more bugs, fix them, and ship security updates to millions of users.” Mozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content. Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says. The pipeline also produces a suggested patch and test case. A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review, which also covers code conventions and regression testing. “Reproducible test cases and fixed patches keep our engineers in the driver's seat, but help them get fixes out the door quickly.” Mozilla uses the feedback from that work to improve the pipeline. The team brings together comments from Bugzilla, Slack, and code review to identify recurring problems in generated patches and reports. If engineers need a test written for a particular harness, for example, the team can add that guidance to the agent’s instructions. Engineers’ everyday review work becomes a source of improvements to future runs. Across Mozilla’s broader security program, both discovery and fixes have increased substantially. “We’re finding roughly eight times as many bugs as in 2025. Just as importantly, we’re fixing roughly eight times as many, too.” Mozilla’s collaboration with OpenAI had already helped it ship fixes ahead of the 2026 Pwn2Own hacking competition. Shortly before the event, OpenAI’s cyber team reported vulnerabilities that Mozilla fixed and moved into updated Firefox releases. According to Grinstead, some registered attacks relied on those same bugs, and no competitor successfully compromised Firefox at the event. In addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. In some cases, GPT‑6 Cyber has found ways around existing security protections, revealing that vulnerabilities previously considered low-risk were actually high-severity. “GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses,” Grinstead says. Mozilla uses GPT‑6 Cyber for variant scans as well, where the agent searches for patterns related to known security bugs across the codebase. In one run, the team used 198 targets derived from high-severity bugs fixed in 2023 and found 14 new bugs, including three rated high-severity. Across the team’s scanning program, variant scans accounted for the majority of bugs found in September, making them a central part of Mozilla’s approach. Mozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code. “We’re working toward a future where browser security bugs are tremendously hard to find,” Grinstead says. “We don’t know exactly when we’ll get there, but that would be a better world than the one we started with.”",
+      "title_zh": "OpenAI 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+          "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e9e709dd",
+      "localized_url": "/zh/items/2026-12-13/how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs-e9e709dd/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "title_original": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "title_en": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "summary_zh": "OpenAI 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "published_at": "Sat, 12 Dec 2026 04:30:34 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "OpenAI",
+        "Benchmark"
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-engineering"
+      ],
+      "importance_score": 56.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "b4ac807f8d77",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "OpenAI 讨论模型评测与研究方法",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：llm、agents、ai-engineering。",
+        "涉及公司或机构：OpenAI、Benchmark。"
+      ],
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "benchmark",
+          "explanation": "用于衡量模型能力的任务集合或评测体系。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+        }
+      ],
+      "slug": "ainews-gpt-6-3-astra-openai-s-11th-birthday-gift-is-smarter-3x-cheaper-c-646aecf2",
+      "localized_url": "/zh/items/2026-12-13/ainews-gpt-6-3-astra-openai-s-11th-birthday-gift-is-smarter-3x-cheaper-c-646aecf2/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "title_original": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "title_en": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "OpenAI is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+      "source_name": "Lenny's Podcast",
+      "source_url": "https://www.lennysnewsletter.com/",
+      "original_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "published_at": "Fri, 11 Dec 2026 19:15:38 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "podcast",
+        "product",
+        "ai-products",
+        "startups"
+      ],
+      "importance_score": 56.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "72623e6516ab",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "OpenAI 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：podcast、product、ai-products、startups。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "source_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+        },
+        {
+          "label": "公开摘要",
+          "text": "OpenAI is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+        }
+      ],
+      "slug": "i-hated-gpt-6-2-gpt-6-3-astra-changed-my-mind-72623e65",
+      "localized_url": "/zh/items/2026-12-13/i-hated-gpt-6-2-gpt-6-3-astra-changed-my-mind-72623e65/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "GPT-6.3 Astra now available on AI Gateway",
+      "title_original": "GPT-6.3 Astra now available on AI Gateway",
+      "title_en": "GPT-6.3 Astra now available on AI Gateway",
+      "summary_zh": "OpenAI 更新了代码评测可靠性问题，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "GPT-6.3 Astra from OpenAI is now available on AI Gateway . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 52.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "b3f4cf2c12ce",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "GPT-6.3 Astra now available on AI Gateway - Vercel",
+      "extracted_excerpt": "Call OpenAI's GPT-6.3 Astra through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
+      "extracted_text_for_analysis": "GPT-6.3 Astra from OpenAI is now available on AI Gateway. It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models. In existing codebases, GPT-6.3 Astra follows project conventions more closely and is more likely to fix a test that will not run on its own instead of stopping to ask. It also produces more responsive frontend layouts and is stronger at code migration. Beyond software, it handles more engineering work, such as converting 3D models into technical drawings and laying out circuit boards. It is also more reliable at tracking details across long projects and at financial modeling. GPT-6.3 Astra supports configurable reasoning effort up to max, structured outputs, tool calling, and Zero Data Retention. For latency-sensitive work, fast mode is available as openai/gpt-6.3-astra-fast. GPT-6.3 Astra works with the AI SDK, the OpenAI-compatible Chat Completions API, the Responses API, and coding agents connected to AI Gateway. Use openai/gpt-6.3-astra as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: npx vercel ai-gateway setup Then select openai/gpt-6.3-astra in the agent. See the coding agents guide for details. Try GPT-6.3 Astra in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+      "title_zh": "OpenAI 发布代码评测可靠性问题",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在代码评测可靠性问题。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        },
+        {
+          "term": "coding",
+          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "GPT-6.3 Astra now available on AI Gateway",
+          "source_url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
+        },
+        {
+          "label": "公开摘要",
+          "text": "GPT-6.3 Astra from OpenAI is now available on AI Gateway . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer",
+          "source_url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
+        }
+      ],
+      "slug": "gpt-6-3-astra-now-available-on-ai-gateway-b3f4cf2c",
+      "localized_url": "/zh/items/2026-12-13/gpt-6-3-astra-now-available-on-ai-gateway-b3f4cf2c/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "title_original": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "title_en": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "summary_zh": "Community Wisdom 309",
+      "summary_en": "Community Wisdom 309",
+      "source_name": "Lenny's Podcast",
+      "source_url": "https://www.lennysnewsletter.com/",
+      "original_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "published_at": "Sat, 12 Dec 2026 16:54:41 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "podcast",
+        "product",
+        "ai-products",
+        "startups"
+      ],
+      "importance_score": 40.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "336d91674d93",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Lenny's Podcast 讨论模型评测与研究方法",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Lenny's Podcast，核心变化集中在模型评测与研究方法。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：podcast、product、ai-products、startups。"
+      ],
+      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+          "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Community Wisdom 309",
+          "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater"
+        }
+      ],
+      "slug": "community-wisdom-feeling-underwater-after-a-promotion-to-director-recrui-336d9167",
+      "localized_url": "/zh/items/2026-12-13/community-wisdom-feeling-underwater-after-a-promotion-to-director-recrui-336d9167/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "title_original": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "title_en": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "published_at": "Sat, 12 Dec 2026 01:57:00 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-engineering"
+      ],
+      "importance_score": 40.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "5355003ce5c8",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：llm、agents、ai-engineering。"
+      ],
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "[AINews] TRACE Act tracks Open Weights Downloads",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+        }
+      ],
+      "slug": "ainews-trace-act-tracks-open-weights-downloads-d455134b",
+      "localized_url": "/zh/items/2026-12-13/ainews-trace-act-tracks-open-weights-downloads-d455134b/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "The Big Technology Guide To: AI ROI",
+      "title_original": "The Big Technology Guide To: AI ROI",
+      "title_en": "The Big Technology Guide To: AI ROI",
+      "summary_zh": "Big Technology Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Everything you need to know about finding a return on AI spending.",
+      "source_name": "Big Technology Podcast",
+      "source_url": "https://www.bigtechnology.com/",
+      "original_url": "https://www.bigtechnology.com/p/the-big-technology-guide-to-ai-roi",
+      "published_at": "Fri, 11 Dec 2026 18:31:30 GMT",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "tech-media",
+        "ai",
+        "interview"
+      ],
+      "importance_score": 32.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "ba9dfab2beb7",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Big Technology Podcast 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 Big Technology Podcast，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：tech-media、ai、interview。"
+      ],
+      "background_zh": "这条内容来自 Big Technology Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "The Big Technology Guide To: AI ROI",
+          "source_url": "https://www.bigtechnology.com/p/the-big-technology-guide-to-ai-roi"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Everything you need to know about finding a return on AI spending.",
+          "source_url": "https://www.bigtechnology.com/p/the-big-technology-guide-to-ai-roi"
+        }
+      ],
+      "slug": "the-big-technology-guide-to-ai-roi-ba9dfab2",
+      "localized_url": "/zh/items/2026-12-13/the-big-technology-guide-to-ai-roi-ba9dfab2/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "title_original": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "title_en": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "summary_zh": "Vercel 推进了政府与国家安全合作原则，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover. We will implement the requirement in stages ahead of",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "4d8831ec3252",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进政府与国家安全合作原则",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在政府与国家安全合作原则。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+          "source_url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover. We will",
+          "source_url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027"
+        }
+      ],
+      "slug": "two-factor-authentication-required-for-all-vercel-accounts-by-january-20-4d8831ec",
+      "localized_url": "/zh/items/2026-12-13/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-4d8831ec/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Request Vercel Connect connectors for approval",
+      "title_original": "Request Vercel Connect connectors for approval",
+      "title_en": "Request Vercel Connect connectors for approval",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Vercel Connect now supports connector requests, allowing you and your team to request and review connectors without changing who can create them. Request a connector A connector request shows which service your app needs, the scopes and triggers you’ve",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-13T09:40:42.494975+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "fb8fd0357681",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Request Vercel Connect connectors for approval",
+          "source_url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel Connect now supports connector requests, allowing you and your team to request and review connectors without changing who can create them. Request a connector A connector request shows which service your app",
+          "source_url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
+        }
+      ],
+      "slug": "request-vercel-connect-connectors-for-approval-fb8fd035",
+      "localized_url": "/zh/items/2026-12-13/request-vercel-connect-connectors-for-approval-fb8fd035/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    }
+  ],
+  "failures": []
+}
