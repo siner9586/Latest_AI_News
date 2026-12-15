@@ -1,33 +1,897 @@
 {
-  "date": "2026-12-15",
-  "title_zh": "AI 新闻简报 · 2026-12-15",
-  "title_en": "English AI News Brief · 2026-12-15",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 149 条，入选 3 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 149 previously displayed items excluded, and 3 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2026-12-16",
+  "title_zh": "AI 新闻简报 · 2026-12-16",
+  "title_en": "English AI News Brief · 2026-12-16",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 132 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 132 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 149,
-  "selected_count": 3,
+  "skipped_history_count": 132,
+  "selected_count": 18,
   "categories": [
     "company-industry",
-    "podcasts-interviews"
+    "models-products",
+    "podcasts-interviews",
+    "research-open-source"
   ],
   "category_labels_zh": {
     "company-industry": "公司与产业",
-    "podcasts-interviews": "访谈与播客"
+    "models-products": "模型与产品",
+    "podcasts-interviews": "访谈与播客",
+    "research-open-source": "研究与开源"
   },
   "items": [
     {
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "title_original": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "title_en": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "summary_zh": "Meta 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "title_original": "AI use is accelerating. So is the gap between companies.",
+      "title_en": "AI use is accelerating. So is the gap between companies.",
+      "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "6276ecf02783",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "AI use is accelerating. So is the gap between companies.",
+      "extracted_excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "extracted_text_for_analysis": "AI usage grew rapidly across enterprises in 2026, with typical firms1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November. Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue. Engineers at Asana, a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks. For the first time, enterprise customers can now Sign in with ChatGPT to see how their organization compares with frontier firms across several benchmarks.2 In 2026, agents became mainstream across all industries and occupations By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex. Agentic adoption spread beyond the technology sector. In November 2026, agentic products generated more than half of output tokens in every industry we studied, ranging from 62% in finance and insurance to 82% in manufacturing. This broad adoption reflects that agents are a core part of work today. Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively. Frontier firms offer a glimpse into the future of enterprise AI AI usage grew rapidly at both frontier and typical firms. However, the frontier gap widened by almost two-thirds in the past six months, a trend that holds across industries, geographies, and different firm sizes. By November 2026, frontier firms generated 8.1× as many output tokens per active user as typical firms, up from 4.9× in May. Compared to typical firms in September 2025, frontier firms today generate 20x as many output tokens per person, compared to just 2.5x at typical firms. Most organizations have room to expand the range and complexity of work they delegate to AI. Frontier firms are also redesigning how work gets done well beyond engineering. At a typical firm, a lawyer might ask AI to summarize a contract. At BNY, the legal team uses an AI agent to check contract terms against the bank’s policies and evolving regulatory requirements. Across more than 3,000 vendor agreements each year, BNY has reduced legal review time by 75%. Frontier firms can go further with AI Even frontier firms are only scratching the surface of what’s possible with AI. While OpenAI operates under different constraints than most companies, our experience offers a glimpse of what’s possible in the future when employees push the boundaries of what today's AI can do. One notable difference is how widely employees use existing capabilities that make AI more useful at work. Computer use, a particular strength of our latest models (see our recent Skydive launch), enables agents to navigate software, including legacy systems without dedicated integrations. More than 75% of OpenAI employees regularly used browser or computer tools, compared with 15% at frontier firms and just 2% at typical firms. Almost 90% of employees at OpenAI regularly used plugins, which connect agents to company information and tools. At frontier firms, that share was 23%, 4× the rate at typical firms. Almost all OpenAI employees regularly used skills, which give agents reusable instructions for completing tasks, compared with 42% at frontier firms, 3× the rate at typical firms. Most OpenAI employees also regularly use Dots, persistent agents that take on ongoing responsibilities, like a virtual co-worker. These gaps suggest that even leading firms have considerable room to deepen their adoption of existing capabilities. At OpenAI, these capabilities are already changing how teams work across the business. Finance teams have built forecasting tools, customer support teams have improved how they resolve issues, and product teams have uncovered insights buried in customer feedback. What teams at OpenAI are doing today could become commonplace in 2027 as organizations extend agents across their business. Preparing for agentic enterprises in 2027 We believe that 2027 will be the year of agentic enterprises, where organizations redesign how work gets done around people and AI agents working together. AI has progressed rapidly, along a largely predictable path. When ChatGPT launched in 2022 it kicked off the era of AI chatbots. In 2024, OpenAI introduced reasoning models capable of solving complex problems. In 2025, agents came to software engineering, and in 2026, they became mainstream. The agentic enterprise represents the next step in this evolution. In an agentic enterprise, employees set the direction and persistent agents can pursue goals over time, proactively identifying problems and opportunities without explicit prompting. We’re already seeing this at Amplitude, a digital analytics company. Its AI agent continuously analyzes how customers use its products, identifies opportunities for improvement and proposes solutions. Imagine a product team returning to work each morning to find that agents have investigated customer issues, developed potential solutions and evaluated the results of experiments overnight Amplitude estimates that product improvements that previously took a month can now be delivered in just one or two days. As persistent agents become more capable, businesses can tackle more complex problems and offer products and services that were previously too costly to deliver. Want to get started? Here are five steps enterprise leaders can take today to prepare for the transition to agentic enterprises. - Redesign work around agents. Start with a familiar workflow and consider how you would design it today with AI agents in mind. Identify where agents can take on work, where human judgment is most valuable, and which steps may no longer be necessary. - Deploy persistent agents. Consider where always-on agents like Dots can take on ongoing responsibilities. Identify a recurring activity, such as monitoring business performance or tracking",
+      "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "AI use is accelerating. So is the gap between companies.",
+          "source_url": "https://openai.com/index/enterprise-ai-in-2027"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "source_url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "slug": "ai-use-is-accelerating-so-is-the-gap-between-companies-6276ecf0",
+      "localized_url": "/zh/items/2026-12-16/ai-use-is-accelerating-so-is-the-gap-between-companies-6276ecf0/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "596894ac2d3e",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "extracted_excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "extracted_text_for_analysis": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s(opens in a new window) journey across the globe. It is a tradition that brings generations together, and this year, we are excited to continue our collaboration with NORAD to help families make the season a little more magical. Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT. From designing an elf outfit to imagining a new toy or creating a holiday bedtime story, these activities offer simple and playful ways for parents and families to get creative together. The experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered on www.NORADSanta.org(opens in a new window). 🎄 Dress Your Elf — Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories. They can also use ChatGPT to turn their elf into a printable coloring page. 🧸 Toy Workshop — Families can customize their dream toy, add magical touches like wings or a festive glow, and choose how to package it. With ChatGPT, they can see what their creation might look like in real life. 📖 Story Creator — Families can put their own spin on beloved classics like The Nutcracker and A Christmas Carol by filling in the blanks with imaginative details. They can then use ChatGPT to continue their story and create something special to read aloud together. For generations, NORAD Tracks Santa has brought a sense of wonder and connection to the holiday season. We are delighted to continue supporting this tradition and hope these activities inspire a few more moments of creativity, joy, and togetherness. Happy Holidays from OpenAI!",
+      "title_zh": "OpenAI 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "source_url": "https://openai.com/index/norad-tracks-santa-2026"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "source_url": "https://openai.com/index/norad-tracks-santa-2026"
+        }
+      ],
+      "slug": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-596894ac",
+      "localized_url": "/zh/items/2026-12-16/openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa-596894ac/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Meet Skydive",
+      "title_original": "Meet Skydive",
+      "title_en": "Meet Skydive",
+      "summary_zh": "OpenAI 更新了实时语音交互模型能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/meet-skydive",
+      "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "250fe17bbcbb",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Meet Skydive",
+      "extracted_excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "extracted_text_for_analysis": "Meet Skydive Use your computer at the speed of thought. Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together. This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human. We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon. How Skydive works To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile. After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut. To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working. Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text. You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session. At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive: - Pro 100: 5 hours/week - Pro 200: 10 hours/week - Pro 500 (Default): 25 hours/week - Pro 500 (Fastest): 2.7 hours/week - Business Premium: 5 hours/week You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible. A new era of computing Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier). To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1(opens in a new window), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully. While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task. How we built this To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control. In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained. These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration. A faster safety stack, built for Skydive Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens. To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern. Skydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files. You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card(opens in a new window). Limitations Skydive still has",
+      "title_zh": "OpenAI 推进实时语音交互模型能力",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在实时语音交互模型能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Meet Skydive",
+          "source_url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "source_url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "slug": "meet-skydive-250fe17b",
+      "localized_url": "/zh/items/2026-12-16/meet-skydive-250fe17b/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Is insurance the answer?",
+      "title_original": "Is insurance the answer?",
+      "title_en": "Is insurance the answer?",
+      "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "6b47347d51fb",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Is insurance the answer?",
+      "extracted_excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "extracted_text_for_analysis": "Is insurance the answer? Author’s note: This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees. Introduction Over the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance. But as this idea has increased in prominence, so too have the unanswered questions about this regulatory framework. How will we ensure independent assessors are truly independent of both industry influence and undue political pressure? What is the best way to foster trust among policymakers and the broader public in the ecosystem of third-party assessment bodies? Do these organizations have a role to play in the pacing of frontier AI development, and if so, what role exactly? Undergirding all these questions is a search for the mechanism by which assessors will operate. What kinds of artifacts will their assessments produce, and what will be the consequences of those assessments? Should the assessments be sent to government and approved as “sufficient” before a model is allowed to be released, or should assessments serve simply as a means of fostering insight and transparency, with no direct consequences for frontier AI development and deployment? If assessments are ultimately an input into a government-led, FDA-like approval process, oversight would be robust, but at the risk of overly throttling an industry that is vital to national security, creating regulatory burdens that new entrants to the industry might not be able to accommodate, and dampening innovation overall. All emerging-technology regulation requires striking the right balance between dynamism and safety, but top-down regulatory structures of this kind have a tendency to miss the mark because, fundamentally, regulators have no upside exposure but do have large downside exposure. If the regulator approves a product and everything goes well, they get no reward, but if the regulator approves a product and something goes poorly, there is a high chance that they will be blamed. This incentive problem is also closely tied with regulatory capture, where the regulator, fearing the downside and lacking the information that large industry actors have, is coaxed, wittingly or not, into writing rules that benefit incumbent firms at the expense of startups and other new competitors. On the other hand, if assessments are purely “advisory,” with no ability to slow or stop genuinely dangerous frontier AI deployments, there is a risk that the independent assessment ecosystem will become toothless. If an independent assessor flags a frontier AI developer’s practices as deficient, but the deployment proceeds anyway and causes harm, it could discredit the entire regulatory approach altogether. And if the assessment produced is merely informational, there is a legitimate question about whether all industry actors will invest the time and resources necessary to facilitate high-quality and rigorous assessments. The Discipline of Prices What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do. Insurers also routinely contract with specialist firms to help them in the underwriting process for especially complex or niche fields. This is where the question we began with—the role of independent assessment bodies—comes back into view. Rather than industry selecting technical assessment bodies on its own, assessors could be picked for industry by their insurer. An insurer has an incentive to pick the most technically credible and genuinely independent assessors; industry capture is far less of a concern. And the insurer, having their own money on the line, is also less likely to select assessors based on political objectives, which is a real risk for government-led selection. In an insurance market, independent assessors are not independent principally by virtue of brittle and gameable legislation, but rather because there is a direct market incentive for them to remain independent—because the underwriter wants to price risk as accurately as they can. The central challenge with insurance as a mechanism of frontier AI governance is that no such insurance product currently exists. But every insurance market that today we find quotidian was once exotic. Every risk that insurance markets can easily price today was once shrouded in mystery. How could we foster the rise—ideally the rapid rise, given the current rate of AI capabilities growth—of an insurance market for frontier AI? How could it start, and how might the market function at the beginning? Insuring Against Loss of Control Suppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models? One of the subtler points of frontier AI governance, often missed in policy debates, is that internal deployments of frontier AI systems (unreleased systems being tested within labs, or being used for AI research and development) carry underrated risks. While most policy discussions focused on external deployments (publicly released models), it is the case, almost by definition, that novel risks from frontier AI are most likely to emerge within the lab. It is within the lab that the very most capable systems will be tested, often with",
+      "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Is insurance the answer?",
+          "source_url": "https://openai.com/index/is-insurance-the-answer"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+          "source_url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ],
+      "slug": "is-insurance-the-answer-6b47347d",
+      "localized_url": "/zh/items/2026-12-16/is-insurance-the-answer-6b47347d/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "title_original": "Preserving human understanding in the age of superintelligence",
+      "title_en": "Preserving human understanding in the age of superintelligence",
+      "summary_zh": "OpenAI 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "763f7b94f118",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Preserving human understanding in the age of superintelligence",
+      "extracted_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "extracted_text_for_analysis": "Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control. A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit. These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence. Human understanding as a goal Throughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in. This does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established. Depending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work. AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal. One might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that: - Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition. - A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1. A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension. A few unresolved questions: - Whose understanding is needed? No individual needs to understand everything - knowledge is already distributed across specialists and institutions. But understanding the parts may not be enough to evaluate the whole. - How do we sustain expertise? As more research is automated, how will new researchers gain the experience needed to exercise independent judgment? We need to maintain opportunities for training, mentorship, and substantive research participation, even when delegating the work would be faster or cheaper. - How does comprehension translate into agency? An elite group retaining understanding does not ensure that others can meaningfully influence decisions that shape their lives. Preserving understanding alone does not resolve questions of maintaining democratic governance in a world where power is concentrated. Our current approach Establishing human understanding as an explicit objective can inform what research we prioritize and what we incentivize internally. As we work to establish reliable measures of human understanding and clear criteria for when its limits warrant slowing development, we are sharing our current approach to invite broader discussion of why this objective matters and how best to pursue it. 1. We are investing in research directions that preserve and enhance human understanding We shouldn’t assume that models and their outputs will remain legible to humans by default. We will expand our investment in research that makes human understanding and effective oversight explicit objectives: - Training under weaker supervision. Develop training methods that require models to produce work that less capable AIs or humans can reliably evaluate. - Legibility and communication. Train and evaluate models on whether their explanations help humans reason about the underlying work. Internally we are already struggling with models producing verbose, slop writing and artifacts that can make the underlying work harder to evaluate. - Transparent scaling of test-time compute. Pursue capability gains from multi-agent coordination and increased inference compute while keeping each agent’s work and the overall process inspectable. - Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning. - Tools for research oversight. Improve internal tools for inspecting experiments, tracing results to supporting evidence, and reviewing model-proposed code and training configurations. The field needs benchmarks that measure the gap between what AI systems can produce and what humans can understand or reliably verify. These measurements should inform when further development must slow or pause, though how to translate them into concrete limits remains an open question. 2. We are incentivizing understanding by maintaining human accountability Delegating more reasoning and decision-making to models will become increasingly tempting as they become faster and more capable. We need countervailing incentives for people to thoroughly scrutinize consequential model outputs and exercise independent judgement. At OpenAI, we maintain these incentives through human authorship and explicit review of safety cases. Owners must be able to explain why the evidence supports their assessment and what would change their minds. The precise wording may evolve, but at the time of writing, we ask workload owners to make the following attestation: I understand",
+      "title_zh": "OpenAI 推进模型评测与研究方法",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Preserving human understanding in the age of superintelligence",
+          "source_url": "https://openai.com/index/preserving-human-understanding"
+        },
+        {
+          "label": "公开摘要",
+          "text": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+          "source_url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ],
+      "slug": "preserving-human-understanding-in-the-age-of-superintelligence-763f7b94",
+      "localized_url": "/zh/items/2026-12-16/preserving-human-understanding-in-the-age-of-superintelligence-763f7b94/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "title_original": "How teams across MIXI build software with Codex",
+      "title_en": "How teams across MIXI build software with Codex",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "b14c2b6f4293",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "How teams across MIXI build software with Codex",
+      "extracted_excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "extracted_text_for_analysis": "1 week for a first-time coder to get Romi’s sensor setup ready to test MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot. MIXI rolled out ChatGPT Enterprise companywide, and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software. From asking questions to building together MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams. For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.” “We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.” For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly. Watching Codex play to see where players get stuck Every new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players. The QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions. “When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.” As Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players. Prototyping software for a robot in a day Some older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning. The MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use. With guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.” “Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.” How MIXI makes room for experimentation As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market. MIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks. MIXI reports the following results across its teams. - AI assists with at least 80% of MIXI’s coding work.* - An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week. *As of October 2026 Teams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier. Small teams try out new services in months MIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas. Murase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region. MIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more. “Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”",
+      "title_zh": "OpenAI 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "How teams across MIXI build software with Codex",
+          "source_url": "https://openai.com/business/customer-stories/mixi-codex"
+        },
+        {
+          "label": "公开摘要",
+          "text": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+          "source_url": "https://openai.com/business/customer-stories/mixi-codex"
+        }
+      ],
+      "slug": "how-teams-across-mixi-build-software-with-codex-b14c2b6f",
+      "localized_url": "/zh/items/2026-12-16/how-teams-across-mixi-build-software-with-codex-b14c2b6f/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "9c6dcac455d4",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "extracted_excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "extracted_text_for_analysis": "At CodeRabbit, a designer turns ideas into software with Codex From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production. 20 Minutes to create the final ASCII animation with Codex 1 Day to ship her first production change at CodeRabbit using Codex CodeRabbit(opens in a new window) helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code. Product designer Isabella Wang shapes the app and the review comments that developers interact with. Before Isabella joined CodeRabbit, her design process started with creating designs in Figma or Photoshop and ended with waiting for an engineer to implement them. Even a small change after launch meant another handoff. At CodeRabbit, Isabella takes her designs all the way to customers with Codex. She can create a working preview, refine it, open a pull request, and ship the change herself. “Now I get to think of the idea, I get to make it, and then I get to implement it all the way through.” Shipping designs with Codex from day one On Isabella’s first day at CodeRabbit, her assignment was to put something into production. Coming from a design workflow built around engineering handoffs, she was nervous. She opened Codex and asked, “Hi, how do I make a PR?” By the end of the day, she had made her first pull request (PR) and shipped it. That experience became a daily practice. Isabella starts with a design in Figma, brings it into Codex to create a live preview she can interact with, and adds annotations and edits. Then she uses Codex to help turn the result into a PR and take it into production. Bringing a rabbit to life in an afternoon CodeRabbit was redesigning its review comments to make them shorter and easier to act on. The team added custom icons, interactive elements, and links that surfaced relevant information. Isabella also began experimenting with a loading animation to give the experience more personality. She gave Codex creative direction and explored 3D, 2D, and pixel-inspired approaches. Codex generated drafts she could review and refine. After exploring roughly 30 directions, she settled on an ASCII animation: a little rabbit made from text characters that hops over to a carrot, takes a bite, and loops back. “The moment that I saw it, it stole my heart.” A colleague supplied a new carrot asset, which she brought into Codex to replace the earlier version. She continued directing and animating the piece there. With a fine arts background and experience making animations by hand, Isabella knew how much work each frame could require. The rabbit had to move, show emotion, eat the carrot, and return in the opposite direction. Simply flipping the image would not work: some text characters needed to change for the return journey. Isabella estimates that exploring the art directions and creating the animation took about 2 hours, with roughly 20 minutes spent on the final ASCII version. She says animating it by hand would have taken a week or more. “Being able to do it in a single afternoon with Codex is still mind-blowing to me. I can’t believe it actually worked, and it’s still to this day my favorite project ever.” Delighting customers around the world Isabella’s rabbit animation also had to work in GitHub, where developers see CodeRabbit’s reviews. It shipped as a GIF within GitHub Markdown, whose limits on colors, text styles, and dropdowns shaped the broader redesign. Isabella describes checking how the animation rendered, whether it played at different speeds, and how it looked on small screens. The team also paid attention to the surrounding text and styling so the loading experience reassured users. Isabella says the team uses CodeRabbit’s own review tools on every pull request, and she relies on its Autofix feature to help address issues as a PR moves toward merge. Codex helped her create and implement the animation, and CodeRabbit helped review the changes. After the rabbit animation reached users, she saw enthusiastic responses on social media, including comments from people in Japan. For Isabella, those reactions showed that the personality she wanted to bring to the CodeRabbit product had come through. Owning ideas from start to finish with Codex Now when a design needs an adjustment after it reaches the codebase, Isabella can make the edit herself instead of asking an engineer to move an element. CodeRabbit’s culture gives her room to pursue ideas, and Codex helps her launch them. For Isabella, Codex has become part of her entire process. “It’s crazy to try to pinpoint exactly how Codex has changed the workflow because now Codex is the workflow,” she says. When Isabella looks back at life before Codex, the difference feels enormous: “It’s so much faster. Everything sped up a hundred times the speed that it used to be. It’s truly like an entirely new world.”",
+      "title_zh": "OpenAI 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        },
+        {
+          "label": "公开摘要",
+          "text": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        }
+      ],
+      "slug": "at-coderabbit-a-designer-turns-ideas-into-software-with-codex-9c6dcac4",
+      "localized_url": "/zh/items/2026-12-16/at-coderabbit-a-designer-turns-ideas-into-software-with-codex-9c6dcac4/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title_original": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title_en": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "e7d1442e1656",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "extracted_excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "extracted_text_for_analysis": "Ollive AI keeps agents in check with the Decisions API and Codex Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes. In a healthcare demo from Ollive AI(opens in a new window), someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person. “If an agent makes a mistake today, who covers for it?” asks Mohit Goyal, co-founder and CTO of Ollive AI. Mohit describes what Ollive is building as “the insurance layer for AI liability.” For the US healthcare and legal companies it works with, a first step is knowing precisely when an agent acted outside the terms of a contract or missed a regulatory requirement. Ollive employs its formally verified CARE(opens in a new window) spec using OpenAI's Decisions API to check what happened in a session against those requirements. For Mohit, who wants to run those checks at scale as every conversation unfolds, accuracy and cost both matter. “The accuracy is super high and the cost is super low, which totally works for our use case.” Turning contract terms into rules for AI conversations Ollive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself. For each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure. Mohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says. Tracing a privacy issue and testing a fix in Codex In the healthcare demo, a developer connects Ollive to Codex and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID. The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates. Mohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex. Increasing accuracy with the Decisions API In a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own. Mohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate. In the member services demo, the fix comes down to the order of two steps: verify who’s calling, then share the ID. With Ollive and Codex, developers can see where the agent got that order wrong and test whether it gets it right before the next customer calls.",
+      "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "API",
+          "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+          "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        }
+      ],
+      "slug": "ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-e7d1442e",
+      "localized_url": "/zh/items/2026-12-16/ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex-e7d1442e/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "title_original": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "title_en": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "summary_zh": "OpenAI 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "source_name": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "original_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "published_at": "Tue, 15 Dec 2026 07:03:53 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-engineering"
+      ],
+      "importance_score": 56.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "27223cb455dd",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "OpenAI 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：llm、agents、ai-engineering。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        }
+      ],
+      "slug": "ainews-openais-skydive-makes-for-10x-26x-faster-realtime-computer-use-4ce22417",
+      "localized_url": "/zh/items/2026-12-16/ainews-openais-skydive-makes-for-10x-26x-faster-realtime-computer-use-4ce22417/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "title_original": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "title_en": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary_zh": "NVIDIA 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical",
+      "source_name": "NVIDIA AI Podcast",
+      "source_url": "https://blogs.nvidia.com/ai-podcast/",
+      "original_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published_at": "Mon, 14 Dec 2026 17:00:57 +0000",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "NVIDIA"
+      ],
+      "tags": [
+        "nvidia",
+        "chips",
+        "podcast"
+      ],
+      "importance_score": 48.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "7b716b1d146e",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "NVIDIA 讨论行业访谈中的判断与经验",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 NVIDIA，核心变化集中在行业访谈中的判断与经验。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：nvidia、chips、podcast。",
+        "涉及公司或机构：NVIDIA。"
+      ],
+      "background_zh": "这条内容来自 NVIDIA AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "source_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA",
+          "source_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        }
+      ],
+      "slug": "what-should-companies-invest-in-when-ai-models-keep-getting-better-ef287b39",
+      "localized_url": "/zh/items/2026-12-16/what-should-companies-invest-in-when-ai-models-keep-getting-better-ef287b39/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog",
+      "original_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "open-source",
+        "models",
+        "developer"
+      ],
+      "importance_score": 44.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "ba2aeecae33d",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Hugging Face 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：open-source、models、developer。"
+      ],
+      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ],
+      "slug": "ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-learned-in-s-ba2aeeca",
+      "localized_url": "/zh/items/2026-12-16/ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-learned-in-s-ba2aeeca/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog",
+      "original_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "open-source",
+        "models",
+        "developer"
+      ],
+      "importance_score": 44.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "7b1a45eb0a6a",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Hugging Face 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：open-source、models、developer。"
+      ],
+      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+        }
+      ],
+      "slug": "building-robust-and-domain-adapted-tabular-foundation-models-7b1a45eb",
+      "localized_url": "/zh/items/2026-12-16/building-robust-and-domain-adapted-tabular-foundation-models-7b1a45eb/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog",
+      "original_url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "open-source",
+        "models",
+        "developer"
+      ],
+      "importance_score": 44.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "a914997cff1f",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Hugging Face 推进模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：open-source、models、developer。"
+      ],
+      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "source_url": "https://huggingface.co/blog/phonon-small"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_url": "https://huggingface.co/blog/phonon-small"
+        }
+      ],
+      "slug": "phonon-gets-smaller-open-sourcing-three-text-to-speech-models-from-12-mb-a914997c",
+      "localized_url": "/zh/items/2026-12-16/phonon-gets-smaller-open-sourcing-three-text-to-speech-models-from-12-mb-a914997c/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "title_original": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "title_en": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "summary_zh": "DeepMind 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
       "source_name": "Lenny's Podcast",
       "source_url": "https://www.lennysnewsletter.com/",
-      "original_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "published_at": "Mon, 14 Dec 2026 16:01:57 GMT",
-      "fetched_at": "2026-12-14T16:14:55.016619+00:00",
+      "original_url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "published_at": "Tue, 15 Dec 2026 13:31:52 GMT",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
@@ -40,7 +904,7 @@
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "ffa64231a9d4",
+      "duplicate_group_id": "bdcd17ab667b",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -51,10 +915,10 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Meta 讨论行业访谈中的判断与经验",
+      "title_zh": "DeepMind 讨论行业访谈中的判断与经验",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Meta，核心变化集中在行业访谈中的判断与经验。",
+        "主体是 DeepMind，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：podcast、product、ai-products、startups。"
@@ -65,32 +929,103 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+          "text": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+          "source_url": "https://www.lennysnewsletter.com/p/google-is-cooking"
         },
         {
           "label": "公开摘要",
-          "text": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+          "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_url": "https://www.lennysnewsletter.com/p/google-is-cooking"
         }
       ],
-      "slug": "how-i-ai-gpt-6-3-astra-review-how-metaview-hit-90-ai-adoption-company-wi-ffa64231",
-      "localized_url": "/zh/items/2026-12-15/how-i-ai-gpt-6-3-astra-review-how-metaview-hit-90-ai-adoption-company-wi-ffa64231/",
+      "slug": "google-is-cooking-inside-deepminds-non-stop-push-to-win-the-frontier-bdcd17ab",
+      "localized_url": "/zh/items/2026-12-16/google-is-cooking-inside-deepminds-non-stop-push-to-win-the-frontier-bdcd17ab/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Vercel Agent can now clean up Vercel Flags",
-      "title_original": "Vercel Agent can now clean up Vercel Flags",
-      "title_en": "Vercel Agent can now clean up Vercel Flags",
-      "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add",
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "title_original": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "title_en": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "summary_zh": "Sakana AI Blog 披露了AI 代理工程与工具调用能力，对评测指标、开源复现和模型可靠性判断都有参考价值。",
+      "summary_en": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+      "source_name": "Sakana AI Blog",
+      "source_url": "https://sakana.ai/blog/",
+      "original_url": "https://sakana.ai/sakana-code-release/",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "research-open-source",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "research",
+        "agents",
+        "japan"
+      ],
+      "importance_score": 36.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "63c34682e95e",
+      "language": "en",
+      "source_type": "research_lab",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Sakana AI Blog 推进AI 代理工程与工具调用能力",
+      "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
+      "key_points_zh": [
+        "主体是 Sakana AI Blog，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：research、agents、japan。"
+      ],
+      "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+          "source_url": "https://sakana.ai/sakana-code-release/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+          "source_url": "https://sakana.ai/sakana-code-release/"
+        }
+      ],
+      "slug": "sakana-code-and-fugu-max-v2-closing-the-loop-for-evolving-agents-5b1a88e6",
+      "localized_url": "/zh/items/2026-12-16/sakana-code-and-fugu-max-v2-closing-the-loop-for-evolving-agents-5b1a88e6/",
+      "source_license_mode": "summary_only",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Terraform provider supports OIDC token exchange",
+      "title_original": "Vercel Terraform provider supports OIDC token exchange",
+      "title_en": "Vercel Terraform provider supports OIDC token exchange",
+      "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived",
       "source_name": "Vercel AI",
       "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
-      "published_at": "2026-12-14T17:18:00.000Z",
-      "fetched_at": "2026-12-14T16:14:55.016619+00:00",
+      "original_url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "published_at": "2026-12-14T16:49:00.000Z",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
       "category": "company-industry",
       "people": [],
       "companies": [],
@@ -101,19 +1036,21 @@
       "importance_score": 24.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "9d12f79fc3ac",
+      "duplicate_group_id": "08f053e9b5f6",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Vercel Agent can now clean up Vercel Flags",
-      "extracted_excerpt": "Vercel Agent can now remove rolled-out flags from your code by opening a pull request. Flags Cleanup Automation is in public beta.",
-      "extracted_text_for_analysis": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge. vercel flags stale --has-no-cleanupvercel flags cleanup my-feature --vercel-agent --wait Find stale flags, then have Vercel Agent remove one. You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why. Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as Vercel Agent usage at standard rates, with no free allowance. Read the Flag Lifecycle and Cleanup documentation to get started.",
-      "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新开发者接口与平台能力",
       "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+        "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：developer、ai-sdk。"
@@ -122,43 +1059,43 @@
       "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
       "terms_zh": [
         {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
           "term": "SDK",
           "explanation": "供开发者集成能力的软件开发工具包。"
+        },
+        {
+          "term": "API",
+          "explanation": "让开发者通过程序调用模型或平台能力的接口。"
         }
       ],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Vercel Agent can now clean up Vercel Flags",
-          "source_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+          "text": "Vercel Terraform provider supports OIDC token exchange",
+          "source_url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange"
         },
         {
           "label": "公开摘要",
-          "text": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check",
-          "source_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+          "text": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a",
+          "source_url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange"
         }
       ],
-      "slug": "vercel-agent-can-now-clean-up-vercel-flags-9d12f79f",
-      "localized_url": "/zh/items/2026-12-15/vercel-agent-can-now-clean-up-vercel-flags-9d12f79f/",
+      "slug": "vercel-terraform-provider-supports-oidc-token-exchange-08f053e9",
+      "localized_url": "/zh/items/2026-12-16/vercel-terraform-provider-supports-oidc-token-exchange-08f053e9/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-      "title_original": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-      "title_en": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-      "summary_zh": "Vercel AI 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update of DeepSeek V4.1 Flash brings stronger agentic capabilities and faster task completion on long-horizon tasks, where a model works through many steps and tool calls before it",
+      "title": "Test connections from Secure Compute networks",
+      "title_original": "Test connections from Secure Compute networks",
+      "title_en": "Test connections from Secure Compute networks",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you",
       "source_name": "Vercel AI",
       "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-14T16:14:55.016619+00:00",
+      "original_url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "published_at": "2026-12-14T13:00:00.000Z",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
       "category": "company-industry",
       "people": [],
       "companies": [],
@@ -169,19 +1106,21 @@
       "importance_score": 24.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "6fde49b9b85a",
+      "duplicate_group_id": "20eb01e3fb91",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway - Vercel",
-      "extracted_excerpt": "Call DeepSeek V4.1 Flash 1214 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
-      "extracted_text_for_analysis": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update of DeepSeek V4.1 Flash brings stronger agentic capabilities and faster task completion on long-horizon tasks, where a model works through many steps and tool calls before it finishes. Zero Data Retention will be available on this update as more providers add the model. The model now makes parallel tool calls, so an agent spends fewer rounds waiting on tool results. Output length stays about the same as the previous version, while tasks finish sooner end to end. Computer use is also improved. With an agent harness, the right permissions, and clear instructions, the model can read the screen, operate the computer in the background, and complete multi-step tasks. The model can build a complete project with less prompting, including recreating dynamic scenes from videos in 3D. It is also stronger at kernel development and framework design. Use deepseek/deepseek-v4.1-flash-1214 as the model name: import { streamText } from 'ai'; const result = streamText({ model: 'deepseek/deepseek-v4.1-flash-1214', prompt: 'Write a script that resizes every image in a folder.',}); for await (const text of result.textStream) { process.stdout.write(text);} To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: npx vercel ai-gateway setup Then select deepseek/deepseek-v4.1-flash-1214 in the agent. See the coding agents guide for details. Try DeepSeek V4.1 Flash 1214 in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
-      "title_zh": "Vercel AI 发布AI 代理工程与工具调用能力",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
       "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Vercel AI，核心变化集中在AI 代理工程与工具调用能力。",
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：developer、ai-sdk。"
@@ -190,9 +1129,71 @@
       "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
       "terms_zh": [
         {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Test connections from Secure Compute networks",
+          "source_url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks"
         },
+        {
+          "label": "公开摘要",
+          "text": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network to check whether it",
+          "source_url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks"
+        }
+      ],
+      "slug": "test-connections-from-secure-compute-networks-20eb01e3",
+      "localized_url": "/zh/items/2026-12-16/test-connections-from-secure-compute-networks-20eb01e3/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Builds now finish 8s faster at P99",
+      "title_original": "Builds now finish 8s faster at P99",
+      "title_en": "Builds now finish 8s faster at P99",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+      "published_at": "2026-12-14T07:00:00.000Z",
+      "fetched_at": "2026-12-15T16:02:16.655418+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "f7edff203df8",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
         {
           "term": "SDK",
           "explanation": "供开发者集成能力的软件开发工具包。"
@@ -201,17 +1202,17 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-          "source_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+          "text": "Builds now finish 8s faster at P99",
+          "source_url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99"
         },
         {
           "label": "公开摘要",
-          "text": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update of DeepSeek V4.1 Flash brings stronger agentic capabilities and faster task completion on long-horizon tasks, where a model works through",
-          "source_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+          "text": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build",
+          "source_url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99"
         }
       ],
-      "slug": "deepseek-v4-1-flash-1214-now-available-on-ai-gateway-6fde49b9",
-      "localized_url": "/zh/items/2026-12-15/deepseek-v4-1-flash-1214-now-available-on-ai-gateway-6fde49b9/",
+      "slug": "builds-now-finish-8s-faster-at-p99-f7edff20",
+      "localized_url": "/zh/items/2026-12-16/builds-now-finish-8s-faster-at-p99-f7edff20/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
