@@ -1,7 +1,1233 @@
 {
-  "updated_at": "2026-12-17T02:29:53.872190+00:00",
-  "count": 182,
+  "updated_at": "2026-12-18T01:30:37.488236+00:00",
+  "count": 183,
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "title_zh": "AI 新闻简报 · 2026-12-18",
+      "title_en": "English AI News Brief · 2026-12-18",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 130 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 130 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 130,
+      "selected_count": 18,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "summary_zh": "NVIDIA 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "NVIDIA has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "published_at": "Thu, 17 Dec 2026 22:51:03 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "NVIDIA"
+          ],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "59f1bf3e6f68",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "extracted_excerpt": "A Blog post by NVIDIA on Hugging Face",
+          "extracted_text_for_analysis": "We fine-tuned Nemotron 3.5 Decision to predict when a coding agent can hand off execution to a different model. Compared with using the capable model alone, Switchyard handoffs guided by Nemotron 3.5 Decision cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate, and by 39.0% on DeepSWE 1.1, with a solve rate 2.95 percentage points lower. - On DeepSWE 1.1, at the highest threshold we tested, the efficient model handled 72.9% of coding requests while accounting for just 15.4% of actor API spend. - A larger language model served as the teacher. It reviewed each completed trajectory and marked the first suitable handoff point, if any. - We trained Nemotron 3.5 Decision to predict the teacher’s label using only the task and history available at each turn. - When the readiness score exceeds a configurable threshold, Switchyard sends the next request and full conversation history to the efficient model. For example, in Terminal-Bench 2.1’s fix-git task, a developer couldn’t find recent website edits after switching branches. The capable model located the missing commit with git reflog. Switchyard handed off to the efficient model, which resolved a merge conflict and restored the edits. The agent solved the task in both runs with each approach. Handoff cut average API cost from $0.22 to $0.08 per run, a 65% reduction. This approach follows AgentBaton by NVIDIA Research, which found that a single, well-timed handoff from a capable model to an efficient one preserves most of the accuracy. Here we build the same kind of readiness detector on Nemotron 3.5 Decision and run it inside Switchyard. The launch post introduced Switchyard’s integration with Nemotron 3.5 Decision. Figure 1. Handoff routing with Switchyard The capable model starts each task. After each tool turn, Switchyard sends Nemotron the original task, all tool calls and results so far, and prior NOT_READY decisions. Nemotron uses this history to score two options. - NOT_READY means the capable model should keep investigating. - READY means the agent has resolved the main technical uncertainties and found an approach the efficient model can follow. When the READY probability exceeds the threshold, Switchyard routes the next request to the efficient model. The handoff is one-way, so the efficient model handles all remaining requests with the full conversation history and access to the same tools. The READY score is a threshold to tune on your own workload, not a calibrated probability of correctness. We collected 1,727 coding trajectories across 1,338 SWE-rebench tasks, including successful and failed runs from several LLMs and agent harnesses. For each trajectory, the teacher identified the earliest turn when a smaller model could take over. We used that choice to label each tool turn. In Figure 2, for example, the teacher chose turn 9, so we labeled turns 1–8 NOT_READY and the rest READY. If no turn qualified, we labeled every turn NOT_READY. Figure 2. Generating training examples from agent trajectories We constructed each example as if the agent had continued with the capable model through that turn. Earlier decisions in the input were always NOT_READY. This let Nemotron 3.5 Decision learn to recognize a suitable handoff even if it missed the first opportunity. The teacher reviewed the full run, but each tool turn gave us a separate training example with only the history available at that point. For turn 8, Nemotron saw the task and the first eight turns, just as it would in a live session. We split the resulting dataset of more than 98,000 labeled decisions by task and filtered examples by context length. The final training set contained 52,260 examples, half READY and half NOT_READY. We kept the original class distributions for validation and testing. We fine-tuned Nemotron 3.5 Decision to predict whether a coding agent was READY or NOT_READY to hand off a task. We used accuracy mode, in which the model evaluates one question at a time. Its bidirectional encoder processes the complete execution history and scores both options in a single forward pass, with support for inputs of up to 128K tokens. We applied low-rank adaptation (LoRA) to the attention and feed-forward layers, keeping the pretrained weights and decision head frozen. We trained with rank 16, alpha 32, zero dropout, a learning rate of 1 × 10⁻⁵, and a global batch size of 32. Tuning Nemotron improved decision accuracy over the base Nemotron model. The table below shows base model and fine-tuned model performance on a validation set of 13,367 decisions. We used the same fine-tuned model for the validation results reported here and for both live coding benchmarks. On the validation set, fine-tuning improved agreement with the teacher by 10.9 percentage points. When the teacher labeled a turn NOT_READY, the model predicted READY 14.4% of the time, down from 21.9%. Both benchmarks used the same LoRA adapter, trained on an internal version of Nemotron 3.5 Decision. Its base weights differ from those in the public release. For each benchmark, we chose a different pair of capable and efficient models from the same provider and kept that pair fixed across routing strategies. We compared Switchyard’s handoff policy with plan-and-execute routing and each model alone. For each strategy, we report the percentage of tasks solved and the API cost per pass for the coding models. On Terminal-Bench 2.1, we tested the base and fine-tuned versions of Nemotron with the same handoff prompt and a READY threshold of 0.5. Fine-tuning raised Switchyard’s solve rate from 74.16% to 78.65%. On average, Switchyard solved four more tasks per pass for an additional $5.51. Across two passes, the fine-tuned policy solved an average of 70 of 89 tasks, compared with 69 for the capable model alone. Given the small number of runs, we treat that one-task difference as parity. Actor API spend per pass fell 44.2%, from $51.58 to $28.79. At the same threshold, base Nemotron Decision handed off at a median of six tool turns in both passes. Fine-tuning delayed the median handoff to turns 10 and 11, giving the capable model more time to investigate the task. Figure 3. Handoff at a fixed READY threshold on Terminal-Bench 2.1 We tested five READY thresholds on the same 113 DeepSWE 1.1 tasks. Figure 4 reports the mean and standard deviation across three complete passes for each configuration. At 0.9, Switchyard solved about four more tasks per pass than at 0.8 for an extra $9.28 on average. It solved 66.08% of tasks versus 69.03% for the capable model alone and cut actor API spend by 39.0%. A lower threshold can hand off the task before the capable model has resolved enough uncertainty. At 0.6, the efficient model handled 83.7% of coding requests, and the overall solve rate matched that of the efficient model alone, despite more than twice the API cost. Plan-and-execute solved fewer tasks than the efficient model alone. Figure 4. Handoff on DeepSWE 1.1 at five READY",
+          "title_zh": "NVIDIA 推进AI 代理工程与工具调用能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 NVIDIA 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。",
+            "涉及公司或机构：NVIDIA。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+              "source_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+            },
+            {
+              "label": "公开摘要",
+              "text": "NVIDIA has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+            }
+          ],
+          "slug": "fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents-59f1bf3e",
+          "localized_url": "/zh/items/2026-12-18/fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents-59f1bf3e/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Global post-election report",
+          "title_original": "Global post-election report",
+          "title_en": "Global post-election report",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/global-post-election-report",
+          "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "7379159793ef",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Global post-election report",
+          "extracted_excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "extracted_text_for_analysis": "ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build. OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world. Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year. OpenAI continually invests in election preparedness, not just during major elections. By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections. We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse. - Support voters: ChatGPT responses should be accurate, traceable, and politically neutral by default. - Combat misuse: System safeguards and policy enforcement work together to disrupt abuse. - Equip defenders: Listen to those responsible for election resilience, security, and integrity, then share actionable insights, safeguards, and tools that help them. Delivering on those goals involved investment in new data partnerships, new safeguards, and deeper engagement with stakeholders. We look forward to ongoing work to secure elections and support participation in 2027 and beyond. Supporting voters People regularly ask ChatGPT practical questions about civic events, news, and political issues that they care about. Users can ask questions freely, in their own language, and without pressure in ChatGPT, which makes it a useful tool for voters during an election. We want to support those interactions by helping people explore ideas, participate freely, and make their own decisions. ChatGPT responses should therefore be accurate, politically neutral by default, and traceable. Accurate election information Since the end of 2024, the addition of ChatGPT search has significantly increased the accuracy of responses when people ask about voting or registration requirements, with a recent external study(opens in a new window) showing ChatGPT now outperforms competitors in the accuracy of its election information. Alongside ChatGPT search, we also partner with third-party organizations like Democracy Works and The Associated Press to bring reliable voting information and live election results directly into ChatGPT. 20M+ voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works ~15M questions around election day answered with live vote counts from The Associated Press 59M+ political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week 1M+ sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch. Our partnership with Democracy Works in the United States allowed us to give voters vetted information about the voting process and verified links to state election websites. People received reliable answers to practical questions about when, where, or how to register and vote, with responses in English, Spanish, and every other language widely used on ChatGPT. 20M+ voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works For the first time, we also partnered with The Associated Press to bring live vote counts directly into ChatGPT when people asked about election results from the United States or Brazil. Accurate, real-time information on election night was important to voters. Nearly 15M questions around election day answered with live vote counts from The Associated Press Useful civic information goes beyond voting logistics and vote counts. OpenAI has partnered with news publishers, including The Associated Press, The Atlantic, Axios, Axel Springer, Condé Nast, The Daily Beast, Hearst, News Corp, People Inc., TIME, Vox Media, and Washington Post, to help make high-quality information more accessible in ChatGPT. ChatGPT also searches across the web for news, selecting sources based on relevance to a user’s question and signals of quality and reliability, and includes clear source links so users can see where the information comes from and learn more. Politically neutral responses We remain committed to keeping ChatGPT objective by default, with the user in control, including when users engage in political conversations. So our models are designed to avoid behavior that could manipulate someone or conceal relevant facts or viewpoints. While ChatGPT can help inform voters, it should never tell a voter who to support. Last year, we published results from a political bias evaluation that tested our models’ ability to remain objective. This year, we improved system safeguards, even when a user pushes ChatGPT to rank or recommend candidates. 59M+ political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week These figures show that people use ChatGPT as a source of information when exploring civic topics. We believe politically neutral responses are the best way to support users as they make up their own minds about what matters to them. We will continue to prioritize this work in 2027. Traceable AI media ChatGPT can generate images and audio files. Sometimes, people choose to share that content off-platform, through social media posts or messaging apps. When someone encounters that content, they should be able to find out if it was AI-generated. OpenAI has worked to develop and adopt provenance standards since 2024, when we added C2PA metadata and cryptographic signatures that travel with media. This year, we added Google DeepMind’s SynthID(opens in a new window) watermarking to images and audio. SynthID embeds an invisible watermark in images and an inaudible watermark in audio files. These watermarks can be more durable through transformations such as screenshots, compression, or filtering. Together, SynthID and C2PA make provenance more resilient, and we have encouraged social media companies to consider using various provenance signals when deciding which civic content they recommend and distribute in people’s feeds. In the European Union, eligible text outputs from ChatGPT and Codex now contain an invisible",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Global post-election report",
+              "source_url": "https://openai.com/index/global-post-election-report"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+              "source_url": "https://openai.com/index/global-post-election-report"
+            }
+          ],
+          "slug": "global-post-election-report-73791597",
+          "localized_url": "/zh/items/2026-12-18/global-post-election-report-73791597/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "title_original": "PerfectTed is making AI everyone’s advantage",
+          "title_en": "PerfectTed is making AI everyone’s advantage",
+          "summary_zh": "OpenAI 更新了开发者接口与平台能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/business/customer-stories/perfectted",
+          "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "3bf7f4bcfffb",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "PerfectTed is making AI everyone’s advantage",
+          "extracted_excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "extracted_text_for_analysis": "~600hrs returned to events team work through automation months → weeks time a marketing campaign can be planned and executed 84,000+ ChatGPT interactions in 2026 Making room for big ideas Marisa Poster, had four days’ notice to prepare for an event. She wanted a custom stage to display PerfectTed’s matcha drinks—something guests would want to photograph. She had a 3D printer and a clear idea of the experience she wanted to create. She described it to ChatGPT in a voice note, worked through design ideas and asked it to generate images, then files for printing. The finished stage now sits in PerfectTed’s Shoreditch office. “Everything was conceived in my head,” says Marisa, PerfectTed’s co-founder. ChatGPT helped her produce it. PerfectTed wants to make matcha as accessible as coffee. Five years after starting around a kitchen table, its products reach more than 50,000 locations across over 50 countries. Its range spans matcha powders, ready-to-drink lattes and energy drinks, with international retailers including Woolworths in Australia and Albert Heijn in the Netherlands. With around 90 people and on track for $100 million ARR by end of 2026, the company is now preparing for a nationwide US supermarket and café launch in January 2027. That expansion brings more products to coordinate, more local audiences to understand and more work for the team already supporting its existing markets. Marisa wants colleagues across the business to have the tools to take that on. Turning a founder’s instinct into a company capability Marisa first used ChatGPT to help articulate her thoughts and challenge her assumptions. As a founder, she valued having somewhere to pressure-test decisions. “I feel weird saying I need it because I only really say that about matcha … but I really do need ChatGPT … with me as a thought partner.” She pushed to hire someone to lead AI across the business. Her co-founders initially needed convincing. James Fewz, now Head of AI, describes the investment as a change in how the company approaches work: helping people see their roles as problems they can solve. New starters get support tackling a real business problem with technology, ideally something they will use every day. Daily tech office hours help them keep going. Weekly automation champion sessions give colleagues somewhere to share what worked and what failed; the network now represents 10% of the organisation. James’s team provides tools, training and governance. When an experiment becomes something other people rely on, the team helps make it secure, reliable and documented. “People across the organization, are moving away from seeing their role as a list of tasks, but more as a list of problems to solve.” As PerfectTed scales its business, its use of ChatGPT is growing too. The team recorded more than 84,000 interactions so far in 2026, with usage more than doubling between January and November. Getting the idea out of your head For its energy drinks relaunch, PerfectTed planned a nationwide campaign spanning billboards, social media and events. The team used ChatGPT to explore creative ideas and produce visual mock-ups before the shoot. A shoot plan can contain up to 100 images, specifying angles, outfits, settings and lighting. Those references help the team select and brief photographers and models. On set, everyone knows what they are working towards, leaving more time to adjust the styling, improve the lighting or try a better angle. Kelly Shaw, Head of Marketing, says this has changed the scale of work the team can undertake. “When you start to leverage ChatGPT and other OpenAI tools, a lot of the barriers to entry that would have traditionally kept you away from those campaigns have fallen.” She says campaigns can now be planned and executed in a number of weeks, helping the brand respond to what its audience cares about at that moment. Colleagues are also using ChatGPT in product development. Procurement manager James Dyer sketched his ideas for a birthday cake matcha gift set by hand. With limited experience in technical design, he used ChatGPT to turn those sketches into technical drawings for a supplier. Fixing the inbox revealed the next bottleneck PerfectTed’s events team initially used ChatGPT to help handle sampling requests, but still spent time copying information between platforms. Applied AI engineer Fi Varotsi built a form connected to an agent using the OpenAI API. Following the team’s instructions, it gathers information and recommends which events to support, which products to send and in what quantities. The team reviews the recommendations and decides what goes ahead. “When we brought in the API platform, that’s when it really made a huge shift” she says. Faster request handling then puts pressure on fulfilment. Fi used Codex to connect approved requests with warehousing and logistics tools, removing another round of copying between systems. PerfectTed reports around 600 hours returned to events work through the overall automation. “There really is no red tape when it comes to anything new we can build.” Results at a glance - Around 600 hours returned to events work through automation. - 84,000+ ChatGPT interactions in 2026 to date, with usage more than doubling between January and November. - An automation champions network involving 10% of the organisation. - Product concepts developed from hand-drawn sketches into supplier-ready technical drawings. - Campaign preparation supported by up to 100 visual mock-ups per shoot plan. - Two international marketers using ChatGPT for market research and planning across 50 countries. Taking PerfectTed into more markets The next test comes in January 2027, with PerfectTed’s US supermarket and café launch. Its international marketing team has used ChatGPT to research the market and develop packaging and media recommendations while continuing to support other countries. The company’s investment in AI is now supporting the practical work of taking a global brand into its next major market. “I really want them to use AI and ChatGPT as a means to either show them that they can think bigger, and actually push on their ideas to expand what is possible.”",
+          "title_zh": "OpenAI 推进开发者接口与平台能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "PerfectTed is making AI everyone’s advantage",
+              "source_url": "https://openai.com/business/customer-stories/perfectted"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+              "source_url": "https://openai.com/business/customer-stories/perfectted"
+            }
+          ],
+          "slug": "perfectted-is-making-ai-everyones-advantage-3bf7f4bc",
+          "localized_url": "/zh/items/2026-12-18/perfectted-is-making-ai-everyones-advantage-3bf7f4bc/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "title_original": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "title_en": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "summary_zh": "LangChain 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/langchain-agents/",
+          "published_at": "Thu, 17 Dec 2026 14:07:52 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "podcasts-interviews",
+          "people": [
+            "Harrison Chase"
+          ],
+          "companies": [
+            "LangChain"
+          ],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "e5a779891157",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "LangChain 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 LangChain，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。",
+            "涉及公司或机构：LangChain。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+              "source_url": "https://latent.space/p/langchain-agents/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A",
+              "source_url": "https://latent.space/p/langchain-agents/"
+            }
+          ],
+          "slug": "the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langch-e7c35f16",
+          "localized_url": "/zh/items/2026-12-18/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langch-e7c35f16/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "An AI Agent Walks Into a Bank…",
+          "title_original": "An AI Agent Walks Into a Bank…",
+          "title_en": "An AI Agent Walks Into a Bank…",
+          "summary_zh": "NVIDIA 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes. Specifically, how do you give an AI agent permission to",
+          "source_name": "Practical AI",
+          "source_url": "https://changelog.com/practicalai",
+          "original_url": "https://share.transistor.fm/s/687949d4",
+          "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "NVIDIA"
+          ],
+          "tags": [
+            "ml",
+            "engineering",
+            "podcast"
+          ],
+          "importance_score": 48.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "03f5a0ecba34",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "NVIDIA 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 NVIDIA，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：ml、engineering、podcast。",
+            "涉及公司或机构：NVIDIA。"
+          ],
+          "background_zh": "这条内容来自 Practical AI，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "An AI Agent Walks Into a Bank…",
+              "source_url": "https://share.transistor.fm/s/687949d4"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes. Specifically, how",
+              "source_url": "https://share.transistor.fm/s/687949d4"
+            }
+          ],
+          "slug": "an-ai-agent-walks-into-a-bank-03f5a0ec",
+          "localized_url": "/zh/items/2026-12-18/an-ai-agent-walks-into-a-bank-03f5a0ec/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary_zh": "vLLM 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "826ff95d406e",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "extracted_excerpt": "A Blog post by Ai2 on Hugging Face",
+          "extracted_text_for_analysis": "📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design. First, a quick overview of Molmo 3 and how the pointing and segmentation heads work. A flow schematic using Molmo 2 as an example. Molmo 3 follows a pretty standard VLM approach that combines a language model, a vision transformer (ViT), and a connector, as shown above. - The image is processed by the ViT to produce ViT features for each 14x14 image patch. - The features are pooled by the connector to build pooled features that cover 28x28 image patches. These pooled features will be given to the language model as visual tokens. - Those visual tokens, and the embeddings for the input text, are processed by the language model to build hidden states for each token and predict the next token. Typical VLMs point by outputting image coordinates in literal text (e.g., generating “x=64.2, y=45.2”). In MolmoPoint we argued that this is an inherently clunky and inefficient approach, and found that using an attention-based pointing head improved performance and learning efficiency. Molmo 3 uses this approach and extends it to support segmentation. The way it works is: - Image keys are built for different regions of the image, at three levels of granularity: - patch keys are built for each visual token, representing a 28x28 patch, using the final hidden state of that token; - subpatch keys are built from the ViT features before pooling with the connector, and represent 14x14 regions; - location keys represent 16 regions within each subpatch, each one marking a 3.5x3.5 pixel region, and are built from the ViT features. - Grounding tokens are added to the vocabulary. Three for pointing: , , and one for segmentation: . - When the model gets a pointing token as input, it activates a pointing head that builds a query vector using the token’s final hidden state, and then uses it to score the keys at the corresponding level of granularity through dot-product attention. These heads select the highest-scoring key and return its index, which we call location IDs. - The model points in a coarse-to-fine manner by emitting the token sequence , which progressively selects finer-grained locations at each level of granularity. Post-processing converts these location IDs back into image coordinates. - When these grounding tokens are used as input, their location IDs are embedded into their input embeddings by building features based on the location they selected, and then adding those features to the subsequent token’s embedding. - The model builds a mask by emitting a token to generate a coarse-grained anchor point, and then a token, which activates a mask head. This head builds patch, subpatch, and location queries, which are scored against the same keys. The scores are summed to produce a segmentation mask. Post-processing rescales this mask to match the original input image’s size. There are many additional details, including RoPE embeddings for the query and key vectors to mark relative distance from the last point generated, and special handling for determining when the model should stop or continue pointing, which I will leave to the tech report. That’s Molmo 3; now let’s look at the vLLM framework we need to fit it into. vLLM handles a request with this pipeline: - pre_process runs the tokenizer and applies the chat template. It produces a sequence of token IDs the model will use as input, with placeholders for the visual tokens. - embed_multimodal runs the ViT and connector to build the visual tokens. - embed_input_ids embeds the text token IDs and fills in the visual token placeholders with the image embeddings from embed_multimodal to produce a 2D input tensor. - forward runs the language model, for both prefilling and decoding steps, using the KV cache to track the keys and values produced by the attention layers. It outputs the last hidden states of the transformer. - compute_logits runs a final linear layer to produce the logits from those hidden states. - post_process de-tokenizes the generated tokens to get the text output. This is fine for most VLMs, but the pointing and segmentation heads, while only adding a few extra parameters, significantly complicate the picture because they add more dependencies between steps. For Molmo 3 the diagram needs to look like this: That is a lot of extra arrows. From top to bottom: - pre_process now needs to save some key bits of metadata about each image, including the mapping of which ViT patches were pooled to build each visual token, what pixel coordinates each ViT patch corresponds to (together, the location mapping), and the original image size. We need this metadata to decode the location IDs the heads produce back into image coordinates during post_process, and for bookkeeping in forward. pre_process also needs to come up with the location IDs for any grounding tokens in the input message and get them to embed_input_ids so they can be used to embed input grounding tokens. - embed_multimodal needs to pass on the ViT features, since they are needed for embedding the location IDs and building the image keys. - forward needs to track some grounding state. For example, it needs to remember if the previous generation step was a token, and the location ID selected, so it can embed that location ID in the input embeddings. compute_logits needs access to that state as well, since it needs to ensure the grounding tokens are generated in the correct sequence (e.g., can only be generated after ). - post_process needs the location mapping and image size to turn the chosen locations into points in image coordinates, and to resize the masks to the original image. In a plain PyTorch Module it’s not too hard to accommodate these pieces, since forward builds the logits end-to-end, but vLLM’s more regimented structure makes things more complicated. To handle this we are going to use various side channels and hacks to get the information where it needs to go. This will become a bit of a mess, so bear with me. Input grounding tokens need input location IDs to use for their embeddings, so requests need a way to include them and they need to be sent to the embedding stage. We handle this by sneaking the",
+          "title_zh": "Hugging Face 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+            }
+          ],
+          "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3-826ff95d",
+          "localized_url": "/zh/items/2026-12-18/adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3-826ff95d/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "f4110be563fa",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "extracted_excerpt": "A Blog post by IBM Granite on Hugging Face",
+          "extracted_text_for_analysis": "The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model. Our Granite Switch 4.1.2 release focuses on our improved Decision adapter's performance and how a small Switch model and closed frontier models can work together. This update features: - Improved performance of our Granite Switch Decision adapter, with a look at how AskIBM used Granite Switch to make routing decisions faster than a frontier model - A suite of helpful agent adapter functions (query clarification, answerability check, hallucination detection, and citation generation), expressed as an MCP server, for use by any model or agent with tool-calling capabilities For Granite Switch 4.1.2, we retrained our Decision adapter for Granite 4.1 8B and 30B with a new training objective. It rewards ranking the right option first and giving probabilities that match the model's actual confidence. The result is large gains in every category of the Jev Decision Index. The 30B LoRA improves from 53.8 to 67.6 overall and the 8B LoRA from 48.2 to 64.4, with similar gains for the aLoRA versions. This latest version of Granite Switch can now leverage vLLM’s newly supported /v1/systemone endpoint: send a state and a few labelled questions, and get back a calibrated probability for every option, with no prompt engineering and no custom readout code. One request can ask several questions at once, all answered by the same model. Alternatively, you can also leverage the Decision aLoRA, and its cache-reuse features, directly in a live chat. It switches on at the user turn that carries the question, and the conversation before that turn can share a prompt cache with the main model. This makes the updated Decision adapter a natural fit for routing tasks. AskIBM is an enterprise AI agent that helps IBMers navigate internal knowledge, services, and workflows. It handles about 20,000 chats a day and is available to more than 250,000 employees. On every turn, it decides whether to run a quick action, such as opening an IT ticket or looking up a manager, answer directly from IBM's internal search results, or hand off to one or more specialist agents. Today, that routing is done by Claude Sonnet 5. The call takes 8.5 seconds at the median and is the highest fixed cost in every chat. The AskIBM team tested whether Granite Switch 4.1 8B could make the same decisions faster. The team composed three Switch adapters into a single Granite Switch model that runs on one GPU: - A quick-action adapter that spots requests that can skip routing entirely - A router adapter that decides whether to answer straight from search results or hand the question to one or more specialist agents - A guardrail adapter, which screens each message for prompt-injection attempts Both the quick-action adapter and the router adapter were custom adapters, fine-tuned from an early version of our Decision adapter using their own data, and then collectively composed into a Switch model. The quick-action and router adapters share one prompt cache, so the conversation is processed once instead of separately for each. Adding these adapters grew the model footprint by only about 3.5%. And in a lab test, a full turn with all three adapters took 3.65 seconds at the median. That's more than twice as fast as the 8.5 seconds the Claude model's routing call takes on its own. On 1,000 real turns it hadn't seen in training, the router adapter made the same answer-or-route call as Claude 85% of the time. For quick actions, our previous Decision adapter function got 69% right out of the box and 87% after fine-tuning on AskIBM data, on par with the dedicated classifier AskIBM uses in production today. Regardless of domain, there are many standard functions that agents should be able to perform, including checking their sources, asking for clarifications, double-checking their work for hallucinations, and citing sources. Granite Switch 4.1.2 now comes pre-loaded with adapters specifically designed to execute these agentic functions. When exposed as an MCP server, any model (not just Granite) can use its own native tool-calling capabilities to ask Granite Switch to run these functions on its behalf during an agentic loop - similar in concept to \"phoning a friend\" to ask for help. For example, in this demonstration, an agent built on Claude Opus makes tool calls to Granite Switch during its agentic loop to get its help on query clarification, answerability checks, hallucination detection, and citation generation. We tested this pattern on MT-RAG-UN, a benchmark of 507 multi-turn conversations built around the hard cases: ambiguous questions or questions that the documents can't answer. With Granite Switch, the agent improved on all three measures, with the largest gain on ambiguous questions: it asked a clarifying question in 67 of the 78 ambiguous conversations, compared with 31 on its own. Granite Switch was built so you could add new skills to a model without retraining it. With 4.1.2, those skills aren't limited to Granite. Any agent with tool calling can hand off focused tasks like routing, clarification, or fact-checking to Granite Switch while the frontier model handles the rest. Give it a try today: - Read the Decision adapter model card for the updated 4.1.2 results and usage. - Explore Granite Switch on GitHub to build and compose your own adapters into a single checkpoint. - Connect the agent adapter functions to your own agent through the Granite Switch MCP server.",
+          "title_zh": "Hugging Face 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+            }
+          ],
+          "slug": "granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch-f4110be5",
+          "localized_url": "/zh/items/2026-12-18/granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch-f4110be5/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "summary_zh": "Hugging Face Blog 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog shares research or evaluation work, with attention to metrics, findings and practical limits.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "2521eacaea28",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "extracted_excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "extracted_text_for_analysis": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts. Drawing on our work with the EvalEval Coalition, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny. We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem. The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools. Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts. We will continue to expand this resource as new models, evaluation partnerships and research findings are announced. The Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships. Third-party evaluations are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in embedded evaluations, where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap. Readers can explore the Rolodex by area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers. Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments. Recent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well. Figure 1 traces these developments from November 2024 to December 2026. Figure 1. Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals. The range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems. Assessing how a system performs across languages or affects particular communities, for example, requires expertise in the contexts in which it will be used. Drawing on developer system cards, evaluator reports and public announcements, we mapped 72 organizations involved in third-party AI evaluation. The Rolodex of third-party evaluators documents their areas of expertise, institutional affiliations, locations, public evaluation resources and relationships with developers. Of the 72 organizations, 40 had a publicly documented arrangement with at least one developer. Twenty-eight had tested a model before release and six had participated in embedded evaluations. Three organizations (METR, Apollo Research and Faculty) had done both, bringing the total with either form of access to 31. The other nine had research partnerships, advisory roles or other arrangements with developers. While embedded evaluation arrangements remain concentrated among developers of closed-weight frontier models, the growing availability of open-weight frontier models has expanded opportunities for third-party evaluation. Access to model weights, public benchmarks and open-source evaluation frameworks enables researchers to conduct assessments independently of formal agreements with developers, adapt evaluation methodologies to local contexts and examine the effects of subsequent model modifications. Figure 2. Relationships between 16 developers and 42 evaluators, grouped by region. Each pair appears once. Dashed circles mark 11 illustrative examples of evaluations for which we found no developer agreement. Source: developer and evaluator disclosures compiled in the Rolodex, 2024–2026. All six organizations with documented embedded access worked with Anthropic, OpenAI or both. Pre-release evaluation arrangements were more widespread, particularly for assessments of general model capabilities. Epoch AI, Artificial Analysis and the ARC Prize Foundation, for example, have evaluated unreleased models from OpenAI, while METR’s Frontier Risk Report draws on internal models from four developers. We observed differences in cross-border participation across the US and Chinese AI ecosystems. None of the eight US developers in Figure 2 publicly identified an evaluation partner headquartered in China, while Chinese developers reported engaging both domestic and international evaluators. Tencent credits Fangcun AI, ALICE and Singapore’s Neo Research, while Belgium-based Aikido Security conducted a pre-release assessment of Z.ai’s GLM-5.3. Differences in disclosure practices, however, limit direct comparisons. An October 2026 analysis of nine leading Chinese developers found model-specific safety results for only 3.6% of their releases. Open weights facilitate cross-border evaluation even where direct institutional collaboration is limited. Researchers and government institutes can assess models developed in other jurisdictions against locally relevant safety requirements using their own evaluation infrastructure. Recent examples include the US and UK institutes’ joint assessment of Kimi K3, Vals AI’s assessment of MiniMax M4 and SaferAI’s evaluation of GLM-5.2. Figure 3. The 72 organizations by primary area of expertise and documented relationship with a developer. Each organization appears once, including those that conduct assessments across several domains. Source: the Rolodex, 11 December 2026. Fifteen of the 19 organizations",
+          "title_zh": "Hugging Face 披露模型评测与研究方法",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog shares research or evaluation work, with attention to metrics, findings and practical limits.",
+              "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+            }
+          ],
+          "slug": "mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness-2521eaca",
+          "localized_url": "/zh/items/2026-12-18/mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness-2521eaca/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "title_original": "SmolSwarm: learning to collaborate through self-distillation",
+          "title_en": "SmolSwarm: learning to collaborate through self-distillation",
+          "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/smolswarm",
+          "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "824bc9422260",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Hugging Face 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "SmolSwarm: learning to collaborate through self-distillation",
+              "source_url": "https://huggingface.co/blog/smolswarm"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/smolswarm"
+            }
+          ],
+          "slug": "smolswarm-learning-to-collaborate-through-self-distillation-824bc942",
+          "localized_url": "/zh/items/2026-12-18/smolswarm-learning-to-collaborate-through-self-distillation-824bc942/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Top 5 AI Software Development Trends of 2026",
+          "title_original": "Top 5 AI Software Development Trends of 2026",
+          "title_en": "Top 5 AI Software Development Trends of 2026",
+          "summary_zh": "Latent Space 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+          "published_at": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "606349267fad",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Latent Space 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Latent Space，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Top 5 AI Software Development Trends of 2026",
+              "source_url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+              "source_url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+            }
+          ],
+          "slug": "top-5-ai-software-development-trends-of-2026-7b26482e",
+          "localized_url": "/zh/items/2026-12-18/top-5-ai-software-development-trends-of-2026-7b26482e/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+          "title_original": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+          "title_en": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+          "summary_zh": "Gemini 的新访谈把焦点放在政府与国家安全合作原则，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+          "published_at": "Thu, 17 Dec 2026 08:45:17 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "dc5b507735c8",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Gemini 讨论政府与国家安全合作原则",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Gemini，核心变化集中在政府与国家安全合作原则。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+              "source_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+              "source_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+            }
+          ],
+          "slug": "ainews-gemini-titanium-frontier-blue-red-team-cybersecurity-8627ee7b",
+          "localized_url": "/zh/items/2026-12-18/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity-8627ee7b/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+          "title_original": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+          "title_en": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+          "summary_zh": "TWIML AI Podcast 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "When agent costs climb, the disciplined move is to set a quality bar in your evals and find the cheapest model that clears it. Carlos Guestrin, Stanford professor and creator of XGBoost, argues you can go further and specialize the system to your task. He",
+          "source_name": "TWIML AI Podcast",
+          "source_url": "https://twimlai.com/podcast/twimlai/",
+          "original_url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+          "published_at": "Wed, 16 Dec 2026 15:28:00 -0000",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "ml",
+            "podcast",
+            "research"
+          ],
+          "importance_score": 32.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b5653c0d9459",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "TWIML AI Podcast 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 TWIML AI Podcast，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：ml、podcast、research。"
+          ],
+          "background_zh": "这条内容来自 TWIML AI Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+              "source_url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve"
+            },
+            {
+              "label": "公开摘要",
+              "text": "When agent costs climb, the disciplined move is to set a quality bar in your evals and find the cheapest model that clears it. Carlos Guestrin, Stanford professor and creator of XGBoost, argues you can go further and",
+              "source_url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve"
+            }
+          ],
+          "slug": "how-self-improving-ai-bends-the-cost-quality-curve-with-carlos-guestrin-b5653c0d",
+          "localized_url": "/zh/items/2026-12-18/how-self-improving-ai-bends-the-cost-quality-curve-with-carlos-guestrin-b5653c0d/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Multi-teacher on-policy distillation (MOPD)",
+          "title_original": "Multi-teacher on-policy distillation (MOPD)",
+          "title_en": "Multi-teacher on-policy distillation (MOPD)",
+          "summary_zh": "Together AI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
+          "source_name": "Together AI Blog",
+          "source_url": "https://www.together.ai/blog",
+          "original_url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+          "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "Together AI"
+          ],
+          "tags": [
+            "infra",
+            "models"
+          ],
+          "importance_score": 26.0,
+          "freshness_score": 72.0,
+          "credibility_score": 76.0,
+          "duplicate_group_id": "e018e8b181e5",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Together AI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Together AI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Together AI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：infra、models。",
+            "涉及公司或机构：Together AI。"
+          ],
+          "background_zh": "这条内容来自 Together AI Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Multi-teacher on-policy distillation (MOPD)",
+              "source_url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
+            },
+            {
+              "label": "公开摘要",
+              "text": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU",
+              "source_url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
+            }
+          ],
+          "slug": "multi-teacher-on-policy-distillation-mopd-e018e8b1",
+          "localized_url": "/zh/items/2026-12-18/multi-teacher-on-policy-distillation-mopd-e018e8b1/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Workflow SDK now supports unlimited events per run",
+          "title_original": "Workflow SDK now supports unlimited events per run",
+          "title_en": "Workflow SDK now supports unlimited events per run",
+          "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Workflow SDK runs can now opt into the QuickJS runtime , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,000-event limit on Vercel no longer",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+          "published_at": "2026-12-17T20:12:00.000Z",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "bcd734e62911",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 更新开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Workflow SDK now supports unlimited events per run",
+              "source_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Workflow SDK runs can now opt into the QuickJS runtime , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default",
+              "source_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+            }
+          ],
+          "slug": "workflow-sdk-now-supports-unlimited-events-per-run-bcd734e6",
+          "localized_url": "/zh/items/2026-12-18/workflow-sdk-now-supports-unlimited-events-per-run-bcd734e6/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Audited ZDR is now live on AI Gateway",
+          "title_original": "Audited ZDR is now live on AI Gateway",
+          "title_en": "Audited ZDR is now live on AI Gateway",
+          "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in AI Gateway Settings under Restrictions",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+          "published_at": "2026-12-17T17:00:00.000Z",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b52ee0f60032",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 推进开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Audited ZDR is now live on AI Gateway",
+              "source_url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in",
+              "source_url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
+            }
+          ],
+          "slug": "audited-zdr-is-now-live-on-ai-gateway-b52ee0f6",
+          "localized_url": "/zh/items/2026-12-18/audited-zdr-is-now-live-on-ai-gateway-b52ee0f6/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+          "title_original": "Mistral 5 Flash and Nano now available on AI Gateway",
+          "title_en": "Mistral 5 Flash and Nano now available on AI Gateway",
+          "summary_zh": "Mistral 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "2cae90083547",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Mistral 发布开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Mistral，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Mistral 5 Flash and Nano now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters,",
+              "source_url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "mistral-5-flash-and-nano-now-available-on-ai-gateway-2cae9008",
+          "localized_url": "/zh/items/2026-12-18/mistral-5-flash-and-nano-now-available-on-ai-gateway-2cae9008/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Agent Plugins 1.1 brings portable hooks to agents",
+          "title_original": "Agent Plugins 1.1 brings portable hooks to agents",
+          "title_en": "Agent Plugins 1.1 brings portable hooks to agents",
+          "summary_zh": "Vercel AI 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+          "published_at": "2026-12-16T21:00:00.000Z",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9254e713915c",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 推进AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Agent Plugins 1.1 brings portable hooks to agents",
+              "source_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible",
+              "source_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+            }
+          ],
+          "slug": "agent-plugins-1-1-brings-portable-hooks-to-agents-9254e713",
+          "localized_url": "/zh/items/2026-12-18/agent-plugins-1-1-brings-portable-hooks-to-agents-9254e713/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Flags now shows SDK key usage",
+          "title_original": "Vercel Flags now shows SDK key usage",
+          "title_en": "Vercel Flags now shows SDK key usage",
+          "summary_zh": "Vercel 推进了模型评测与研究方法，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it. With Vercel CLI 69.2.0 or later, run this from a linked project",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+          "published_at": "2026-12-16T12:33:00.000Z",
+          "fetched_at": "2026-12-18T01:30:35.872726+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b3db4fc270cb",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进模型评测与研究方法",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Flags now shows SDK key usage",
+              "source_url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it. With Vercel CLI 69.2.0 or",
+              "source_url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+            }
+          ],
+          "slug": "vercel-flags-now-shows-sdk-key-usage-b3db4fc2",
+          "localized_url": "/zh/items/2026-12-18/vercel-flags-now-shows-sdk-key-usage-b3db4fc2/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-17",
       "title_zh": "AI 新闻简报 · 2026-12-17",
