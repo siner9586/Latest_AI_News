@@ -1,7 +1,1247 @@
 {
-  "updated_at": "2026-12-18T01:30:37.488236+00:00",
-  "count": 183,
+  "updated_at": "2026-12-19T01:21:35.251576+00:00",
+  "count": 184,
   "briefs": [
+    {
+      "date": "2026-12-19",
+      "title_zh": "AI 新闻简报 · 2026-12-19",
+      "title_en": "English AI News Brief · 2026-12-19",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 130 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 130 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 130,
+      "selected_count": 18,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/human-oversight-of-ai-research",
+          "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "7937d54a3be5",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "extracted_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "extracted_text_for_analysis": "We believe that people must remain in control of the future—including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading(opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks. We recently published reports on the rapid adoption of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use. Key takeaways - At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted. - Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic. - As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on. - We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct). - When quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future. - Agents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision. From tasks to decisions At OpenAI, agents are used extensively to write code, run experiments, and conduct data analysis. In doing so, agents make many implementation decisions to complete the researcher’s task. Along the way, agents may also make decisions that alter what an experiment is testing and, as a result, how the results should be interpreted. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments. To measure the frequency of agent-driven design decisions, we apply a prompted classifier over 150,000 internal context windows1 spanning April 1 through November 302. Due to the increased adoption of agents, Codex made 16× more design decisions in November than in April. Among research staff, 20 percent of all conversations contained at least one agent-driven design decision. We are especially interested in understanding how consequential these decisions are. To do so, we categorized each design decision into one of five levels. - Individual judgment (L1): a single degree of research freedom. For example, setting a hyperparameter for an experiment. - Methodological judgment (L2): a small number of degrees of research freedom. For example, altering a loss function when requested based on results or applying one or more criteria across a population of samples. - Experimental design (L3): deciding what experiment to run to answer a specified research question. For example, sequencing ablations to identify the cause of an emergent behavior. - Research question (L4): determining the set of hypotheses to investigate to solve a broader problem. For example, methods to improve one aspect of model behavior. - Research direction (L5): determining what problems are worth solving. For example, where to pursue fundamental improvements in core training methodology. We see large increases in individual, methodological, and experimental design decisions, but have yet to see many examples of the highest-level judgments. Most of the decisions agents make are unlikely to change the core findings of a study. This includes the agent deciding how to calculate confidence intervals or visualize results. Other decisions were more significant and could be costly to undo. In one instance, an agent decided to drop all multimodal data from a pretraining dataset; in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this. We also measured what happens after an agent makes a consequential decision. For each L2+ design decision in October and November we measured: - If the researcher later objected to what the agent had done (and if so, after how long). - If the agent told the user what it had done in its final answer. Researchers later objected to about 6 percent of all decisions their agent made. However, a low objection rate does not tell us that the agent is making good decisions: it could be that the researcher is simply unaware of what their agent did. Codex disclosed just under half of the decisions it made in its final answer. The median time from an agent making a decision to the researcher later objecting was 1.5 hours; 35 percent of objections came more than six hours after the fact. Measures of human oversight and understanding Oversight of agent-driven decisions In addition to quantifying how often agents are making research design decisions at OpenAI, we measure whether researchers understand the decisions made in their own Codex sessions. We asked OpenAI researchers to answer multiple-choice questions on the decisions their agents made in a recent Codex session3. Each question referenced a design decision and asked, “Which of the following did your Codex do?” The respondent could select one of three possibilities, or say if they’re unsure or do not understand the question. We also asked the researcher to assess, in their view, how important the decision is on a scale of one to seven4. 94 OpenAI researchers answered a total of 540 comprehension questions. Overall, researchers self-reported being unsure what their agent had done 43 percent of the time. Among comprehension questions they attempted (excluding “not sure,” “don’t understand,” and skipped responses; 266 total), they answered 45 percent correctly. For the decisions researchers gave the highest possible importance rating (7 on a scale of 1 to 7), they were much less likely to report being unsure (9 percent). Yet their accuracy did not meaningfully improve, with 51 percent of attempted questions answered correctly. Researchers may have struggled because Codex only disclosed 60 percent of these decisions. At the end of the survey, we also asked respondents to self-assess, “In general, how good of a handle do you feel you have on what your Codex is doing? Very poor, poor, moderate, good, or very good.” The most common response was moderate (39 percent) or",
+          "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "source_url": "https://openai.com/index/human-oversight-of-ai-research"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+              "source_url": "https://openai.com/index/human-oversight-of-ai-research"
+            }
+          ],
+          "slug": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-7937d54a",
+          "localized_url": "/zh/items/2026-12-19/staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-resea-7937d54a/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "title_original": "How we built Intelligent UI in ChatGPT",
+          "title_en": "How we built Intelligent UI in ChatGPT",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d7e1ba763c15",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "How we built Intelligent UI in ChatGPT",
+          "extracted_excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "extracted_text_for_analysis": "- Markdown # How we built - JavaScript const [ui, build] = useState() - JSX There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch. Moving beyond Markdown For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance. Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses: - HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result. - On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious. HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward. Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface. However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one. Our experience trying to build richer answers with Markdown, HTML, and answer cards clarified what we wanted in ChatGPT’s responses: - The expressive range of HTML to create the right interface for each answer. - The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform. - The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect. Our bet with Intelligent UI was that we could do all three: keep the power of HTML and still make it feel fast and polished on every platform, like it was always part of ChatGPT. Creating a new response format We kept a few principles in mind when considering our model’s new response format, leading us to a combination of choices that allowed us to balance across multiple independent priorities—factors like expressivity, speed, polish, native feel, familiar syntax, and token efficiency. The result is a format that communicates model intelligence in rich and novel ways. The format supports highly expressive and interactive answers Our north star was the expressivity of HTML when needed, with defaults that made even a complex interface look and feel like a natural part of ChatGPT. Simple conversational prompts might call for a text response, while an information-seeking query might call for images, comparisons, diagrams, or a quiz. We needed our response format to have the range to support all of these use cases. Intelligent UI accomplishes this range of expression by letting the model compose its interfaces with a set of low-level primitive components in JSX syntax, with interactivity through JavaScript. If you squint, this looks like HTML, though instead of HTML’s div and span, you’ll see a set of components we created, such as box and text. Choosing the components’ granularity was consequential—they must be low-level enough that the model can compose an interface we haven’t anticipated, yet abstracted enough that the model doesn’t have to rebuild every detail of a full UI system every time. For interactivity, the model can author JavaScript with familiar React concepts like state, bindings, and callbacks. Here, again, granularity is important. We need fully featured JavaScript with sufficiently powerful state primitives that are appropriate and",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How we built Intelligent UI in ChatGPT",
+              "source_url": "https://openai.com/index/how-we-built-intelligent-ui"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+              "source_url": "https://openai.com/index/how-we-built-intelligent-ui"
+            }
+          ],
+          "slug": "how-we-built-intelligent-ui-in-chatgpt-d7e1ba76",
+          "localized_url": "/zh/items/2026-12-19/how-we-built-intelligent-ui-in-chatgpt-d7e1ba76/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary_zh": "NVIDIA 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "NVIDIA has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "published_at": "Fri, 18 Dec 2026 05:00:13 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "NVIDIA"
+          ],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "e86c773126ef",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "extracted_excerpt": "A Blog post by NVIDIA on Hugging Face",
+          "extracted_text_for_analysis": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report, the model combines a speech encoder that turns audio into embeddings and a language model that generates the transcript from those embeddings and the user's text instruction. The instruction can ask for verbatim text, a cleaned written form, translation, speaker labels, or other output styles. It is therefore part of the transcription configuration. Arabic makes that relationship easy to observe. Speech varies across Modern Standard Arabic (MSA) and regional dialects, while a reference transcript also reflects choices about spelling, disfluencies, numbers, and code-switching. A wrong writing system is visible immediately, but subtler differences require a fixed scorer. The Open Universal Arabic ASR Leaderboard provides six test sets drawn from SADA, Common Voice 18.0, MASC clean and noisy, MGB-2, and Casablanca. The manifests used in this evaluation contain 46,757 clips, roughly 60 hours of audio. The matched comparison evaluated all 6,189 clips in the SADA test set under two instructions. The audio, model weights, decoding settings, and scorer stayed fixed; only the instruction changed. Full inference and scoring details appear in Measurement and reproducibility notes. English instruction Audio transcription. Language: as spoken. Wording: verbatim, including fillers and repetitions. Formatting: punctuation and capitalization. Output: transcript only. Use Arabic script only. Arabic instruction فرّغ هذا التسجيل الصوتي كما نُطق حرفياً، باللهجة العربية المنطوقة (فصحى أو عامية)، بالحروف العربية. لا تترجم ولا تصحح الكلام. أخرج النص فقط. The Arabic instruction asks for a verbatim transcript in the spoken Arabic variety, using Arabic letters, without translation or correction. The paired results were: The WER improvement was 11.28 percentage points. In the initial comparison, predominantly non-Arabic outputs fell from 2,317 to 422 clips. For this count, a nonempty output with letters is predominantly non-Arabic when fewer than half its letters use Arabic script. Pairing each clip’s two predictions shows where the WER gain came from (Figure 1). Figure 1. Contributions to the 11.28-point WER decrease. On 1,900 clips, the English prompt produced predominantly non-Arabic text and the Arabic prompt produced Arabic script; those clips contributed 9.24 points. The 3,835 clips with Arabic-script output under both prompts contributed 1.82 points. The remaining 454 clips contributed about 0.22 points net. Clips that switched to Arabic script account for most of the gain; accuracy also improved overall across clips with Arabic-script output under both prompts. The opening clip is one of those transitions. The saved predictions are: Reference: هذا معناه انك انسان ضعيف وخواف English-prompt output: அதன் எனக் தான் தவிர் குவாஸ். Arabic-prompt output: هذا معناه إنك إنسان ضعيف وخواف. The English instruction explicitly requested Arabic script, yet its outputs on some clips used Tamil, Devanagari, Latin, Cyrillic, or other writing systems. The two instructions also differ in wording, so this comparison alone cannot separate the effect of instruction language from the effect of content. To distinguish those factors, the next test translated the English instruction into Arabic and the Arabic instruction into English. This created a two-by-two comparison on the same SADA clips: each row keeps the requested content approximately fixed, while the columns change the instruction language. The translations preserve the intended instructions as closely as possible, although no translation preserves every nuance. With the original English instruction content, switching the prompt language to Arabic lowered WER by 10.47 points. With the other instruction content, switching from English to Arabic lowered WER by 5.90 points. The 4.57-point difference between these effects (95% source-recording resampling interval: 3.38 to 5.62 points) is an interaction: the effect of prompt language depended on the wording. Wording also mattered within a language. In English, the second instruction's content lowered WER by 5.38 points. In Arabic, the content difference was 0.81 points. No single number describes a universal benefit from Arabic instructions; the result applies to these prompts and this test set. The model architecture helps locate the effect. The audio passes through a Parallel Expert Encoder: an ASR branch processes the acoustic features while a frozen diarization branch supplies speaker activity. A projection maps the combined frames into the language model's embedding space. Those projected frames replace an audio placeholder in the user turn. The Nemotron 3.5 Lightning language model then reads the text instruction and audio embeddings in one sequence and predicts the transcript token by token. Figure 2. Simplified experimental view of the model architecture described in the technical report. In eight inspected clips, the encoder output and audio embeddings entering the language model were identical under both prompts. The bars show the script class of the first chosen token carrying script information in a separate 6,189-clip probe; preceding script-neutral tokens were skipped, and tokenizer bytes were used to classify partial UTF-8 prefixes. For those eight clips, the encoder output was bitwise identical under the English and Arabic prompts, as were the embeddings inserted at the audio positions of the language model input. The prompts also changed the surrounding text and may have shifted the audio embeddings' token positions. Once the language model processed each sequence, its hidden states at the audio positions differed. This locates the observed divergence after audio encoding for those clips; it does not isolate a particular instruction feature or internal circuit. A separate probe examined the first chosen token carrying script information, skipping earlier script-neutral tokens and using tokenizer bytes to classify partial UTF-8 prefixes. With the English prompt, that token was classified as Arabic on 3,825 SADA clips and Tamil on 590. With the Arabic prompt, Arabic was first on 5,767 clips and Tamil on 178. These counts closely track",
+          "title_zh": "NVIDIA 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 NVIDIA 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 NVIDIA，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。",
+            "涉及公司或机构：NVIDIA。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+              "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+            },
+            {
+              "label": "公开摘要",
+              "text": "NVIDIA has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+            }
+          ],
+          "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-m-e86c7731",
+          "localized_url": "/zh/items/2026-12-19/arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-m-e86c7731/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title_original": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "summary_zh": "OpenAI 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "82e2ef08ecd1",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "extracted_excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "extracted_text_for_analysis": "How a small wealth firm puts ChatGPT, Codex, and dots to work Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors(opens in a new window) aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values. Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans. To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT(opens in a new window) and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all. “The common thread with my dot is continuity. I can tell it what I’m waiting for, what is worth interrupting me about, and what should remain a draft or require my decision. It keeps the context across conversations and helps me follow through on those small, ongoing commitments.” Automating everyday tasks with ChatGPT One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork. Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run. Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview. Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently. “Then a team of agents springs to life to put together a comprehensive packet,” Ryan said. The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review. “With ChatGPT, I’ve taken what was hours of work down to minutes of work. And the material is better. The interviews are better.” A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records. Catching issues proactively with dots Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts. During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning. In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation. “At a small firm, I’m juggling a lot. I love having my dot in my corner. It’s another set of eyes on things I haven’t even looked at yet, and it remembers what I’m waiting for. I don’t have to keep checking everything myself.” Managing schedules and tasks with dots Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself. When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date. Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities. Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed. Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week. Building tools the team can use with Codex Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background. Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone. Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to",
+          "title_zh": "OpenAI 推进模型评测与研究方法",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+              "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+              "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+            }
+          ],
+          "slug": "how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-82e2ef08",
+          "localized_url": "/zh/items/2026-12-19/how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-82e2ef08/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "title_original": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "title_en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "summary_zh": "OpenAI 更新了融资与资本投入信号，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/business/customer-stories/qodo",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d0c14dbf5a76",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "extracted_excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "extracted_text_for_analysis": "Qodo reviews code 1.5x as fast with 50% fewer tokens GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5, while GPT‑6 raises the share of bug findings users act on by 20%. 20% Higher share of bug findings acted on with GPT-6 vs. GPT-5.6 (relative increase) 50% Fewer tokens per review with GPT-5.6 vs. GPT-5.5 on Qodo’s benchmark 1.5x As fast as GPT-5.5 on Qodo’s review benchmark with GPT-5.6 450K Hours saved annually by one enterprise retail customer, according to Qodo As AI has transformed software development, code generation is happening faster than traditional review processes can scale, particularly in enterprises, where changes must align with complex systems, internal standards, and years of institutional knowledge. Qodo(opens in a new window) was created to close that gap. Qodo’s first product, PR-Agent, was one of the earliest AI code review agents on the market. Four years later, Qodo has grown into a governance platform that helps enterprises adopt AI-driven development with confidence. Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex plugin. It also uses OpenAI models, including the GPT‑6 family, to investigate code issues. In its tests, GPT‑6 Sol had the best recall for finding bugs and rule violations, while GPT‑6 Luna had the best precision and lowest cost. “When we moved from GPT-5.6 Sol to GPT-6 Sol, we saw an increase in the share of bug findings that our users acted on by about 20%.” Faster, more precise reviews at a lower cost For Qodo’s customers, the outcome that matters most is review accuracy, measured through precision and recall. High precision ensures that the issues Qodo flags are relevant and actionable, and high recall ensures that Qodo catches as many real issues as possible before they reach production. To deliver both, Qodo continuously benchmarks new models on realistic pull requests with validated bugs and rule violations. Its evaluations check that a finding identifies both the issue and its location, and they record latency and cost for each review. One such evaluation compared GPT‑5.6 with GPT‑5.5. “On our benchmark, OpenAI’s GPT‑5.6 cut token usage per review by roughly half and delivered reviews 1.5 times as fast as GPT‑5.5, while improving precision,” says Itamar Friedman, co-founder and CEO of Qodo. Qodo also uses GPT‑6 Astra, GPT‑6 Sol, and GPT‑6 Luna to find bugs and identify violations of engineering rules during code review. GPT‑6 Sol and GPT‑6 Luna are its most-used production models, blended across fast, deep, and balanced review levels. For enterprise code review, OpenAI’s availability through Azure alongside the direct API helps Qodo serve customers with existing Microsoft commitments and regional requirements. Qodo also cites OpenAI’s zero-data-retention terms as helping it meet the data-handling guarantees it makes to enterprise customers. Extended prompt caching helps Qodo manage the cost of reviews that repeatedly send large amounts of codebase context. Saving time and catching issues before production Qodo reviews millions of pull requests a month. To understand how useful those reviews are, it tracks whether developers act on its findings. After moving from GPT‑5.6 to GPT‑6, it saw a 20% relative increase in the share of bug findings that developers or reviewers acted on. Enterprises using Qodo are saving engineering time and catching issues before production. Qodo reports that one of the world’s largest retailers uses its platform to save 450,000 hours a year, while a global financial software company saves more than 100,000 hours a year with Qodo. At a leading work management company, Qodo is used to catch more than 800 potential issues each month before they reach production. Giving OpenAI models the context to review code To review a change, Qodo examines the changed code alongside the surrounding system and engineering history. It checks whether the change meets its requirements, follows the team’s architecture, duplicates functionality, or affects other code that depends on it. Qodo combines GPT‑5.6 and GPT‑6 models with its multi-agent architecture and Context Engine. “OpenAI provides the reasoning, and Qodo provides the orchestration, context, tools, verification, standards, and evaluation needed to apply that reasoning reliably across an enterprise,” says Itamar. Each change is assessed for scope and risk, and then routed to specialist agents for context gathering, issue detection, security analysis, requirements validation, and standards compliance. Qodo adjusts models and reasoning effort so small changes stay fast, and riskier changes get deeper review. Redundancy and fallbacks keep reviews running through provider outages or load spikes. The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only tools. The agents investigate independently, and a judging layer verifies their findings and filters duplicate, low-confidence, or low-value comments. Qodo validates file paths, line references, and supporting evidence before findings reach developers, helping them trust and act on the feedback. Bringing Qodo’s context and reviews into Codex Qodo also brings its review capabilities into the coding workflow with the Qodo for Codex plugin. The plugin connects Codex to Qodo’s Agentic Toolbox, bringing organizational context, codebase standards, and independent review tools, so developers can use them in the same session in which they write code. Before writing code, Codex can retrieve the rules relevant to a task and use codebase and pull request history to understand how the change fits into the wider system. Qodo can also review the plan Codex proposes, giving developers a chance to change course before Codex writes any code. Once the implementation is ready, Qodo can review local changes and return actionable findings within the same session. Qodo’s PR Resolver can also bring pull request findings into Codex, where the agent can investigate issues, implement fixes, and run the relevant tests. Scaling code quality alongside AI development Qodo expects software development to increasingly involve specialized agents that write, test, review, secure, and deploy code. It aims to provide the independent review and governance layer between those agents and production, with shared context, engineering standards, and quality controls that determine what can proceed autonomously and what needs human review. “I believe developers are essentially becoming managers and orchestrators of agents,” says Dedy Kredo, Qodo’s co-founder and chief product officer. As agents produce more code, he sees developers focusing on architectural decisions, potential risks, and the trade-offs that require human judgment. Qodo aims to help enterprises scale review and governance alongside AI development, so they can move faster without",
+          "title_zh": "OpenAI 推进融资与资本投入信号",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在融资与资本投入信号。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+              "source_url": "https://openai.com/business/customer-stories/qodo"
+            },
+            {
+              "label": "公开摘要",
+              "text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+              "source_url": "https://openai.com/business/customer-stories/qodo"
+            }
+          ],
+          "slug": "qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens-d0c14dbf",
+          "localized_url": "/zh/items/2026-12-19/qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens-d0c14dbf/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Market beyond your means",
+          "title_original": "Market beyond your means",
+          "title_en": "Market beyond your means",
+          "summary_zh": "OpenAI 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/market-beyond-your-means",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "73dd2a7b8870",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Market beyond your means",
+          "extracted_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "extracted_text_for_analysis": "As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief. Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand. How the Marketing plugin helps teams do more Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience. What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source. Illustrative examples. App access depends on your setup and permissions. Connect your marketing tools to ChatGPT Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch. Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack. Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions. Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai. Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva, or Figma. With Replit or Lovable you can mock up the page people see when they click. Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno. Manage channels and measure results. Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back. How marketing teams are using ChatGPT You can just make things. Think of the last idea you talked yourself out of. What would you make first? Install the Marketing plugin(opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects.",
+          "title_zh": "OpenAI 推进模型评测与研究方法",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Market beyond your means",
+              "source_url": "https://openai.com/index/market-beyond-your-means"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+              "source_url": "https://openai.com/index/market-beyond-your-means"
+            }
+          ],
+          "slug": "market-beyond-your-means-73dd2a7b",
+          "localized_url": "/zh/items/2026-12-19/market-beyond-your-means-73dd2a7b/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "title_original": "From better models to faster inference with Etched",
+          "title_en": "From better models to faster inference with Etched",
+          "summary_zh": "OpenAI 更新了推理容量与成本控制方案，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/faster-inference-with-etched",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "d89c0cd582d7",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "From better models to faster inference with Etched",
+          "extracted_excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "extracted_text_for_analysis": "From better models to faster inference with Etched Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours. Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours. OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode. These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms. Reaching near-roofline performance from scratch Our models can develop software for newly supported models much faster than engineers can alone. Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours. Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits. This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months. Optimizing for unfamiliar hardware Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity. After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%). The approach generalized well to different classes of kernels within the model. For the Kimi KDA Decode kernel at concurrency 8, we saw a 21.25% improvement over the engineer-optimized baseline. These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work. Model capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill. We’re excited to continue collaborating with Etched to unlock the best possible performance on their first-gen system as they scale into mass production.",
+          "title_zh": "OpenAI 推进推理容量与成本控制方案",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在推理容量与成本控制方案。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "inference",
+              "explanation": "模型根据输入生成输出的运行过程，直接影响速度与成本。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "From better models to faster inference with Etched",
+              "source_url": "https://openai.com/index/faster-inference-with-etched"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+              "source_url": "https://openai.com/index/faster-inference-with-etched"
+            }
+          ],
+          "slug": "from-better-models-to-faster-inference-with-etched-d89c0cd5",
+          "localized_url": "/zh/items/2026-12-19/from-better-models-to-faster-inference-with-etched-d89c0cd5/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "title_original": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "title_en": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "summary_zh": "Databricks 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/databricks-unity-ontology/",
+          "published_at": "Fri, 18 Dec 2026 17:59:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "Databricks"
+          ],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b060433a3bc0",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Databricks 讨论AI 代理工程与工具调用能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Databricks，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。",
+            "涉及公司或机构：Databricks。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+              "source_url": "https://latent.space/p/databricks-unity-ontology/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+              "source_url": "https://latent.space/p/databricks-unity-ontology/"
+            }
+          ],
+          "slug": "the-battle-for-the-context-layer-why-databricks-open-sourced-unity-ontol-47133f17",
+          "localized_url": "/zh/items/2026-12-19/the-battle-for-the-context-layer-why-databricks-open-sourced-unity-ontol-47133f17/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
+          "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+          "summary_zh": "OpenAI 的新访谈把焦点放在实时语音交互模型能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "3aeade938fba",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "OpenAI 发布实时语音交互模型能力",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在实时语音交互模型能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Introducing GPT-Live-1.2 with full-duplex video",
+              "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
+            },
+            {
+              "label": "公开摘要",
+              "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+              "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
+            }
+          ],
+          "slug": "introducing-gpt-live-1-2-with-full-duplex-video-3aeade93",
+          "localized_url": "/zh/items/2026-12-19/introducing-gpt-live-1-2-with-full-duplex-video-3aeade93/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "title_original": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "title_en": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "summary_zh": "Anthropic 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/ainews-claude-conjectures/",
+          "published_at": "Fri, 18 Dec 2026 03:39:31 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "1222a7e2b195",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Anthropic 讨论模型评测与研究方法",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Anthropic，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。",
+            "涉及公司或机构：Anthropic。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+              "source_url": "https://latent.space/p/ainews-claude-conjectures/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+              "source_url": "https://latent.space/p/ainews-claude-conjectures/"
+            }
+          ],
+          "slug": "ainews-claude-conjectures-up-to-100m-to-test-hypotheses-from-2-3-million-37ed2033",
+          "localized_url": "/zh/items/2026-12-19/ainews-claude-conjectures-up-to-100m-to-test-hypotheses-from-2-3-million-37ed2033/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "summary_zh": "Hugging Face Blog 更新了代码评测可靠性问题，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Hugging Face Blog",
+          "source_url": "https://huggingface.co/blog",
+          "original_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "open-source",
+            "models",
+            "developer"
+          ],
+          "importance_score": 44.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "2bce7c1a0227",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Hugging Face 推进代码评测可靠性问题",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Hugging Face，核心变化集中在代码评测可靠性问题。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：open-source、models、developer。"
+          ],
+          "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "coding",
+              "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "source_url": "https://huggingface.co/blog/qwen4-harness-adapters"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://huggingface.co/blog/qwen4-harness-adapters"
+            }
+          ],
+          "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-ag-2bce7c1a",
+          "localized_url": "/zh/items/2026-12-19/the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-ag-2bce7c1a/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "title_original": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "title_en": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "summary_zh": "Swyx 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/atlassian/",
+          "published_at": "Fri, 18 Dec 2026 15:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "podcasts-interviews",
+          "people": [
+            "Swyx"
+          ],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "8fff96b7d482",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Swyx 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Swyx，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+              "source_url": "https://latent.space/p/atlassian/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+              "source_url": "https://latent.space/p/atlassian/"
+            }
+          ],
+          "slug": "dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-929df29e",
+          "localized_url": "/zh/items/2026-12-19/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-929df29e/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Gemini Helium now available on AI Gateway",
+          "title_original": "Gemini Helium now available on AI Gateway",
+          "title_en": "Gemini Helium now available on AI Gateway",
+          "summary_zh": "Gemini 更新了代码评测可靠性问题，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation. Coding and",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 36.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "2c11aa75d632",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Gemini 发布代码评测可靠性问题",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Gemini 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Gemini，核心变化集中在代码评测可靠性问题。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            },
+            {
+              "term": "coding",
+              "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Gemini Helium now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks,",
+              "source_url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "gemini-helium-now-available-on-ai-gateway-2c11aa75",
+          "localized_url": "/zh/items/2026-12-19/gemini-helium-now-available-on-ai-gateway-2c11aa75/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Multi-cluster is where you start, not where you end up",
+          "title_original": "Multi-cluster is where you start, not where you end up",
+          "title_en": "Multi-cluster is where you start, not where you end up",
+          "summary_zh": "Together AI Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+          "source_name": "Together AI Blog",
+          "source_url": "https://www.together.ai/blog",
+          "original_url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+          "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "infra",
+            "models"
+          ],
+          "importance_score": 26.0,
+          "freshness_score": 72.0,
+          "credibility_score": 76.0,
+          "duplicate_group_id": "b88407352950",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Together AI Blog 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 Together AI Blog 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 Together AI Blog，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：infra、models。"
+          ],
+          "background_zh": "这条内容来自 Together AI Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Multi-cluster is where you start, not where you end up",
+              "source_url": "https://www.together.ai/blog/multi-cluster-fine-tuning"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+              "source_url": "https://www.together.ai/blog/multi-cluster-fine-tuning"
+            }
+          ],
+          "slug": "multi-cluster-is-where-you-start-not-where-you-end-up-b8840735",
+          "localized_url": "/zh/items/2026-12-19/multi-cluster-is-where-you-start-not-where-you-end-up-b8840735/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Holiday bundle: $10 for Pro and Token Pass",
+          "title_original": "Holiday bundle: $10 for Pro and Token Pass",
+          "title_en": "Holiday bundle: $10 for Pro and Token Pass",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10 . The offer includes: Up to $100 in tokens through Token Pass $20 of monthly infrastructure credit usage on the Pro plan One eligible domain free for the first year After the first",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "published_at": "2026-12-18T21:35:00.000Z",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "6b7b0dce4066",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Holiday bundle: $10 for Pro and Token Pass",
+              "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10 . The offer includes: Up to $100 in tokens through Token Pass $20 of monthly infrastructure credit usage on the Pro plan One eligible domain",
+              "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+            }
+          ],
+          "slug": "holiday-bundle-10-for-pro-and-token-pass-6b7b0dce",
+          "localized_url": "/zh/items/2026-12-19/holiday-bundle-10-for-pro-and-token-pass-6b7b0dce/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Token Pass now starts at $5 for up to $100 in tokens",
+          "title_original": "Token Pass now starts at $5 for up to $100 in tokens",
+          "title_en": "Token Pass now starts at $5 for up to $100 in tokens",
+          "summary_zh": "Vercel 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway . It now comes in two tiers, available on Hobby and Pro: Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "published_at": "2026-12-18T21:30:00.000Z",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "a82b18da178f",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Token Pass now starts at $5 for up to $100 in tokens",
+              "source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway . It now comes in two tiers, available on Hobby and Pro: Token Pass ($5/month): Up to $100 in monthly model usage,",
+              "source_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+            }
+          ],
+          "slug": "token-pass-now-starts-at-5-for-up-to-100-in-tokens-a82b18da",
+          "localized_url": "/zh/items/2026-12-19/token-pass-now-starts-at-5-for-up-to-100-in-tokens-a82b18da/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Seedance 2.6 now available on AI Gateway",
+          "title_original": "Seedance 2.6 now available on AI Gateway",
+          "title_en": "Seedance 2.6 now available on AI Gateway",
+          "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "9401fcae47f6",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 发布开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Seedance 2.6 now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual",
+              "source_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "seedance-2-6-now-available-on-ai-gateway-9401fcae",
+          "localized_url": "/zh/items/2026-12-19/seedance-2-6-now-available-on-ai-gateway-9401fcae/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Observability Plus no longer counts cache writes as CDN Requests",
+          "title_original": "Observability Plus no longer counts cache writes as CDN Requests",
+          "title_en": "Observability Plus no longer counts cache writes as CDN Requests",
+          "summary_zh": "Vercel AI 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events: Image Optimization cache writes no longer count as billable Observability Plus events. ISR cache writes now appear separately as ISR",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "fetched_at": "2026-12-19T01:21:33.077607+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "e65be44834b8",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel AI 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Observability Plus no longer counts cache writes as CDN Requests",
+              "source_url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
+            },
+            {
+              "label": "公开摘要",
+              "text": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events: Image Optimization cache writes no longer count as billable Observability Plus events. ISR",
+              "source_url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
+            }
+          ],
+          "slug": "observability-plus-no-longer-counts-cache-writes-as-cdn-requests-e65be448",
+          "localized_url": "/zh/items/2026-12-19/observability-plus-no-longer-counts-cache-writes-as-cdn-requests-e65be448/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-18",
       "title_zh": "AI 新闻简报 · 2026-12-18",
