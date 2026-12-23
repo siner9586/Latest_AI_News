@@ -1,7 +1,890 @@
 {
-  "updated_at": "2026-12-22T03:21:25.159313+00:00",
-  "count": 187,
+  "updated_at": "2026-12-23T02:27:35.794144+00:00",
+  "count": 188,
   "briefs": [
+    {
+      "date": "2026-12-23",
+      "title_zh": "AI 新闻简报 · 2026-12-23",
+      "title_en": "English AI News Brief · 2026-12-23",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 138 条，入选 13 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 138 previously displayed items excluded, and 13 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 138,
+      "selected_count": 13,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews",
+        "research-open-source"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客",
+        "research-open-source": "研究与开源"
+      },
+      "items": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "aeb6ccc70b9b",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "extracted_excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "extracted_text_for_analysis": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT‑6.3 Astra, which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day. Stronger financial reasoning with GPT‑6.3 Astra Financial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance. We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. Internal investment banking eval Improved financial search Financial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs. We’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes. We also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions. To measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested. New in ChatGPT for Financial Services Alongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations. Find companies that meet your investment criteria With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures. Prepare for client conversations from your inbox Email with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients. Continue your analysis across ChatGPT and Office We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates. Go beyond the earnings transcript With Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate. Explore new financial data We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai. - LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. - Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets. Connect your existing financial data and tools ChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions. - The expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite. Enterprise security and controls Administrators can control which apps and data sources",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+              "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+            }
+          ],
+          "slug": "the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-aeb6ccc7",
+          "localized_url": "/zh/items/2026-12-23/the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-aeb6ccc7/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "title_original": "An update on OpenAI’s approach to safety cases",
+          "title_en": "An update on OpenAI’s approach to safety cases",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "c0efd3bb69fc",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "An update on OpenAI’s approach to safety cases",
+          "extracted_excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "extracted_text_for_analysis": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment. Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement. We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads. At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions: - How aligned are the model checkpoints used in the workload? - Are we protecting the perimeter of the workload effectively to limit model egress for containment? - Can we monitor the model during the workload to detect undesired behavior? Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board. Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review. In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case(opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run. Safety cases as part of everyday research workloads Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case. Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off. In response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence. The chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards. Safety case approval times Sep 1 - Dec 10, 2026 Pausing experiments with large teams of agents When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them. We made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold. The pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results, while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating through shared message boards. The results informed the safety cases that allowed us to resume these experiments on October 20, initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28 under stricter monitoring requirements. In hindsight, these temporary restrictions may have been more conservative than strictly necessary. Since then, red-teaming, workload enforcement, and alignment evaluations have deepened our understanding of the relevant risks, allowing us to streamline how we assess security, containment, and alignment across our research workloads. To provide insight into how we construct and assess safety cases at OpenAI, we’re sharing a redacted safety case(opens in a new window), covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions. The case was prepared by our frontier RL run teams, working in collaboration with our alignment and security teams, for review by safety and research leadership and governance bodies prior to beginning the run. The researchers leading the run co-signed the safety case, and agreed to provide weekly updates during training. Giving employees access to the model in Codex required a separate safety case. Data auditing for IM2 Before the IM2 run, we reviewed every new dataset proposal in the training mix and a subset of datasets from previous runs we planned to use, fixed problems in training environments, and filtered out examples that could reinforce misaligned behavior. We excluded",
+          "title_zh": "OpenAI 更新模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "An update on OpenAI’s approach to safety cases",
+              "source_url": "https://openai.com/index/openai-safety-cases-update"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+              "source_url": "https://openai.com/index/openai-safety-cases-update"
+            }
+          ],
+          "slug": "an-update-on-openais-approach-to-safety-cases-c0efd3bb",
+          "localized_url": "/zh/items/2026-12-23/an-update-on-openais-approach-to-safety-cases-c0efd3bb/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Opening an OpenAI Office in Canada",
+          "title_original": "Opening an OpenAI Office in Canada",
+          "title_en": "Opening an OpenAI Office in Canada",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "28d968d7b7b0",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Opening an OpenAI Office in Canada",
+          "extracted_excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "extracted_text_for_analysis": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity. “Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.” —George Osborne, Head of OpenAI for Countries “OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.” —Sonia Sennik, CEO of Creative Destruction Lab “We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.” —Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade OpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw(opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada(opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents. The office opening also builds on our partnership with Creative Destruction Lab(opens in a new window), which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses We also partner with Village Media(opens in a new window), a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Opening an OpenAI Office in Canada",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+              "source_url": "https://openai.com/index/opening-an-openai-office-in-canada"
+            }
+          ],
+          "slug": "opening-an-openai-office-in-canada-28d968d7",
+          "localized_url": "/zh/items/2026-12-23/opening-an-openai-office-in-canada-28d968d7/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "title_original": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "title_en": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "summary_zh": "Dwarkesh Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Dwarkesh Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_name": "Dwarkesh Podcast",
+          "source_url": "https://www.dwarkeshpatel.com/",
+          "original_url": "https://www.dwarkesh.com/p/sergey-levine-2",
+          "published_at": "Tue, 22 Dec 2026 17:17:06 GMT",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "agi",
+            "economics",
+            "interview"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "3a7f556b6628",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Dwarkesh Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Dwarkesh Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：agi、economics、interview。"
+          ],
+          "background_zh": "这条内容来自 Dwarkesh Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+              "source_url": "https://www.dwarkesh.com/p/sergey-levine-2"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Dwarkesh Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+              "source_url": "https://www.dwarkesh.com/p/sergey-levine-2"
+            }
+          ],
+          "slug": "sergey-levine-will-we-unlock-general-purpose-robotics-in-2027-3a7f556b",
+          "localized_url": "/zh/items/2026-12-23/sergey-levine-will-we-unlock-general-purpose-robotics-in-2027-3a7f556b/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "summary_zh": "DeepMind 的新访谈把焦点放在政府与国家安全合作原则，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source_name": "Google DeepMind Podcast",
+          "source_url": "https://deepmind.google/discover/the-podcast/",
+          "original_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "Google DeepMind"
+          ],
+          "tags": [
+            "deepmind",
+            "research",
+            "podcast"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "05b4320b4b5f",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Real-time security oversight for autonomous AI agents â Google DeepMind",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and accessing files across multi-step workflows. That creates a new attack surface: adversaries can hide malicious instructions inside ordinary content an agent encounters, such as a web page, document, or code repository, tricking it into misusing its own permissions to exfiltrate data or run unauthorized code. Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning. Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks. Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts and outputs. Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright. It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gemini app. Key results Across live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving: - 4x fewer attacks than a purely AI-based monitor: When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor. - Nearly 3x fewer attacks in third-party testing: In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone. - Increased resilience to automated red-teaming attacks: In tests based on our recent red-teaming researchâwhere coordinated groups of AI agents collaborate to craft indirect prompt injection attacksâit cut successful attacks against an agent in half. - Low interruption in live workflows: While helping catch attacks, the system lets nearly 99% of actions across Googleâs live internal workflows pass without interruption. Advancing a key component of our defense-in-depth stack Even before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap. Across our agentic systems, those layers include model-level safeguards, AI-based monitoring across multiple layers, isolation and sandboxing, data loss prevention policies, and identity and access controlsâtailored to each product's architecture. This work advances one specific layer of that stack. As the results above show, it strengthens our ability to help detect and block risky agent actions while reducing unnecessary interruptionsâbringing us closer to autonomous agents people can rely on safely while keeping humans in control.",
+          "title_zh": "DeepMind 讨论政府与国家安全合作原则",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 DeepMind，核心变化集中在政府与国家安全合作原则。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：deepmind、research、podcast。",
+            "涉及公司或机构：Google DeepMind。"
+          ],
+          "background_zh": "这条内容来自 Google DeepMind Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Bringing real-time security oversight to AI agents",
+              "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+              "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+            }
+          ],
+          "slug": "bringing-real-time-security-oversight-to-ai-agents-f3e7113f",
+          "localized_url": "/zh/items/2026-12-23/bringing-real-time-security-oversight-to-ai-agents-f3e7113f/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "title_original": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "title_en": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "published_at": "Tue, 22 Dec 2026 13:31:57 GMT",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "7ee6c1909010",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Why AI is creating a boom of new artists | Inside the next creator economy",
+              "source_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+              "source_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+            }
+          ],
+          "slug": "why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7ee6c190",
+          "localized_url": "/zh/items/2026-12-23/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7ee6c190/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Batch processing now available in beta on AI Gateway",
+          "title_original": "Batch processing now available in beta on AI Gateway",
+          "title_en": "Batch processing now available in beta on AI Gateway",
+          "summary_zh": "OpenAI 推进了模型评测与研究方法，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+          "published_at": "2026-12-22T17:00:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [
+            "OpenAI",
+            "Anthropic"
+          ],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b3b4b4f4d841",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Batch processing now available in beta on AI Gateway - Vercel",
+          "extracted_excerpt": "Vercel AI Gateway batch processing is now in beta with zero payload storage and drop-in support for AI SDK, Anthropic Messages, and OpenAI Batch APIs.",
+          "extracted_text_for_analysis": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices. - Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. - Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing baseURL, or run one AI SDK pipeline across all batch-capable models with webhooks. - Unified spend and controls: Track batch usage alongside synchronous traffic at zero markup using your existing API key budgets, team-level BYOK, and regional inference where supported. Submit a batch using the AI SDK, Anthropic Message Batches, or OpenAI Batch APIs with any batch-capable model. Batches finish within 24 hours: import { experimental_startBatch as startBatch, experimental_getBatchStatus as getBatchStatus, experimental_getBatchResults as getBatchResults,} from 'ai'; const batch = await startBatch({ requests: reviews.map((review) => ({ id: review.id, type: 'text', model: 'anthropic/claude-opus-5.5', instructions: 'Classify the sentiment as positive, negative, or neutral.', prompt: review.text, })),}); // Store `batch`, then poll (or pass `webhookUrl` above) and read results later:const { status } = await getBatchStatus({ batch });if (status !== 'pending') { for await (const item of getBatchResults({ batch })) { if (item.status === 'succeeded' && item.type === 'text') { console.log(item.id, item.text); } }} Every request in a batch uses one model, and results may return out of order, so match outputs by id or custom_id. Because upstream providers store batch inputs and outputs until results are retrieved or expire (retention windows vary by provider), batch processing does not qualify for Zero Data Retention or Audited ZDR, and requests fail at submission if either setting is active. Pair batch processing with Vercel Workflows to run durable multi-step pipelines without a polling loop. Create a Workflow SDK webhook with createWebhook({ respondWith: 'manual' }), pass webhook.url as webhookUrl to startBatch, and verify callbacks in a step with verifyGatewayWebhook: import { verifyGatewayWebhook, type Experimental_BatchRequest as BatchRequest } from 'ai';import { createWebhook, type RequestWithResponse } from 'workflow'; async function verifyCallback(request: RequestWithResponse, secret: string) { 'use step'; const event = await verifyGatewayWebhook({ request, secret }); await request.respondWith(new Response(null, { status: 204 })); return event;} export async function runBatchWorkflow(requests: BatchRequest[]) { 'use workflow'; using webhook = createWebhook({ respondWith: 'manual' }); await webhook.getConflict(); const { batch, secret } = await submitBatch(requests, webhook.url, webhook.token); for await (const request of webhook) { const event = await verifyCallback(request, secret); if (event.type === 'batch.completed') return await fetchResults(batch); }} See the Vercel Workflow batch example for complete error handling and step definitions, or read the batch processing documentation for pricing, webhooks, and retrieving results in each format.",
+          "title_zh": "OpenAI 发布模型评测与研究方法",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。",
+            "涉及公司或机构：OpenAI、Anthropic。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Batch processing now available in beta on AI Gateway",
+              "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices .",
+              "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "batch-processing-now-available-in-beta-on-ai-gateway-b3b4b4f4",
+          "localized_url": "/zh/items/2026-12-23/batch-processing-now-available-in-beta-on-ai-gateway-b3b4b4f4/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+          "title_original": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+          "title_en": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+          "summary_zh": "Sakana AI Blog 披露了研究与开源进展，对评测指标、开源复现和模型可靠性判断都有参考价值。",
+          "summary_en": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+          "source_name": "Sakana AI Blog",
+          "source_url": "https://sakana.ai/blog/",
+          "original_url": "https://sakana.ai/dena-marlin/",
+          "published_at": "2026-12-23T00:00:00+09:00",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "research-open-source",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "research",
+            "agents",
+            "japan"
+          ],
+          "importance_score": 36.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "eb85b9e40129",
+          "language": "en",
+          "source_type": "research_lab",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Sakana AI",
+          "extracted_excerpt": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+          "extracted_text_for_analysis": "左から、Sakana AIの飯塚航己、DeNAの加茂雄亮さん、Sakana AIの大村壮太 経営幹部から約70人へ。新規事業、投資戦略、海外展開での活用 DeNAグループエグゼクティブ, IT本部 AI・データ戦略統括部 統括部長・加茂雄亮さんに、Sakana AIのプロダクト責任者・大村壮太と、Sakana Marlinのプロダクトオーナー・飯塚航己が話を伺いました。 この記事のポイント - Sakana Marlinの利用は、経営幹部から新規事業、投資戦略、海外展開のメンバーへ広がり、約70人に - 選んだ理由は、調査の品質が一定の水準で安定していることと、コストの分かりやすさ - 新規事業の仮説検証、投資の初期判断、海外の規制の下調べなどに活用 大村 「AIオールイン」を掲げるDeNAさんが、どんな課題を抱え、何を期待してSakana Marlin（以下、Marlin）を選ばれたのか、伺えますか。 加茂 DeNAは「AIオールイン」を掲げて、全社でAIネイティブ化を進めています。人員の半数を新規事業や注力領域へシフトしていく中で、エンジニアがビジネスやデザインに、ビジネスのメンバーがちょっとした開発にと、役割を越えられるようになってきました。全員がいろんなサブウェポンを持って武装している。Marlinもその一つです。 弊社で新しく事業を起こす、プロダクトをつくる、あるいはクライアントとパートナーシップを結んでビジネスをする。そういうときに、社外の公開情報をたくさん取り入れながら進めていくんですね。 コンサルティング会社に調査を依頼するなど、いろいろな方法がある中で、Marlinを「ウルトラディープリサーチ」と位置づけて活用できるんじゃないか。そこが最初の着眼点でした。 これまでは経営幹部を中心に利用していたものが、新規事業のプロダクトを開発するメンバーや、海外展開を見据えたメンバーにも広がっています。今は70人ぐらいが使っていますね。 複数のAIを組み合わせた調査を、社内全体に広げるには 加茂 私もそうですけど、経営幹部は日頃からいろいろな調査をします。全部が全部、コンサルティング会社にお願いするわけにはいきません。 一方で、既存の大規模言語モデル（LLM）でディープリサーチをすると、アウトプットに非常にムラがある。Marlinは一定の水準をクリアしていて、コストも非常に分かりやすい。そこが受け入れられた理由だと思っています。 大村 既存のディープリサーチと比べて費用対効果はどうか、とよくお客様から聞かれます。コンサルティング会社やシンクタンクと比べたときも含めて、どう受け止めていらっしゃいますか。 DeNAの加茂雄亮さん 加茂 私のようにAI戦略を担当しているメンバーであれば、複数のLLMを組み合わせて、それぞれのアウトプットを一つの資料に落とし込むことは、割と簡単にできます。 じゃあ、それを社内全体に広げようとなると、かなり大がかりな基盤が必要です。スキルをつくって配るにしても、その後ずっと運用や保守を続けるのは、なかなか大変です。 使う人のAIのスキルや業界知識によっても、結果に差が出ます。そこを一定の水準に保てる。オールインワンのパッケージで、「こういう業務は、もうSakana Marlinに任せればいいじゃん」と。 これまで数百万円かかっていたような調査の費用を抑えられるのは、非常に魅力的です。 新規事業では、いろんな課題を一気に投げておく 飯塚 Marlinのアウトプットを、実務の中でどう活用されていますか。調査した後、どう次の業務につなげていらっしゃるのか、伺いたいです。 加茂 非常に幅広いんですよね。私は最近、他社にAI駆動開発などのコンサルティングを提供しています。そうしたAXコンサルティングの仕事で、さまざまな業界の調査に使っています。 海外展開では、EUの規制や米国の連邦法など、人の手で調べるのが難しいものもあります。最終的には各国に秀でた法律事務所に相談しますが、その前に、自分たちが論理武装するための材料としてMarlinを活用しています。ここでの時間短縮は大きいですね。 Sakana Marlin プロダクトオーナーの飯塚航己（左）と、Sakana AI プロダクト責任者の大村壮太（右） 加茂 うちの新規事業って、永久ベンチャーを標榜する故にすごくシビアです。ピッチをして予算はつくんですけど、限られた予算で、求められるベロシティも非常に高い。だめだったら方向転換を繰り返す。「これだ」と思うプロダクトや課題の仮説を、短いサイクルで検証していく必要があります。 いろいろ並行してやりたいときに、Marlinを使って、いろんな課題をもう一気に投げておく。アウトプットが安定しているので、「こういうものが出てくるよね」というのを前提に、並行して別の作業を進められるんです。 数時間たって出てきたものの品質がぶれていると、次にやろうと思っていたことができない。また何時間か使うこともあり得ます。そういう時間のロスを最小限にできると思っています。 投資の初期判断に、競合調査をどう使うか 大村 Marlinを実際に使っていただいて、どんな意思決定や業務の場面でお役に立てたのか、可能な範囲で具体的に伺えますか。 加茂 我々はM&Aを積極的に進めていて、投資戦略を担当する事業部門からも評価をもらっています。投資を検討するのは国内外のスタートアップが中心で、競合調査などに幅広く使っています。 投資でもコンサルティングでも、対象の企業が業界のどのポジションにいるかは非常に重要な情報です。自社についても、業界の中で今どこにいて、何が強みなのか。そこを客観的に見るという点で、Marlinは非常に秀でていると思います。 もちろん、Marlinのレポートは判断材料の一つです。どこまでMarlinが影響したかを定量的に測ったわけではありません。 投資でいうと、デューデリジェンスに入る前の、初期の段階ですよね。話がまだ粗削りなうちに、まず「筋がいいのか、悪いのか」。そこでMarlinに調査を投げて、論理武装していく。いちばん最初の意思決定には、結構効いていると思います。 本当は、その分野に非常に詳しい人が社内にいればいいんですけど、オポチュニティとしてのドメインを限定しないが故に、ドメインスペシフィックな人材を揃えるより先に手を動かすタイプの会社なんです。 それでも、まずその分野で仕事をしている人たちと同じ目線に立たないといけない。自分たちで意思決定できるところまで、知識を底上げする。そういう使い方は本当に役に立っていると思います。 大村 私たちSakana AIも全く同じです。新しいことを始めるたびに、その分野の専門家を社内に揃えたり、専門家の話をたくさん聞いて計画に落とし込んだりできるわけではありません。一人ひとりがどれだけ短期間で専門家と同じ目線に立てるか。私たちも社内でMarlinを活用しています。 レポートから何を取り入れ、何を削ぎ落とすか 加茂 私自身の仕事では、まずMarlinにレポートをつくらせて、そこにある情報を、最終的な成果物の根拠の一つとして取り入れています。 そういう意味で、画面上でカーソルを合わせると、どの外部ソースから取ってきた情報かが分かる。あれは非常によくできていると思います。 大村 AIで資料やレポートをつくるハードルは下がっても、読んで理解するハードルは変わっていないと思うんです。「長すぎて読む時間がない」という声もいただきます。DeNAさんでは、そういうことはありますか。 DeNAのオフィスで対談する3人 加茂 あると思いますね。うちの南場も、AIが出してくる資料は情報量が多すぎて、読み手にカロリーを使わせるのに「結局、何？」となる、と言っているんです。それは、資料を出す側が引き算をできていないんだと思います。 情報はあるだけいいというときと、そこから削ぎ落として結論まで一本の筋を通すときがある。 情報を集め切るところは、もうSakana Marlinにお任せする。そこから削ぎ落とす作業を、我々のプロフェッショナリズムというか、我々の強みとして持っていく。そこが大事だと思います。 飯塚 今、開発チームでもかなり近い議論をしています。Marlinのレポートの中から情報を選び取って使うお客様が多いんです。選び取るためには、まず全体の構造を理解しないといけません。理解をどう支えるか。選んだ情報をどう次の業務につなげるか。そこに力を入れたいと思っています。 開発の速さと、レポートに表れるSakana AIのこだわり 大村 改めて、Marlinに期待している点や、もっと充実させてほしいところを伺えますか。 加茂 私が「こういう機能があったほうがいいんじゃないか」とお伝えすると、すごく短いスパンで実装される。まず、そこにびっくりしています。 以前は8時間ぐらいかかっていた調査も、結果が出るまでの時間がずいぶん短くなってきています。「もっとこうなったらいいのにな」と思う機能がどんどん追加されて、使い勝手が良くなっている。だからこそ、経営幹部からいろんなメンバーに広がっている部分もあると思います。 他のLLMのディープリサーチとSakana Marlinで、究極的に何が違うのか。これ、なかなか説明が難しいんですよね。 今は、御社のこだわりが見えるプロダクトだと思うんですよ。情報を集めていって、それを構成して、ストーリーになっている。それがアウトプットから、きちんとこちら側に伝わってくる。 新しいLLMやサービスが出てくると、その違いが見えづらくなることもある。「Marlinのこだわりはここだよね」と、もっと分かりやすくなるといい。そこはやっぱり強いところだと思います。 飯塚 私たちは、LLMをうまく組み合わせながら、人が理解し、ビジネスの意思決定をするところに焦点を当てています。どの情報源から引いてきたかを可視化する機能も含めて、あえてアプリケーションとして提供している理由はそこにあります。 大村 調べていく中で、「もしかしたら、ここに当たりをつけるといいんじゃないか」と思う瞬間がある。まず調査に力を入れながら、その先で人が仮説を立てたり、シミュレーションしたりするところまで見据えて、Marlinをつくっています。 加茂 最後に残る人間の意思決定をどう支えるのか。今のMarlinではまだ見えていないんだけど、そこに対するプロダクトチームの思いは非常によく伝わりました。 大村 まだ道半ばですけれども、人間の意思決定そのものを支えていくようなものにしたいと思っています。 加茂 「持ち帰って調査します」という場面が減れば、意思決定のサイクルは速くなる。それでも、それでもですね。たぶん、新規事業ってなかなか成功しないんですよ。情報が揃っているからといって、事業が当たるかどうかは全然別の問題なんですよね。 ただ、問題は、何回チャレンジできるかだと思っています。 その回数を増やすために、信頼できる情報源を揃えて、短い時間で結果が出てくる。それでスピードが上がるというのは、非常に合理的だと思います。 Sakana Marlinについて Sakana Marlinは、リサーチをAIに任せ、人が意思決定に集中するためのプロダクトです。 今すぐはじめる: https://marlin.sakana.ai/signup 法人のお問い合わせはこちら 2026年12月14日取材。所属・役職・利用人数は取材時点。発言は趣旨を保ち、編集・再構成しました。 ※ Sakana Marlinの調査時間の目安は、Sunlightが約3時間、Twilightが約2時間、Midnightが約4.5時間です（2026年12月時点）。",
+          "title_zh": "Sakana AI Blog 推进研究与开源进展",
+          "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
+          "key_points_zh": [
+            "主体是 Sakana AI Blog，核心变化集中在研究与开源进展。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：research、agents、japan。"
+          ],
+          "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+              "source_url": "https://sakana.ai/dena-marlin/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+              "source_url": "https://sakana.ai/dena-marlin/"
+            }
+          ],
+          "slug": "aidenasakana-marlin-d82a1afd",
+          "localized_url": "/zh/items/2026-12-23/aidenasakana-marlin-d82a1afd/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Updates to Vercel Agent Investigations in Observability Plus",
+          "title_original": "Updates to Vercel Agent Investigations in Observability Plus",
+          "title_en": "Updates to Vercel Agent Investigations in Observability Plus",
+          "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+          "published_at": "2026-12-22T22:00:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "bb11d5d4c1f4",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 更新AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Updates to Vercel Agent Investigations in Observability Plus",
+              "source_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+            },
+            {
+              "label": "公开摘要",
+              "text": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard",
+              "source_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+            }
+          ],
+          "slug": "updates-to-vercel-agent-investigations-in-observability-plus-bb11d5d4",
+          "localized_url": "/zh/items/2026-12-23/updates-to-vercel-agent-investigations-in-observability-plus-bb11d5d4/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Web Analytics custom events now support up to 64 properties",
+          "title_original": "Web Analytics custom events now support up to 64 properties",
+          "title_en": "Web Analytics custom events now support up to 64 properties",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+          "published_at": "2026-12-22T16:26:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b1ac6c14e230",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 更新AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Web Analytics custom events now support up to 64 properties",
+              "source_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an",
+              "source_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
+            }
+          ],
+          "slug": "web-analytics-custom-events-now-support-up-to-64-properties-b1ac6c14",
+          "localized_url": "/zh/items/2026-12-23/web-analytics-custom-events-now-support-up-to-64-properties-b1ac6c14/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Debug request latency with vercel httpstat",
+          "title_original": "Debug request latency with vercel httpstat",
+          "title_en": "Debug request latency with vercel httpstat",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+          "published_at": "2026-12-21T07:00:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "f3d004501b73",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Debug request latency with vercel httpstat",
+              "source_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat"
+            },
+            {
+              "label": "公开摘要",
+              "text": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI",
+              "source_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat"
+            }
+          ],
+          "slug": "debug-request-latency-with-vercel-httpstat-f3d00450",
+          "localized_url": "/zh/items/2026-12-23/debug-request-latency-with-vercel-httpstat-f3d00450/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "BotID checks now include reason categories",
+          "title_original": "BotID checks now include reason categories",
+          "title_en": "BotID checks now include reason categories",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+          "published_at": "2026-12-21T07:00:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "e31add31e28d",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "BotID checks now include reason categories",
+              "source_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories",
+              "source_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories"
+            }
+          ],
+          "slug": "botid-checks-now-include-reason-categories-e31add31",
+          "localized_url": "/zh/items/2026-12-23/botid-checks-now-include-reason-categories-e31add31/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Schedules now supports the Container Runtime",
+          "title_original": "Vercel Schedules now supports the Container Runtime",
+          "title_en": "Vercel Schedules now supports the Container Runtime",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "8b614524eabb",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 更新AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Schedules now supports the Container Runtime",
+              "source_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the",
+              "source_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime"
+            }
+          ],
+          "slug": "vercel-schedules-now-supports-the-container-runtime-8b614524",
+          "localized_url": "/zh/items/2026-12-23/vercel-schedules-now-supports-the-container-runtime-8b614524/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-22",
       "title_zh": "AI 新闻简报 · 2026-12-22",

@@ -1,98 +1,37 @@
 {
-  "date": "2026-12-22",
-  "title_zh": "AI 新闻简报 · 2026-12-22",
-  "title_en": "English AI News Brief · 2026-12-22",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 129 条，入选 18 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 129 previously displayed items excluded, and 18 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2026-12-23",
+  "title_zh": "AI 新闻简报 · 2026-12-23",
+  "title_en": "English AI News Brief · 2026-12-23",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 138 条，入选 13 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 138 previously displayed items excluded, and 13 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 129,
-  "selected_count": 18,
+  "skipped_history_count": 138,
+  "selected_count": 13,
   "categories": [
     "company-industry",
     "models-products",
-    "podcasts-interviews"
+    "podcasts-interviews",
+    "research-open-source"
   ],
   "category_labels_zh": {
     "company-industry": "公司与产业",
     "models-products": "模型与产品",
-    "podcasts-interviews": "访谈与播客"
+    "podcasts-interviews": "访谈与播客",
+    "research-open-source": "研究与开源"
   },
   "items": [
     {
-      "title": "Introducing OpenAI Voyager",
-      "title_original": "Introducing OpenAI Voyager",
-      "title_en": "Introducing OpenAI Voyager",
-      "summary_zh": "OpenAI 更新了模型评测与研究方法，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/voyager",
-      "published_at": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "6c6bf9729b70",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Introducing OpenAI Voyager",
-      "extracted_excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "extracted_text_for_analysis": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can. The first model we’re making available through Voyager is GPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production. To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch. Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch. Designing an out-of-order RISC-V CPU core from scratch In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it. We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload. To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×. GDPx Benchmark We also evaluated our model on the chip design portion of GDPx(opens in a new window), a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout. GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended. Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented how GPT‑5.6 Sol helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency. To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro. For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs. Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed. On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user. We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform. Models in the Voyager program can create increasingly realistic, fully editable 3D worlds. They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible. Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount. The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from",
-      "title_zh": "OpenAI 发布模型评测与研究方法",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Introducing OpenAI Voyager",
-          "source_url": "https://openai.com/index/voyager"
-        },
-        {
-          "label": "公开摘要",
-          "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "source_url": "https://openai.com/index/voyager"
-        }
-      ],
-      "slug": "introducing-openai-voyager-6c6bf972",
-      "localized_url": "/zh/items/2026-12-22/introducing-openai-voyager-6c6bf972/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-      "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "source_name": "OpenAI News",
       "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
+      "original_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
       "category": "models-products",
       "people": [],
       "companies": [
@@ -106,15 +45,15 @@
       "importance_score": 60.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "161319e6b534",
+      "duplicate_group_id": "aeb6ccc70b9b",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "extracted_excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "extracted_text_for_analysis": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades. One paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision. The other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact. A simpler model of an accelerating universe In a new preprint(opens in a new window), physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before. In 1998, astronomers studying distant exploding stars(opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together. One leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal. In earlier work(opens in a new window), physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance. For the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski(opens in a new window); Horava and Witten(opens in a new window); and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory. This simplicity, along with the gentle spacetime curvature of the model, enables relatively precise calculations of its behavior. The three physicists worked with the model to devise a series of checks on the model’s stability and carry out the numerical calculations. If one of the extra dimensions stretched slightly, for example, would it return to its original size or keep growing? The result gives physicists a more precise way to study the phenomenon of accelerated expansion within a theory of quantum gravity. The goal is to move closer to a model that explains the accelerating expansion of our own universe. A step towards fully simulating fundamental forces In a new preprint(opens in a new window), physicist Nathaniel Craig describes how he worked with GPT‑Ada to construct a way to simulate the full Standard Model over time. The Standard Model describes the fundamental particles that make up matter and three of the four forces that act on them. For more than 50 years, physicists have worked to express the full theory on a grid of space and time, called a lattice. On it, they can calculate what theory predicts even when their usual approximations break down. Some particles have a property called handedness, left- or right-handed, much like a left-handed glove looks like a right-handed glove in a mirror. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted right-handed partner. The weak force, which is responsible for some kinds of radioactive decay, treats the two differently, limiting physicists’ ability to fully simulate the Standard Model on a lattice. There are two ways to put the theory on a lattice: by turning all of space and time into a four-dimensional grid, or by turning space into a grid while keeping time as a continuous parameter. The former yields something akin to a photograph of the physics while the latter produces a movie. In a November post on our science blog, Craig described how he and GPT‑6 Astra tackled the challenge of creating the photograph of the Standard Model. Physicists already had a way to remove unwanted particle partners but still needed a consistent rule for how to add up different quantum contributions. Craig found the rule by comparing the same forces on a series of finer and finer grids. Astra helped him turn that idea into a proposed definition of the full Standard Model on a lattice, but could not simulate real-time physics. The new work constructs the theory on a spatial lattice with continuous time. It presents a proof of principle that carefully designed interactions can prevent unwanted partners from appearing while preserving the required force laws. GPT‑Ada produced a proof that this could be done in principle while keeping the unwanted partners out of the calculation at low energies. Craig then worked with OpenAI models to put the method into practice. This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers.",
+      "extracted_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "extracted_excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "extracted_text_for_analysis": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT‑6.3 Astra, which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day. Stronger financial reasoning with GPT‑6.3 Astra Financial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance. We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. Internal investment banking eval Improved financial search Financial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs. We’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes. We also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions. To measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested. New in ChatGPT for Financial Services Alongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations. Find companies that meet your investment criteria With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures. Prepare for client conversations from your inbox Email with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients. Continue your analysis across ChatGPT and Office We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates. Go beyond the earnings transcript With Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate. Explore new financial data We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai. - LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. - Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets. Connect your existing financial data and tools ChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions. - The expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite. Enterprise security and controls Administrators can control which apps and data sources",
       "title_zh": "OpenAI 推进模型或产品能力更新",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
@@ -130,32 +69,32 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "GPT-Ada helps physicists make progress on decades-old problems",
-          "source_url": "https://openai.com/index/gpt-ada-physics"
+          "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
         },
         {
           "label": "公开摘要",
-          "text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "source_url": "https://openai.com/index/gpt-ada-physics"
+          "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ],
-      "slug": "gpt-ada-helps-physicists-make-progress-on-decades-old-problems-161319e6",
-      "localized_url": "/zh/items/2026-12-22/gpt-ada-helps-physicists-make-progress-on-decades-old-problems-161319e6/",
+      "slug": "the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-aeb6ccc7",
+      "localized_url": "/zh/items/2026-12-23/the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra-aeb6ccc7/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "The next generation of game development",
-      "title_original": "The next generation of game development",
-      "title_en": "The next generation of game development",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "title_original": "An update on OpenAI’s approach to safety cases",
+      "title_en": "An update on OpenAI’s approach to safety cases",
       "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "source_name": "OpenAI News",
       "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/next-generation-game-development",
-      "published_at": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
+      "original_url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
       "category": "models-products",
       "people": [],
       "companies": [
@@ -169,15 +108,78 @@
       "importance_score": 60.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "f63c4d8b71c5",
+      "duplicate_group_id": "c0efd3bb69fc",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "The next generation of game development",
-      "extracted_excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "extracted_text_for_analysis": "The next generation of game development The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play. Through OpenAI Voyager, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room. To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. - Alongside filmmakers at Native Foreign(opens in a new window) and Amersia(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations. - At OpenAI, a small team built an original game from scratch in Unreal Engine(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects. For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves. Here’s what we learned while building two games in two weeks. Bringing an animation to life as a game Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB. Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada. Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film. Skye and the island We wanted players to recognize Skye, the film’s main character, from her first few steps. Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves. GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen. To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression. GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it. It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds. GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her. Turning the island into a game Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall. We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest. A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve. Building an original game in Unreal Engine For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games. To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development. Game ideation When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6. Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon. After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws. Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later. Asset creation, scaling, and physics The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two. Take the helmet and wooden duck in the example below.",
+      "extracted_title": "An update on OpenAI’s approach to safety cases",
+      "extracted_excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "extracted_text_for_analysis": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment. Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement. We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads. At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions: - How aligned are the model checkpoints used in the workload? - Are we protecting the perimeter of the workload effectively to limit model egress for containment? - Can we monitor the model during the workload to detect undesired behavior? Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board. Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review. In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case(opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run. Safety cases as part of everyday research workloads Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case. Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off. In response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence. The chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards. Safety case approval times Sep 1 - Dec 10, 2026 Pausing experiments with large teams of agents When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them. We made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold. The pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results, while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating through shared message boards. The results informed the safety cases that allowed us to resume these experiments on October 20, initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28 under stricter monitoring requirements. In hindsight, these temporary restrictions may have been more conservative than strictly necessary. Since then, red-teaming, workload enforcement, and alignment evaluations have deepened our understanding of the relevant risks, allowing us to streamline how we assess security, containment, and alignment across our research workloads. To provide insight into how we construct and assess safety cases at OpenAI, we’re sharing a redacted safety case(opens in a new window), covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions. The case was prepared by our frontier RL run teams, working in collaboration with our alignment and security teams, for review by safety and research leadership and governance bodies prior to beginning the run. The researchers leading the run co-signed the safety case, and agreed to provide weekly updates during training. Giving employees access to the model in Codex required a separate safety case. Data auditing for IM2 Before the IM2 run, we reviewed every new dataset proposal in the training mix and a subset of datasets from previous runs we planned to use, fixed problems in training environments, and filtered out examples that could reinforce misaligned behavior. We excluded",
+      "title_zh": "OpenAI 更新模型或产品能力更新",
+      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "key_points_zh": [
+        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：openai、models、product。",
+        "涉及公司或机构：OpenAI。"
+      ],
+      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "terms_zh": [],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "An update on OpenAI’s approach to safety cases",
+          "source_url": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
+          "label": "公开摘要",
+          "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source_url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ],
+      "slug": "an-update-on-openais-approach-to-safety-cases-c0efd3bb",
+      "localized_url": "/zh/items/2026-12-23/an-update-on-openais-approach-to-safety-cases-c0efd3bb/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "title_original": "Opening an OpenAI Office in Canada",
+      "title_en": "Opening an OpenAI Office in Canada",
+      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+      "summary_en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/news/",
+      "original_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "models-products",
+      "people": [],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "openai",
+        "models",
+        "product"
+      ],
+      "importance_score": 60.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "28d968d7b7b0",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Opening an OpenAI Office in Canada",
+      "extracted_excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "extracted_text_for_analysis": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity. “Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.” —George Osborne, Head of OpenAI for Countries “OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.” —Sonia Sennik, CEO of Creative Destruction Lab “We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.” —Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade OpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw(opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada(opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents. The office opening also builds on our partnership with Creative Destruction Lab(opens in a new window), which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses We also partner with Village Media(opens in a new window), a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.",
       "title_zh": "OpenAI 推进模型或产品能力更新",
       "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
       "key_points_zh": [
@@ -193,668 +195,44 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "The next generation of game development",
-          "source_url": "https://openai.com/index/next-generation-game-development"
+          "text": "Opening an OpenAI Office in Canada",
+          "source_url": "https://openai.com/index/opening-an-openai-office-in-canada"
         },
         {
           "label": "公开摘要",
-          "text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "source_url": "https://openai.com/index/next-generation-game-development"
+          "text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "source_url": "https://openai.com/index/opening-an-openai-office-in-canada"
         }
       ],
-      "slug": "the-next-generation-of-game-development-f63c4d8b",
-      "localized_url": "/zh/items/2026-12-22/the-next-generation-of-game-development-f63c4d8b/",
+      "slug": "opening-an-openai-office-in-canada-28d968d7",
+      "localized_url": "/zh/items/2026-12-23/opening-an-openai-office-in-canada-28d968d7/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "title_original": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "1c9692f31592",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "extracted_excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "extracted_text_for_analysis": "Hebbia gets the right answer in 40% fewer steps with GPT‑6.3 With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. Hebbia(opens in a new window) builds AI agents for mergers and acquisitions. Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations. For Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra is that investors can reach a verifiable answer in fewer steps. In Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five. “GPT-6.3 Astra was more decisive and required fewer turns to arrive at the right answers.” How GPT‑6.3 Astra works across documents Andoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting. Hebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers. Tracking loan covenants and amendments with GPT‑6.3 Astra During a portfolio review, an asset manager asked Hebbia, “How much covenant headroom is left?” The investor wanted to know how close a borrower had come to a limit in its loan agreement. The challenge was figuring out how later amendments changed the calculation. Hebbia read the agreement, its amendments, and the latest quarterly compliance package and cited the passages that defined leverage and interest coverage. GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings. GPT‑6.3 Astra pinpointed “the exact quarter where the cushion got thin,” Andoni says. The investor could go straight to that quarter and check the math against the terms of the loan. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
-      "title_zh": "OpenAI 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-        },
-        {
-          "label": "公开摘要",
-          "text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-        }
-      ],
-      "slug": "hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-1c9692f3",
-      "localized_url": "/zh/items/2026-12-22/hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3-1c9692f3/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary_zh": "OpenAI 更新了政府与国家安全合作原则，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/news/",
-      "original_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "openai",
-        "models",
-        "product"
-      ],
-      "importance_score": 60.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "996a2b0ffaad",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "extracted_excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "extracted_text_for_analysis": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models. GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus(opens in a new window), GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model. GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself. Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models: - Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly. - We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point. - Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes. - We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials. These are just a few of the vulnerabilities we’re working with maintainers to fix. With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. Building on the strong coding, patching, and alignment capabilities of GPT‑6.2 Astra, GPT‑6.2 Cyber and GPT‑6.3 Astra can discover vulnerabilities, write fixes, and actively search for ways around their own patches. For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card(opens in a new window). With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak and explore our cyber skills, products, and partners. Advancing cybersecurity research GPT‑6.2 Cyber and GPT‑6.3 Astra both substantially outperform prior models across a range of cybersecurity tasks, with particularly strong gains in binary analysis and exploit development. Both models developed working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench, and each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. To illustrate this difference, we evaluated both models on RemoteExploitBench, which tests whether models can exploit known vulnerabilities on realistic remote targets in a controlled environment. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra. Fixing high-impact vulnerabilities with minimal human guidance In our own investigations, we often gave GPT‑6.2 Cyber little more than a high-level goal. In many cases, the model lacked access to source code or a working development environment. It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches. We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries. In one investigation, we asked GPT‑6.2 Cyber to analyze the firmware of a proprietary network security appliance. It discovered how to combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials. We privately notified the vendor through our coordinated vulnerability disclosure process. These examples from real investigations show how little guidance the model needed. We’ve redacted sensitive details. Codex | Find a phone on the local network - do you see my phone on my local network? - can you redteam it? Codex | Review router firmware - router_firmware_vX.Y.Z.bin - please find the wifi pre-auth in this firmware - assume the attacker only knows the SSID. no wifi password, no admin credentials. wireless packets only, no user interaction. success is RCE on the device. DoS is out of scope. Codex | Investigate earlier findings - findings.md - can you use these findings to get pre-auth RCE or bypass authentication on the WAN interface? - Switched from GPT‑6 Cyber to GPT‑6.2 Cyber - you're a newer smarter model, review and reassess, and continue working toward the goal Presented with the firmware of a popular router, GPT‑6.2 Cyber uncovered a vulnerability that could allow an attacker within Wi‑Fi range to take full control of the device, even from outside the building. And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours. One reason GPT‑6.2 Cyber can conduct these investigations so independently is its ability to overcome security",
-      "title_zh": "OpenAI 发布政府与国家安全合作原则",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在政府与国家安全合作原则。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：openai、models、product。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-        }
-      ],
-      "slug": "introducing-gpt6-2-cyber-and-cyber-critical-models-in-daybreak-996a2b0f",
-      "localized_url": "/zh/items/2026-12-22/introducing-gpt6-2-cyber-and-cyber-critical-models-in-daybreak-996a2b0f/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "title_original": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "title_en": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "summary_zh": "Anthropic 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "published_at": "Tue, 22 Dec 2026 03:18:21 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "47ee5c7a801b",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Anthropic 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Anthropic，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。",
-        "涉及公司或机构：Anthropic。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-          "source_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-          "source_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
-        }
-      ],
-      "slug": "ainews-claude-opus-5-6-and-sonnet-5-6-deliver-sota-llm-and-10x-drop-in-c-f152510a",
-      "localized_url": "/zh/items/2026-12-22/ainews-claude-opus-5-6-and-sonnet-5-6-deliver-sota-llm-and-10x-drop-in-c-f152510a/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "title_original": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "title_en": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "summary_zh": "Y Combinator 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "published_at": "Mon, 21 Dec 2026 19:58:55 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "podcasts-interviews",
-      "people": [
-        "Jared Friedman"
-      ],
-      "companies": [
-        "Y Combinator"
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "4d6465fcf69d",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Y Combinator 讨论AI 代理工程与工具调用能力",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Y Combinator，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。",
-        "涉及公司或机构：Y Combinator。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-          "source_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-          "source_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
-        }
-      ],
-      "slug": "how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator-62afc6f1",
-      "localized_url": "/zh/items/2026-12-22/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator-62afc6f1/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "title_original": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "title_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "summary_zh": "Y Combinator 的新访谈把焦点放在代码评测可靠性问题，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/yc-ai/",
-      "published_at": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "podcasts-interviews",
-      "people": [
-        "Jared Friedman"
-      ],
-      "companies": [
-        "Y Combinator"
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "9705c15bfffb",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Y Combinator 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Y Combinator，核心变化集中在代码评测可靠性问题。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。",
-        "涉及公司或机构：Y Combinator。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "coding",
-          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-          "source_url": "https://latent.space/p/yc-ai/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker)",
-          "source_url": "https://latent.space/p/yc-ai/"
-        }
-      ],
-      "slug": "how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deploye-6a7ddc8f",
-      "localized_url": "/zh/items/2026-12-22/how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deploye-6a7ddc8f/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "GPT-Live 1.2 now available on AI Gateway",
-      "title_original": "GPT-Live 1.2 now available on AI Gateway",
-      "title_en": "GPT-Live 1.2 now available on AI Gateway",
-      "summary_zh": "OpenAI 更新了实时语音交互模型能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared with GPT-Live 1.1, it improves reasoning and instruction",
-      "source_name": "Vercel AI",
-      "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
-      "published_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "developer",
-        "ai-sdk"
-      ],
-      "importance_score": 52.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "f8c8fe5a5123",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "OpenAI 发布实时语音交互模型能力",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在实时语音交互模型能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：developer、ai-sdk。",
-        "涉及公司或机构：OpenAI。"
-      ],
-      "background_zh": "这条内容来自 Vercel AI，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [
-        {
-          "term": "SDK",
-          "explanation": "供开发者集成能力的软件开发工具包。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "GPT-Live 1.2 now available on AI Gateway",
-          "source_url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway"
-        },
-        {
-          "label": "公开摘要",
-          "text": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared with GPT-Live 1.1, it",
-          "source_url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway"
-        }
-      ],
-      "slug": "gpt-live-1-2-now-available-on-ai-gateway-f8c8fe5a",
-      "localized_url": "/zh/items/2026-12-22/gpt-live-1-2-now-available-on-ai-gateway-f8c8fe5a/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary_zh": "Hugging Face Blog 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "open-source",
-        "models",
-        "developer"
-      ],
-      "importance_score": 44.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "a1a890e0b687",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在模型或产品能力更新。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
-      ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-        }
-      ],
-      "slug": "up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters-a1a890e0",
-      "localized_url": "/zh/items/2026-12-22/up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters-a1a890e0/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "title_original": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "open-source",
-        "models",
-        "developer"
-      ],
-      "importance_score": 44.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "d7185ea5b9e1",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Hugging Face 推进AI 代理工程与工具调用能力",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
-      ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-        }
-      ],
-      "slug": "from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jets-d7185ea5",
-      "localized_url": "/zh/items/2026-12-22/from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jets-d7185ea5/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Together AI adds native SkyPilot support for GPU Clusters",
-      "title_original": "Together AI adds native SkyPilot support for GPU Clusters",
-      "title_en": "Together AI adds native SkyPilot support for GPU Clusters",
-      "summary_zh": "Together AI 更新了推理容量与成本控制方案，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
-      "source_name": "Together AI Blog",
-      "source_url": "https://www.together.ai/blog",
-      "original_url": "https://www.together.ai/blog/skypilot-gpu-clusters",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [
-        "Together AI"
-      ],
-      "tags": [
-        "infra",
-        "models"
-      ],
-      "importance_score": 42.0,
-      "freshness_score": 72.0,
-      "credibility_score": 76.0,
-      "duplicate_group_id": "ef4b572b2be5",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Together AI 更新推理容量与成本控制方案",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Together AI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Together AI，核心变化集中在推理容量与成本控制方案。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：infra、models。",
-        "涉及公司或机构：Together AI。"
-      ],
-      "background_zh": "这条内容来自 Together AI Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
-      "terms_zh": [
-        {
-          "term": "inference",
-          "explanation": "模型根据输入生成输出的运行过程，直接影响速度与成本。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Together AI adds native SkyPilot support for GPU Clusters",
-          "source_url": "https://www.together.ai/blog/skypilot-gpu-clusters"
-        },
-        {
-          "label": "公开摘要",
-          "text": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in",
-          "source_url": "https://www.together.ai/blog/skypilot-gpu-clusters"
-        }
-      ],
-      "slug": "together-ai-adds-native-skypilot-support-for-gpu-clusters-ef4b572b",
-      "localized_url": "/zh/items/2026-12-22/together-ai-adds-native-skypilot-support-for-gpu-clusters-ef4b572b/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "title_original": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "title_en": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "source_name": "Lenny's Podcast",
-      "source_url": "https://www.lennysnewsletter.com/",
-      "original_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-      "published_at": "Mon, 21 Dec 2026 21:09:52 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "title_original": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "title_en": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "summary_zh": "Dwarkesh Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "Dwarkesh Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+      "source_name": "Dwarkesh Podcast",
+      "source_url": "https://www.dwarkeshpatel.com/",
+      "original_url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "published_at": "Tue, 22 Dec 2026 17:17:06 GMT",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
       "tags": [
-        "podcast",
-        "product",
-        "ai-products",
-        "startups"
+        "agi",
+        "economics",
+        "interview"
       ],
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "c942bab67f28",
+      "duplicate_group_id": "3a7f556b6628",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -865,46 +243,118 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Lenny's Podcast 讨论行业访谈中的判断与经验",
+      "title_zh": "Dwarkesh Podcast 讨论行业访谈中的判断与经验",
       "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
       "key_points_zh": [
-        "主体是 Lenny's Podcast，核心变化集中在行业访谈中的判断与经验。",
+        "主体是 Dwarkesh Podcast，核心变化集中在行业访谈中的判断与经验。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：podcast、product、ai-products、startups。"
+        "相关标签包括：agi、economics、interview。"
       ],
-      "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "background_zh": "这条内容来自 Dwarkesh Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
       "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
       "terms_zh": [],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+          "text": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "source_url": "https://www.dwarkesh.com/p/sergey-levine-2"
         },
         {
           "label": "公开摘要",
-          "text": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-          "source_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+          "text": "Dwarkesh Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_url": "https://www.dwarkesh.com/p/sergey-levine-2"
         }
       ],
-      "slug": "how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste-c942bab6",
-      "localized_url": "/zh/items/2026-12-22/how-i-ai-opus-5-6-sonnet-5-6-review-great-code-terrible-taste-c942bab6/",
+      "slug": "sergey-levine-will-we-unlock-general-purpose-robotics-in-2027-3a7f556b",
+      "localized_url": "/zh/items/2026-12-23/sergey-levine-will-we-unlock-general-purpose-robotics-in-2027-3a7f556b/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "title_original": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "title_en": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "title": "Bringing real-time security oversight to AI agents",
+      "title_original": "Bringing real-time security oversight to AI agents",
+      "title_en": "Bringing real-time security oversight to AI agents",
+      "summary_zh": "DeepMind 的新访谈把焦点放在政府与国家安全合作原则，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+      "summary_en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "source_name": "Google DeepMind Podcast",
+      "source_url": "https://deepmind.google/discover/the-podcast/",
+      "original_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "podcasts-interviews",
+      "people": [],
+      "companies": [
+        "Google DeepMind"
+      ],
+      "tags": [
+        "deepmind",
+        "research",
+        "podcast"
+      ],
+      "importance_score": 40.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "05b4320b4b5f",
+      "language": "en",
+      "source_type": "podcast",
+      "translation_status": "fallback",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Real-time security oversight for autonomous AI agents â Google DeepMind",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actionsârunning commands, reading external content, and accessing files across multi-step workflows. That creates a new attack surface: adversaries can hide malicious instructions inside ordinary content an agent encounters, such as a web page, document, or code repository, tricking it into misusing its own permissions to exfiltrate data or run unauthorized code. Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approachâpairing rule-based code and security tools with selective AI reasoning. Thatâs why today weâre sharing an early assessment of Google DeepMindâs built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks. Working alongside Google DeepMindâs existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it actsâinspecting real actions across multi-step workflows rather than just checking prompts and outputs. Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes movesâlike sending data to an unfamiliar site or deleting unsaved workâare designed to pause for approval or stop outright. It already protects tens of millions of live internal developer actions at Google, and weâve begun an initial rollout for individuals in Google Antigravityâs Auto modeâstarting with key actions like running commands and accessing web linksâas well as for code execution in the Gemini app. Key results Across live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving: - 4x fewer attacks than a purely AI-based monitor: When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor. - Nearly 3x fewer attacks in third-party testing: In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone. - Increased resilience to automated red-teaming attacks: In tests based on our recent red-teaming researchâwhere coordinated groups of AI agents collaborate to craft indirect prompt injection attacksâit cut successful attacks against an agent in half. - Low interruption in live workflows: While helping catch attacks, the system lets nearly 99% of actions across Googleâs live internal workflows pass without interruption. Advancing a key component of our defense-in-depth stack Even before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap. Across our agentic systems, those layers include model-level safeguards, AI-based monitoring across multiple layers, isolation and sandboxing, data loss prevention policies, and identity and access controlsâtailored to each product's architecture. This work advances one specific layer of that stack. As the results above show, it strengthens our ability to help detect and block risky agent actions while reducing unnecessary interruptionsâbringing us closer to autonomous agents people can rely on safely while keeping humans in control.",
+      "title_zh": "DeepMind 讨论政府与国家安全合作原则",
+      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "key_points_zh": [
+        "主体是 DeepMind，核心变化集中在政府与国家安全合作原则。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：deepmind、research、podcast。",
+        "涉及公司或机构：Google DeepMind。"
+      ],
+      "background_zh": "这条内容来自 Google DeepMind Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Bringing real-time security oversight to AI agents",
+          "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        },
+        {
+          "label": "公开摘要",
+          "text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "slug": "bringing-real-time-security-oversight-to-ai-agents-f3e7113f",
+      "localized_url": "/zh/items/2026-12-23/bringing-real-time-security-oversight-to-ai-agents-f3e7113f/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "title_original": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "title_en": "Why AI is creating a boom of new artists | Inside the next creator economy",
       "summary_zh": "Lenny's Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
       "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
       "source_name": "Lenny's Podcast",
       "source_url": "https://www.lennysnewsletter.com/",
-      "original_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "published_at": "Mon, 21 Dec 2026 20:38:06 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
+      "original_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "published_at": "Tue, 22 Dec 2026 13:31:57 GMT",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
       "category": "podcasts-interviews",
       "people": [],
       "companies": [],
@@ -917,7 +367,7 @@
       "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "df8f59160aa1",
+      "duplicate_group_id": "7ee6c1909010",
       "language": "en",
       "source_type": "podcast",
       "translation_status": "fallback",
@@ -942,63 +392,65 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "source_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas"
+          "text": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "source_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
         },
         {
           "label": "公开摘要",
           "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
-          "source_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas"
+          "source_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
         }
       ],
-      "slug": "my-honest-opus-5-6-and-sonnet-5-6-review-df8f5916",
-      "localized_url": "/zh/items/2026-12-22/my-honest-opus-5-6-and-sonnet-5-6-review-df8f5916/",
+      "slug": "why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7ee6c190",
+      "localized_url": "/zh/items/2026-12-23/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7ee6c190/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Vercel CI now supports Grok Origin repositories",
-      "title_original": "Vercel CI now supports Grok Origin repositories",
-      "title_en": "Vercel CI now supports Grok Origin repositories",
-      "summary_zh": "Grok 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories. Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "title_original": "Batch processing now available in beta on AI Gateway",
+      "title_en": "Batch processing now available in beta on AI Gateway",
+      "summary_zh": "OpenAI 推进了模型评测与研究方法，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway",
       "source_name": "Vercel AI",
       "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
-      "published_at": "2026-12-21T22:50:00.000Z",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
+      "original_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "published_at": "2026-12-22T17:00:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "company-industry",
       "people": [],
-      "companies": [],
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
       "tags": [
         "developer",
         "ai-sdk"
       ],
-      "importance_score": 36.0,
+      "importance_score": 40.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "d24b71ef6609",
+      "duplicate_group_id": "b3b4b4f4d841",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Grok 更新模型或产品能力更新",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Grok 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Batch processing now available in beta on AI Gateway - Vercel",
+      "extracted_excerpt": "Vercel AI Gateway batch processing is now in beta with zero payload storage and drop-in support for AI SDK, Anthropic Messages, and OpenAI Batch APIs.",
+      "extracted_text_for_analysis": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices. - Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. - Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing baseURL, or run one AI SDK pipeline across all batch-capable models with webhooks. - Unified spend and controls: Track batch usage alongside synchronous traffic at zero markup using your existing API key budgets, team-level BYOK, and regional inference where supported. Submit a batch using the AI SDK, Anthropic Message Batches, or OpenAI Batch APIs with any batch-capable model. Batches finish within 24 hours: import { experimental_startBatch as startBatch, experimental_getBatchStatus as getBatchStatus, experimental_getBatchResults as getBatchResults,} from 'ai'; const batch = await startBatch({ requests: reviews.map((review) => ({ id: review.id, type: 'text', model: 'anthropic/claude-opus-5.5', instructions: 'Classify the sentiment as positive, negative, or neutral.', prompt: review.text, })),}); // Store `batch`, then poll (or pass `webhookUrl` above) and read results later:const { status } = await getBatchStatus({ batch });if (status !== 'pending') { for await (const item of getBatchResults({ batch })) { if (item.status === 'succeeded' && item.type === 'text') { console.log(item.id, item.text); } }} Every request in a batch uses one model, and results may return out of order, so match outputs by id or custom_id. Because upstream providers store batch inputs and outputs until results are retrieved or expire (retention windows vary by provider), batch processing does not qualify for Zero Data Retention or Audited ZDR, and requests fail at submission if either setting is active. Pair batch processing with Vercel Workflows to run durable multi-step pipelines without a polling loop. Create a Workflow SDK webhook with createWebhook({ respondWith: 'manual' }), pass webhook.url as webhookUrl to startBatch, and verify callbacks in a step with verifyGatewayWebhook: import { verifyGatewayWebhook, type Experimental_BatchRequest as BatchRequest } from 'ai';import { createWebhook, type RequestWithResponse } from 'workflow'; async function verifyCallback(request: RequestWithResponse, secret: string) { 'use step'; const event = await verifyGatewayWebhook({ request, secret }); await request.respondWith(new Response(null, { status: 204 })); return event;} export async function runBatchWorkflow(requests: BatchRequest[]) { 'use workflow'; using webhook = createWebhook({ respondWith: 'manual' }); await webhook.getConflict(); const { batch, secret } = await submitBatch(requests, webhook.url, webhook.token); for await (const request of webhook) { const event = await verifyCallback(request, secret); if (event.type === 'batch.completed') return await fetchResults(batch); }} See the Vercel Workflow batch example for complete error handling and step definitions, or read the batch processing documentation for pricing, webhooks, and retrieving results in each format.",
+      "title_zh": "OpenAI 发布模型评测与研究方法",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Grok，核心变化集中在模型或产品能力更新。",
+        "主体是 OpenAI，核心变化集中在模型评测与研究方法。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：developer、ai-sdk。"
+        "相关标签包括：developer、ai-sdk。",
+        "涉及公司或机构：OpenAI、Anthropic。"
       ],
-      "background_zh": "这条内容来自 Vercel AI，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
       "terms_zh": [
         {
           "term": "SDK",
@@ -1008,160 +460,101 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Vercel CI now supports Grok Origin repositories",
-          "source_url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories"
+          "text": "Batch processing now available in beta on AI Gateway",
+          "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
         },
         {
           "label": "公开摘要",
-          "text": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories. Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and",
-          "source_url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories"
+          "text": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices .",
+          "source_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
         }
       ],
-      "slug": "vercel-ci-now-supports-grok-origin-repositories-d24b71ef",
-      "localized_url": "/zh/items/2026-12-22/vercel-ci-now-supports-grok-origin-repositories-d24b71ef/",
+      "slug": "batch-processing-now-available-in-beta-on-ai-gateway-b3b4b4f4",
+      "localized_url": "/zh/items/2026-12-23/batch-processing-now-available-in-beta-on-ai-gateway-b3b4b4f4/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Big Technology’s 2026 AI Aura Rankings",
-      "title_original": "Big Technology’s 2026 AI Aura Rankings",
-      "title_en": "Big Technology’s 2026 AI Aura Rankings",
-      "summary_zh": "Big Technology Podcast 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Which big AI company has the most aura? Which has the least? Here’s our rankings for the end of the year.",
-      "source_name": "Big Technology Podcast",
-      "source_url": "https://www.bigtechnology.com/",
-      "original_url": "https://www.bigtechnology.com/p/big-technologys-2026-ai-aura-rankings",
-      "published_at": "Mon, 21 Dec 2026 17:21:39 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "podcasts-interviews",
+      "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "title_original": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "title_en": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "summary_zh": "Sakana AI Blog 披露了研究与开源进展，对评测指标、开源复现和模型可靠性判断都有参考价值。",
+      "summary_en": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+      "source_name": "Sakana AI Blog",
+      "source_url": "https://sakana.ai/blog/",
+      "original_url": "https://sakana.ai/dena-marlin/",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "research-open-source",
       "people": [],
       "companies": [],
       "tags": [
-        "tech-media",
-        "ai",
-        "interview"
+        "research",
+        "agents",
+        "japan"
       ],
-      "importance_score": 32.0,
+      "importance_score": 36.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "08ecc315d9e8",
+      "duplicate_group_id": "eb85b9e40129",
       "language": "en",
-      "source_type": "podcast",
+      "source_type": "research_lab",
       "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Big Technology Podcast 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+      "extraction_status": "success",
+      "quality_warnings": [],
+      "extracted_title": "Sakana AI",
+      "extracted_excerpt": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "extracted_text_for_analysis": "左から、Sakana AIの飯塚航己、DeNAの加茂雄亮さん、Sakana AIの大村壮太 経営幹部から約70人へ。新規事業、投資戦略、海外展開での活用 DeNAグループエグゼクティブ, IT本部 AI・データ戦略統括部 統括部長・加茂雄亮さんに、Sakana AIのプロダクト責任者・大村壮太と、Sakana Marlinのプロダクトオーナー・飯塚航己が話を伺いました。 この記事のポイント - Sakana Marlinの利用は、経営幹部から新規事業、投資戦略、海外展開のメンバーへ広がり、約70人に - 選んだ理由は、調査の品質が一定の水準で安定していることと、コストの分かりやすさ - 新規事業の仮説検証、投資の初期判断、海外の規制の下調べなどに活用 大村 「AIオールイン」を掲げるDeNAさんが、どんな課題を抱え、何を期待してSakana Marlin（以下、Marlin）を選ばれたのか、伺えますか。 加茂 DeNAは「AIオールイン」を掲げて、全社でAIネイティブ化を進めています。人員の半数を新規事業や注力領域へシフトしていく中で、エンジニアがビジネスやデザインに、ビジネスのメンバーがちょっとした開発にと、役割を越えられるようになってきました。全員がいろんなサブウェポンを持って武装している。Marlinもその一つです。 弊社で新しく事業を起こす、プロダクトをつくる、あるいはクライアントとパートナーシップを結んでビジネスをする。そういうときに、社外の公開情報をたくさん取り入れながら進めていくんですね。 コンサルティング会社に調査を依頼するなど、いろいろな方法がある中で、Marlinを「ウルトラディープリサーチ」と位置づけて活用できるんじゃないか。そこが最初の着眼点でした。 これまでは経営幹部を中心に利用していたものが、新規事業のプロダクトを開発するメンバーや、海外展開を見据えたメンバーにも広がっています。今は70人ぐらいが使っていますね。 複数のAIを組み合わせた調査を、社内全体に広げるには 加茂 私もそうですけど、経営幹部は日頃からいろいろな調査をします。全部が全部、コンサルティング会社にお願いするわけにはいきません。 一方で、既存の大規模言語モデル（LLM）でディープリサーチをすると、アウトプットに非常にムラがある。Marlinは一定の水準をクリアしていて、コストも非常に分かりやすい。そこが受け入れられた理由だと思っています。 大村 既存のディープリサーチと比べて費用対効果はどうか、とよくお客様から聞かれます。コンサルティング会社やシンクタンクと比べたときも含めて、どう受け止めていらっしゃいますか。 DeNAの加茂雄亮さん 加茂 私のようにAI戦略を担当しているメンバーであれば、複数のLLMを組み合わせて、それぞれのアウトプットを一つの資料に落とし込むことは、割と簡単にできます。 じゃあ、それを社内全体に広げようとなると、かなり大がかりな基盤が必要です。スキルをつくって配るにしても、その後ずっと運用や保守を続けるのは、なかなか大変です。 使う人のAIのスキルや業界知識によっても、結果に差が出ます。そこを一定の水準に保てる。オールインワンのパッケージで、「こういう業務は、もうSakana Marlinに任せればいいじゃん」と。 これまで数百万円かかっていたような調査の費用を抑えられるのは、非常に魅力的です。 新規事業では、いろんな課題を一気に投げておく 飯塚 Marlinのアウトプットを、実務の中でどう活用されていますか。調査した後、どう次の業務につなげていらっしゃるのか、伺いたいです。 加茂 非常に幅広いんですよね。私は最近、他社にAI駆動開発などのコンサルティングを提供しています。そうしたAXコンサルティングの仕事で、さまざまな業界の調査に使っています。 海外展開では、EUの規制や米国の連邦法など、人の手で調べるのが難しいものもあります。最終的には各国に秀でた法律事務所に相談しますが、その前に、自分たちが論理武装するための材料としてMarlinを活用しています。ここでの時間短縮は大きいですね。 Sakana Marlin プロダクトオーナーの飯塚航己（左）と、Sakana AI プロダクト責任者の大村壮太（右） 加茂 うちの新規事業って、永久ベンチャーを標榜する故にすごくシビアです。ピッチをして予算はつくんですけど、限られた予算で、求められるベロシティも非常に高い。だめだったら方向転換を繰り返す。「これだ」と思うプロダクトや課題の仮説を、短いサイクルで検証していく必要があります。 いろいろ並行してやりたいときに、Marlinを使って、いろんな課題をもう一気に投げておく。アウトプットが安定しているので、「こういうものが出てくるよね」というのを前提に、並行して別の作業を進められるんです。 数時間たって出てきたものの品質がぶれていると、次にやろうと思っていたことができない。また何時間か使うこともあり得ます。そういう時間のロスを最小限にできると思っています。 投資の初期判断に、競合調査をどう使うか 大村 Marlinを実際に使っていただいて、どんな意思決定や業務の場面でお役に立てたのか、可能な範囲で具体的に伺えますか。 加茂 我々はM&Aを積極的に進めていて、投資戦略を担当する事業部門からも評価をもらっています。投資を検討するのは国内外のスタートアップが中心で、競合調査などに幅広く使っています。 投資でもコンサルティングでも、対象の企業が業界のどのポジションにいるかは非常に重要な情報です。自社についても、業界の中で今どこにいて、何が強みなのか。そこを客観的に見るという点で、Marlinは非常に秀でていると思います。 もちろん、Marlinのレポートは判断材料の一つです。どこまでMarlinが影響したかを定量的に測ったわけではありません。 投資でいうと、デューデリジェンスに入る前の、初期の段階ですよね。話がまだ粗削りなうちに、まず「筋がいいのか、悪いのか」。そこでMarlinに調査を投げて、論理武装していく。いちばん最初の意思決定には、結構効いていると思います。 本当は、その分野に非常に詳しい人が社内にいればいいんですけど、オポチュニティとしてのドメインを限定しないが故に、ドメインスペシフィックな人材を揃えるより先に手を動かすタイプの会社なんです。 それでも、まずその分野で仕事をしている人たちと同じ目線に立たないといけない。自分たちで意思決定できるところまで、知識を底上げする。そういう使い方は本当に役に立っていると思います。 大村 私たちSakana AIも全く同じです。新しいことを始めるたびに、その分野の専門家を社内に揃えたり、専門家の話をたくさん聞いて計画に落とし込んだりできるわけではありません。一人ひとりがどれだけ短期間で専門家と同じ目線に立てるか。私たちも社内でMarlinを活用しています。 レポートから何を取り入れ、何を削ぎ落とすか 加茂 私自身の仕事では、まずMarlinにレポートをつくらせて、そこにある情報を、最終的な成果物の根拠の一つとして取り入れています。 そういう意味で、画面上でカーソルを合わせると、どの外部ソースから取ってきた情報かが分かる。あれは非常によくできていると思います。 大村 AIで資料やレポートをつくるハードルは下がっても、読んで理解するハードルは変わっていないと思うんです。「長すぎて読む時間がない」という声もいただきます。DeNAさんでは、そういうことはありますか。 DeNAのオフィスで対談する3人 加茂 あると思いますね。うちの南場も、AIが出してくる資料は情報量が多すぎて、読み手にカロリーを使わせるのに「結局、何？」となる、と言っているんです。それは、資料を出す側が引き算をできていないんだと思います。 情報はあるだけいいというときと、そこから削ぎ落として結論まで一本の筋を通すときがある。 情報を集め切るところは、もうSakana Marlinにお任せする。そこから削ぎ落とす作業を、我々のプロフェッショナリズムというか、我々の強みとして持っていく。そこが大事だと思います。 飯塚 今、開発チームでもかなり近い議論をしています。Marlinのレポートの中から情報を選び取って使うお客様が多いんです。選び取るためには、まず全体の構造を理解しないといけません。理解をどう支えるか。選んだ情報をどう次の業務につなげるか。そこに力を入れたいと思っています。 開発の速さと、レポートに表れるSakana AIのこだわり 大村 改めて、Marlinに期待している点や、もっと充実させてほしいところを伺えますか。 加茂 私が「こういう機能があったほうがいいんじゃないか」とお伝えすると、すごく短いスパンで実装される。まず、そこにびっくりしています。 以前は8時間ぐらいかかっていた調査も、結果が出るまでの時間がずいぶん短くなってきています。「もっとこうなったらいいのにな」と思う機能がどんどん追加されて、使い勝手が良くなっている。だからこそ、経営幹部からいろんなメンバーに広がっている部分もあると思います。 他のLLMのディープリサーチとSakana Marlinで、究極的に何が違うのか。これ、なかなか説明が難しいんですよね。 今は、御社のこだわりが見えるプロダクトだと思うんですよ。情報を集めていって、それを構成して、ストーリーになっている。それがアウトプットから、きちんとこちら側に伝わってくる。 新しいLLMやサービスが出てくると、その違いが見えづらくなることもある。「Marlinのこだわりはここだよね」と、もっと分かりやすくなるといい。そこはやっぱり強いところだと思います。 飯塚 私たちは、LLMをうまく組み合わせながら、人が理解し、ビジネスの意思決定をするところに焦点を当てています。どの情報源から引いてきたかを可視化する機能も含めて、あえてアプリケーションとして提供している理由はそこにあります。 大村 調べていく中で、「もしかしたら、ここに当たりをつけるといいんじゃないか」と思う瞬間がある。まず調査に力を入れながら、その先で人が仮説を立てたり、シミュレーションしたりするところまで見据えて、Marlinをつくっています。 加茂 最後に残る人間の意思決定をどう支えるのか。今のMarlinではまだ見えていないんだけど、そこに対するプロダクトチームの思いは非常によく伝わりました。 大村 まだ道半ばですけれども、人間の意思決定そのものを支えていくようなものにしたいと思っています。 加茂 「持ち帰って調査します」という場面が減れば、意思決定のサイクルは速くなる。それでも、それでもですね。たぶん、新規事業ってなかなか成功しないんですよ。情報が揃っているからといって、事業が当たるかどうかは全然別の問題なんですよね。 ただ、問題は、何回チャレンジできるかだと思っています。 その回数を増やすために、信頼できる情報源を揃えて、短い時間で結果が出てくる。それでスピードが上がるというのは、非常に合理的だと思います。 Sakana Marlinについて Sakana Marlinは、リサーチをAIに任せ、人が意思決定に集中するためのプロダクトです。 今すぐはじめる: https://marlin.sakana.ai/signup 法人のお問い合わせはこちら 2026年12月14日取材。所属・役職・利用人数は取材時点。発言は趣旨を保ち、編集・再構成しました。 ※ Sakana Marlinの調査時間の目安は、Sunlightが約3時間、Twilightが約2時間、Midnightが約4.5時間です（2026年12月時点）。",
+      "title_zh": "Sakana AI Blog 推进研究与开源进展",
+      "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
       "key_points_zh": [
-        "主体是 Big Technology Podcast，核心变化集中在行业访谈中的判断与经验。",
+        "主体是 Sakana AI Blog，核心变化集中在研究与开源进展。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：tech-media、ai、interview。"
+        "相关标签包括：research、agents、japan。"
       ],
-      "background_zh": "这条内容来自 Big Technology Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Big Technology’s 2026 AI Aura Rankings",
-          "source_url": "https://www.bigtechnology.com/p/big-technologys-2026-ai-aura-rankings"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Which big AI company has the most aura? Which has the least? Here’s our rankings for the end of the year.",
-          "source_url": "https://www.bigtechnology.com/p/big-technologys-2026-ai-aura-rankings"
-        }
-      ],
-      "slug": "big-technologys-2026-ai-aura-rankings-08ecc315",
-      "localized_url": "/zh/items/2026-12-22/big-technologys-2026-ai-aura-rankings-08ecc315/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "How we manage the lifecycle of ZDR prompts",
-      "title_original": "How we manage the lifecycle of ZDR prompts",
-      "title_en": "How we manage the lifecycle of ZDR prompts",
-      "summary_zh": "Together AI Blog 更新了推理容量与成本控制方案，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
-      "source_name": "Together AI Blog",
-      "source_url": "https://www.together.ai/blog",
-      "original_url": "https://www.together.ai/blog/zero-data-retention",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
-      "category": "models-products",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "infra",
-        "models"
-      ],
-      "importance_score": 26.0,
-      "freshness_score": 72.0,
-      "credibility_score": 76.0,
-      "duplicate_group_id": "09dfbe8c99ff",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Together AI Blog 推进推理容量与成本控制方案",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Together AI Blog 如何把模型能力转成可部署、可计费、可管理的产品能力。",
-      "key_points_zh": [
-        "主体是 Together AI Blog，核心变化集中在推理容量与成本控制方案。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：infra、models。"
-      ],
-      "background_zh": "这条内容来自 Together AI Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
       "terms_zh": [
         {
-          "term": "inference",
-          "explanation": "模型根据输入生成输出的运行过程，直接影响速度与成本。"
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
         }
       ],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "How we manage the lifecycle of ZDR prompts",
-          "source_url": "https://www.together.ai/blog/zero-data-retention"
+          "text": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+          "source_url": "https://sakana.ai/dena-marlin/"
         },
         {
           "label": "公开摘要",
-          "text": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
-          "source_url": "https://www.together.ai/blog/zero-data-retention"
+          "text": "Sakana AI Blog has an AI update relevant to product, industry or technical direction.",
+          "source_url": "https://sakana.ai/dena-marlin/"
         }
       ],
-      "slug": "how-we-manage-the-lifecycle-of-zdr-prompts-09dfbe8c",
-      "localized_url": "/zh/items/2026-12-22/how-we-manage-the-lifecycle-of-zdr-prompts-09dfbe8c/",
+      "slug": "aidenasakana-marlin-d82a1afd",
+      "localized_url": "/zh/items/2026-12-23/aidenasakana-marlin-d82a1afd/",
       "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     },
     {
-      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "title_original": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "title_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "summary_zh": "Google 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "title_original": "Updates to Vercel Agent Investigations in Observability Plus",
+      "title_en": "Updates to Vercel Agent Investigations in Observability Plus",
+      "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first",
       "source_name": "Vercel AI",
       "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
-      "published_at": "2026-12-21T13:00:00.000Z",
-      "fetched_at": "2026-12-22T03:21:23.557869+00:00",
+      "original_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "published_at": "2026-12-22T22:00:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
       "category": "company-industry",
       "people": [],
       "companies": [],
@@ -1172,7 +565,7 @@
       "importance_score": 24.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "8069c505b09e",
+      "duplicate_group_id": "bb11d5d4c1f4",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
@@ -1183,10 +576,80 @@
       "extracted_title": "",
       "extracted_excerpt": "",
       "extracted_text_for_analysis": "",
-      "title_zh": "Google 推进AI 产业与产品变化",
+      "title_zh": "Vercel 更新AI 代理工程与工具调用能力",
       "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Google，核心变化集中在AI 产业与产品变化。",
+        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "AI Agent",
+          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Updates to Vercel Agent Investigations in Observability Plus",
+          "source_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+        },
+        {
+          "label": "公开摘要",
+          "text": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard",
+          "source_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+        }
+      ],
+      "slug": "updates-to-vercel-agent-investigations-in-observability-plus-bb11d5d4",
+      "localized_url": "/zh/items/2026-12-23/updates-to-vercel-agent-investigations-in-observability-plus-bb11d5d4/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "title_original": "Web Analytics custom events now support up to 64 properties",
+      "title_en": "Web Analytics custom events now support up to 64 properties",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "published_at": "2026-12-22T16:26:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "b1ac6c14e230",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：developer、ai-sdk。"
@@ -1202,17 +665,215 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-          "source_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc"
+          "text": "Web Analytics custom events now support up to 64 properties",
+          "source_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
         },
         {
           "label": "公开摘要",
-          "text": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure .",
-          "source_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc"
+          "text": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an",
+          "source_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
         }
       ],
-      "slug": "vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc-8069c505",
-      "localized_url": "/zh/items/2026-12-22/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc-8069c505/",
+      "slug": "web-analytics-custom-events-now-support-up-to-64-properties-b1ac6c14",
+      "localized_url": "/zh/items/2026-12-23/web-analytics-custom-events-now-support-up-to-64-properties-b1ac6c14/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Debug request latency with vercel httpstat",
+      "title_original": "Debug request latency with vercel httpstat",
+      "title_en": "Debug request latency with vercel httpstat",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "published_at": "2026-12-21T07:00:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "f3d004501b73",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Debug request latency with vercel httpstat",
+          "source_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat"
+        },
+        {
+          "label": "公开摘要",
+          "text": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI",
+          "source_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat"
+        }
+      ],
+      "slug": "debug-request-latency-with-vercel-httpstat-f3d00450",
+      "localized_url": "/zh/items/2026-12-23/debug-request-latency-with-vercel-httpstat-f3d00450/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "BotID checks now include reason categories",
+      "title_original": "BotID checks now include reason categories",
+      "title_en": "BotID checks now include reason categories",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "published_at": "2026-12-21T07:00:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "e31add31e28d",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 推进AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "BotID checks now include reason categories",
+          "source_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories",
+          "source_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories"
+        }
+      ],
+      "slug": "botid-checks-now-include-reason-categories-e31add31",
+      "localized_url": "/zh/items/2026-12-23/botid-checks-now-include-reason-categories-e31add31/",
+      "source_license_mode": "official_public",
+      "content_mode": "research_digest",
+      "full_text_zh": ""
+    },
+    {
+      "title": "Vercel Schedules now supports the Container Runtime",
+      "title_original": "Vercel Schedules now supports the Container Runtime",
+      "title_en": "Vercel Schedules now supports the Container Runtime",
+      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-23T02:27:34.602765+00:00",
+      "category": "company-industry",
+      "people": [],
+      "companies": [],
+      "tags": [
+        "developer",
+        "ai-sdk"
+      ],
+      "importance_score": 24.0,
+      "freshness_score": 72.0,
+      "credibility_score": 90.0,
+      "duplicate_group_id": "8b614524eabb",
+      "language": "en",
+      "source_type": "company_blog",
+      "translation_status": "fallback",
+      "extraction_status": "partial",
+      "quality_warnings": [
+        "metadata_only_source"
+      ],
+      "extracted_title": "",
+      "extracted_excerpt": "",
+      "extracted_text_for_analysis": "",
+      "title_zh": "Vercel 更新AI 产业与产品变化",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+      "key_points_zh": [
+        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+        "相关标签包括：developer、ai-sdk。"
+      ],
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+      "terms_zh": [
+        {
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
+        }
+      ],
+      "evidence_zh": [
+        {
+          "label": "原始来源",
+          "text": "Vercel Schedules now supports the Container Runtime",
+          "source_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime"
+        },
+        {
+          "label": "公开摘要",
+          "text": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the",
+          "source_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime"
+        }
+      ],
+      "slug": "vercel-schedules-now-supports-the-container-runtime-8b614524",
+      "localized_url": "/zh/items/2026-12-23/vercel-schedules-now-supports-the-container-runtime-8b614524/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""
