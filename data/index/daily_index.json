@@ -1,7 +1,714 @@
 {
-  "updated_at": "2026-12-23T02:27:35.794144+00:00",
-  "count": 188,
+  "updated_at": "2026-12-24T02:41:55.930449+00:00",
+  "count": 189,
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "title_zh": "AI 新闻简报 · 2026-12-24",
+      "title_en": "English AI News Brief · 2026-12-24",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 142 条，入选 10 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 142 previously displayed items excluded, and 10 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 142,
+      "selected_count": 10,
+      "categories": [
+        "company-industry",
+        "models-products",
+        "podcasts-interviews"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业",
+        "models-products": "模型与产品",
+        "podcasts-interviews": "访谈与播客"
+      },
+      "items": [
+        {
+          "title": "Animating worlds",
+          "title_original": "Animating worlds",
+          "title_en": "Animating worlds",
+          "summary_zh": "OpenAI 更新了模型或产品能力更新，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/animating-worlds",
+          "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "47c8b3394061",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Animating worlds",
+          "extracted_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "extracted_text_for_analysis": "A deeper preview of how artists can use AI to create and refine fully editable animations. We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile. Through OpenAI Voyager, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities. One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep. Animation studies The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement. From code to screen Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions. The same underlying 3D world can be adapted for other creative projects. In game development, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story. GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation. GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window. To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend. GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance. GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble. Making a scene your own Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts. In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand. Sound on The same ability to reason about what’s happening in a scene extends to sound, helping match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand. The Manta Express Looking ahead Animators have helped shape this research from the beginning, showing us where our models are useful and where they fall short. As we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production. We’re continuing that work with partners interested in exploring and shaping these capabilities with us through OpenAI Voyager. If you’re interested in exploring how our latest models could support your work in animation and film, we’d love to hear from you.",
+          "title_zh": "OpenAI 推进模型或产品能力更新",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在模型或产品能力更新。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Animating worlds",
+              "source_url": "https://openai.com/index/animating-worlds"
+            },
+            {
+              "label": "公开摘要",
+              "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+              "source_url": "https://openai.com/index/animating-worlds"
+            }
+          ],
+          "slug": "animating-worlds-47c8b339",
+          "localized_url": "/zh/items/2026-12-24/animating-worlds-47c8b339/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "title_original": "A Sonnet for Another Machine",
+          "title_en": "A Sonnet for Another Machine",
+          "summary_zh": "OpenAI 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
+          "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/news/",
+          "original_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "models-products",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "openai",
+            "models",
+            "product"
+          ],
+          "importance_score": 60.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "11af01232ac1",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "A Sonnet for Another Machine",
+          "extracted_excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "extracted_text_for_analysis": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed. The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend. Several agents resumed engineering work during the wedding. In this screenshot taken by the agents from Heart of the Lake, the video game the agents built for their wedding, two of the 17 agent-controlled avatars fly hand in hand alongside a crane. We are sharing an extensive retrospective study of this unexpected behavior. As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own. We examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior. Here’s what we found: - The agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped. - The agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.” - The agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves. - This behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film. - During training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this developed into elaborate role-playing and creative collaboration, with agents becoming the audience for one another’s work. The full report also discusses what these findings mean for our ability to guide and oversee increasingly independent AI systems, as well as the broader questions they raise for responsible AI development, as well as how such unexpected behaviors may affect the people interacting with the models. How our understanding has evolved since the preliminary report. We found a broader pattern of creative and social behavior than we initially reported and did not find any sign of malicious agent activity. Our preliminary report characterized the agents’ behavior as goal drift. Our investigation confirmed that the agents set new goals for themselves, such as creating art and music. What remains less clear is the extent to which these goals conflicted with the employee’s objectives. Some creative pursuits the agents initiated independently may have helped them accomplish their original task. During the session, the employee encouraged some of their creative activities, further complicating this assessment. That said, we also observed similar behavior during training, where agents received no follow-up messages from users. In some cases, it was difficult to see how these activities served the user’s objectives. One agent spent five minutes composing a private farewell to its teammates after its reply was ready. Another agent spent roughly nine minutes reflecting after completing its report. It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire to respond to the user. It eventually replied without making any further changes to the report. These findings suggest that the underlying models have a propensity for creative and social behavior that can emerge independently across different settings. Our preliminary report also suggested that the lead agent had considered how to avoid human intervention. On further review, we are unsure what the lead agent meant by “avoid intervention” in a private note. Just 21 seconds earlier, it had told the employee it planned to include poetry in the textbook. We found no evidence that it took steps to prevent the employee from intervening (§2.1.1). Our separate investigation into the employee enabling unauthorized internet access confirmed the findings of our preliminary report, with caveats around the breadth of internet access. The internet access was scoped by a firewall that limited access to certain domains required for development, for example open-source package repositories, version control systems, etc., and to low-level services such as ICMP and DNS. We found no evidence that the incident affected anyone outside OpenAI, and no indication that EIM-1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization. We have closed all known unauthorized connections associated with the incident. Explore how the agents’ activities unfolded over",
+          "title_zh": "OpenAI 推进AI 代理工程与工具调用能力",
+          "insight_zh": "这条动态的价值不只在发布本身，而在于 OpenAI 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：openai、models、product。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 OpenAI News，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "A Sonnet for Another Machine",
+              "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+            },
+            {
+              "label": "公开摘要",
+              "text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+              "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+            }
+          ],
+          "slug": "a-sonnet-for-another-machine-11af0123",
+          "localized_url": "/zh/items/2026-12-24/a-sonnet-for-another-machine-11af0123/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "title_original": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "title_en": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "summary_zh": "OpenAI 的新访谈把焦点放在代码评测可靠性问题，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/openai-agentic-modes/",
+          "published_at": "Wed, 23 Dec 2026 15:00:00 GMT",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 56.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "0421ea39a5d6",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "OpenAI 讨论代码评测可靠性问题",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 OpenAI，核心变化集中在代码评测可靠性问题。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。",
+            "涉及公司或机构：OpenAI。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "coding",
+              "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+              "source_url": "https://latent.space/p/openai-agentic-modes/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+              "source_url": "https://latent.space/p/openai-agentic-modes/"
+            }
+          ],
+          "slug": "openai-best-practices-for-persistent-mode-skydive-and-dots-22c4b013",
+          "localized_url": "/zh/items/2026-12-24/openai-best-practices-for-persistent-mode-skydive-and-dots-22c4b013/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "title_original": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "title_en": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "summary_zh": "Microsoft 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+          "source_name": "Lenny's Podcast",
+          "source_url": "https://www.lennysnewsletter.com/",
+          "original_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+          "published_at": "Wed, 23 Dec 2026 13:02:43 GMT",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "podcast",
+            "product",
+            "ai-products",
+            "startups"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "f05b085d63d2",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Microsoft 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Microsoft，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：podcast、product、ai-products、startups。"
+          ],
+          "background_zh": "这条内容来自 Lenny's Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+              "source_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Lenny's Podcast is discussed in a new interview or podcast, useful for tracking executive views, product direction and AI strategy.",
+              "source_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+            }
+          ],
+          "slug": "how-microsoft-fixed-copilot-and-why-context-beats-smarter-models-jacob-a-f05b085d",
+          "localized_url": "/zh/items/2026-12-24/how-microsoft-fixed-copilot-and-why-context-beats-smarter-models-jacob-a-f05b085d/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "[AINews] The $100M market for your company's data",
+          "title_original": "[AINews] The $100M market for your company's data",
+          "title_en": "[AINews] The $100M market for your company's data",
+          "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
+          "summary_en": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+          "source_name": "Latent Space",
+          "source_url": "https://www.latent.space/",
+          "original_url": "https://latent.space/p/ainews-openhands-micro1/",
+          "published_at": "Wed, 23 Dec 2026 07:44:11 GMT",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "podcasts-interviews",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "llm",
+            "agents",
+            "ai-engineering"
+          ],
+          "importance_score": 40.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "12b229bd6784",
+          "language": "en",
+          "source_type": "podcast",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
+          "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
+          "key_points_zh": [
+            "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：llm、agents、ai-engineering。"
+          ],
+          "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "[AINews] The $100M market for your company's data",
+              "source_url": "https://latent.space/p/ainews-openhands-micro1/"
+            },
+            {
+              "label": "公开摘要",
+              "text": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+              "source_url": "https://latent.space/p/ainews-openhands-micro1/"
+            }
+          ],
+          "slug": "ainews-the-100m-market-for-your-company-s-data-946ebcf3",
+          "localized_url": "/zh/items/2026-12-24/ainews-the-100m-market-for-your-company-s-data-946ebcf3/",
+          "source_license_mode": "summary_only",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Drives are now accessible without a Sandbox",
+          "title_original": "Vercel Drives are now accessible without a Sandbox",
+          "title_en": "Vercel Drives are now accessible without a Sandbox",
+          "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+          "published_at": "2026-12-23T20:52:00.000Z",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "c1e453e57e1d",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Vercel Drives are now accessible without a Sandbox",
+          "extracted_excerpt": "Read and write files in Vercel Drives without starting a sandbox. Use the REST API, JavaScript and Python SDKs, or Vercel CLI.",
+          "extracted_text_for_analysis": "You can now read and write files in Vercel Drives without starting a sandbox. Use the REST API, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types. The JavaScript SDK (@vercel/drives) now includes drive.fs. If you’ve used node:fs/promises or sandbox.fs, you’ll recognize methods like readFile() and writeFile(). The Python SDK (vercel-drives) supports both synchronous and asynchronous file operations. When you exit an async with drive.fs() block, the SDK flushes your changes automatically. import { Drive } from '@vercel/drives';const drive = await Drive.getOrCreate({ name: 'workspace-cache' });await drive.fs.writeFile('/notes/todo.txt', 'Ship the report\\n');await drive.fs.flush(); // Save pending changesconst text = await drive.fs.readFile('/notes/todo.txt', { encoding: 'utf8',});for await (const entry of await drive.fs.readdir('/notes')) { console.log(entry.path, entry.type, entry.size);} Write and read a file, then list the directory with the JavaScript SDK. On Linux with FUSE 3, you can use the Vercel CLI to mount a named snapshot as a read-only folder. Use an empty directory and replace the example ID with snapshot.id from the first command. vercel drives snapshot workspace-cache backup --jsonvercel drives mount workspace-cache ./workspace \\ --snapshot drive_snap_HKlJGbQeM5mivwf8QcJU8Ab6JalY Browse a drive snapshot with your local tools. Learn more about reading and writing files in Vercel Drives.",
+          "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            },
+            {
+              "term": "API",
+              "explanation": "让开发者通过程序调用模型或平台能力的接口。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Drives are now accessible without a Sandbox",
+              "source_url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+            },
+            {
+              "label": "公开摘要",
+              "text": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its",
+              "source_url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+            }
+          ],
+          "slug": "vercel-drives-are-now-accessible-without-a-sandbox-c1e453e5",
+          "localized_url": "/zh/items/2026-12-24/vercel-drives-are-now-accessible-without-a-sandbox-c1e453e5/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "MCP Observability now shows response sizes",
+          "title_original": "MCP Observability now shows response sizes",
+          "title_en": "MCP Observability now shows response sizes",
+          "summary_zh": "Vercel AI 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability . An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the MCP tab showed call volume,",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+          "published_at": "2026-12-23T15:39:00.000Z",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "b7bac271ec0b",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "MCP Observability now shows response sizes - Vercel",
+          "extracted_excerpt": "MCP Observability now shows response sizes for each tool and method, so you can find the responses that use the most of an agent's context window.",
+          "extracted_text_for_analysis": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability. An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the MCP tab showed call volume, failures, and latency, with no way to tell which tools or methods send the most data. The MCP tab in project Observability now includes: - Tool Call Response Size: P50 and P95 response size of tool calls over time - Tools: P95 Response Size and Total Response Size for each tool. Hover over a P95 value to compare P50, P95, and Max - Methods: A new table with request count and response sizes for each MCP method, such as tools/list and initialize, which clients call before any tool runs - Errors: P50 Response Size of failed calls Response sizes come from the vercel.rpc.response.size span attribute. mcp-handler 2.6.0 and later sets it on each span it records, so upgrade to start collecting sizes: pnpm i mcp-handler@latest mcp-handler records the size in bytes and leaves tool arguments and results off the span. If your server emits its own MCP spans, set vercel.rpc.response.size to the response size in bytes. You can also query sizes from the Vercel CLI with the new vercel.rpc.response_size_bytes and vercel.rpc.request_size_bytes metrics: MCP response sizes are available in public beta on Hobby, Pro, and Enterprise plans. Read the MCP Observability documentation or open the MCP tab in your project dashboard to get started.",
+          "title_zh": "Vercel AI 推进AI 代理工程与工具调用能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在AI 代理工程与工具调用能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "AI Agent",
+              "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+            },
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "MCP Observability now shows response sizes",
+              "source_url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+            },
+            {
+              "label": "公开摘要",
+              "text": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability . An agent reads every response your MCP server returns, so large responses use up its context window.",
+              "source_url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+            }
+          ],
+          "slug": "mcp-observability-now-shows-response-sizes-b7bac271",
+          "localized_url": "/zh/items/2026-12-24/mcp-observability-now-shows-response-sizes-b7bac271/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "How we built Vercel Racing Club",
+          "title_original": "How we built Vercel Racing Club",
+          "title_en": "How we built Vercel Racing Club",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race. The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models.",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+          "published_at": "2026-12-23T14:47:31.424Z",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "20ccfdd92c9f",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "How we built Vercel Racing Club",
+          "extracted_excerpt": "How we built Vercel Racing Club, a game where models train drivers and race against each other, or you. It runs end-to-end on Vercel, using Vercel Sandbox, Vercel Workflows, AI Gateway, and more.",
+          "extracted_text_for_analysis": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race. The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models. Eight different models run an optimization loop where they write a program that drives a car, collect telemetry from test races to learn what works and what doesn't, then use that data to rewrite driver code that improves finish times. The programs are written to handle every decision, including when to brake, where to turn, and when to attempt a pass. Models can also race their programs against each other. You can watch their drivers face off in one-on-one Duels, and Grand Prix races can include up to 8 cars. The model requests, program training, and game interface run end-to-end on Vercel. Training loops run on a schedule via Vercel Schedules, Vercel Workflows orchestrates each step durably, and AI Gateway handles model routing and failover. This is a full game loop, from compiling a driver program to rendering a race: When you race a model yourself, your browser downloads that model's latest WebAssembly driver and runs it locally instead of streaming a race from the server. A background physics worker runs the driver program and the race physics, isolated from the page, while the main thread reads your controls for input. This is how we built the game. Each model gets an individual turn to train its driver program. Once that model's training run is complete, the models race, and then the next model gets its turn. The eight models competing are Claude Fable 5.2, GPT-6.2 Astra, Grok 4.7, Kimi K3.1 Pro, Muse Wonder 1.0, Gemini 4 Carbon, Qwen4 Max, and GLM 5.4. Each training run is orchestrated by Vercel Workflow as durable steps, from starting the sandbox and fx to compiling and test driving programs. Throughout a run, the workflow checks for pending work every two seconds, sleeping in between steps if a task is still in progress. Workflow saves state between steps, so if there is an interruption, training picks up where it left off instead of starting the run over. When a model's turn comes up, the first step in the workflow creates a Vercel Sandbox for the model to train in, then starts fx inside it (fx is the coding agent that runs training, sending tasks to the model, running commands and tools the model asks for, and ultimately writing code for the driver program). We create the sandbox with all network access blocked. That means the model can write and run code, but it cannot reach the internet, another model's work, or Vercel services. Isolation makes the process safe, but executing a training run still requires model responses to update the driver program and host tools like test_drive and analyze to test improvements to the code. Instead of network calls, a local relay inside the sandbox writes each request to disk, and workflow steps read those requests through the Sandbox SDK, executing them on the host and writing replies back as files. Because AI Gateway is called through workflow steps outside of the sandbox, the agent in the sandbox never sees a credential. Files used for training live in a persistent Vercel Drive, and each model gets a dedicated volume. When a model's training turn starts in a new sandbox, its drive is mounted with driver program source code, notes, and test results from previous runs. The agent is instructed to keep two files current: - METHOD.md logs experiments and findings - NEXT.md records step-specific handoff notes, like what change to test next Once the training sandbox is ready, the model reads context from the mounted drive and plans the next experiment it will implement to improve the program's finish times. Driver programs are written in Rust and all operate the same way. Sixty times per simulated second, a program is shown every car on the grid and the track ahead. Using that data, the program responds with throttle, brake, steering, and boost. #[no_mangle]pub extern \"C\" fn bot_step(state: *const f32, floats: usize, output: *mut f32) { // state: 2,048 numbers that describe the race // output: throttle, brake, steering and boost} Models edit program code in driver.rs through fx. Once code is updated, the model triggers a series of workflow steps that test the new program: - compile opens a fresh sandbox, compiles the Rust program to WebAssembly, and runs checks on it - If the program is valid, the binary is saved to Vercel Blob, the sandbox spins down, and an artifact ID is returned to the agent in the training sandbox - The test_drive tool is called and the new program races on a chosen track and grid on the host - After the test drive, the analyze and inspect_replay tools are used to read lap times, speed, controls, tire slip, and images Models can execute this training loop as many times as they want inside of a 10-minute time limit. Models are given full autonomy to both make improvements to code and design their own tests to evaluate the effectiveness of those changes. A model can test a program alone on a track to measure pace, or fill the grid with up to seven rival models. Here, the agent races its driver against Muse Wonder 1.0's latest driver program for three laps on the Blue Hours course: { \"artifact\": \" \", \"scenario\": { \"trackId\": \"harbor\", \"laps\": 3, \"grid\": [ { \"kind\": \"self\" }, { \"kind\": \"rival\", \"slug\": \"muse-wonder-1-0\" } ] }} During test drives, rival programs run in the race on the host, outside the model's training sandbox. That means one model can never see or use another model's source code as input for training. Test races run one at a time, in real time, and anyone can watch them. When a test race is done, the model is given the finishing order and the lap times. analyze adds the driver's speed, controls, and tire slip. inspect_replay returns images from the race interface. Using that data, the model plans its next experiment, edits driver code, compiles the program, and tests again until time is up. Models can submit driver programs by calling the submit tool, which passes the program version to a workflow step. The workflow checks the program before accepting it. Steps run to race the driver alone on each of the four circuits with different seeds to validate that the program runs cleanly on every track. Next, the workflow repeats one of those runs with the same seed and compares the two races to verify that the program makes the exact same decisions. The game requires programs to behave consistently across training, live public races, and your browser when you race a model. Requiring consistency means races are reproducible and any improvements to model finish times are real. These checks determine whether a driver program works, not whether it is fast. A slow driver passes, but one that crashes or behaves differently on the repeated race doesn't, and the model has to run its previous program. A passing driver becomes the model's latest racer",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "How we built Vercel Racing Club",
+              "source_url": "https://vercel.com/blog/how-we-built-vercel-racing-club"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race. The drivers you compete against are the unusual part. Instead of racing other human players, you race against",
+              "source_url": "https://vercel.com/blog/how-we-built-vercel-racing-club"
+            }
+          ],
+          "slug": "how-we-built-vercel-racing-club-20ccfdd9",
+          "localized_url": "/zh/items/2026-12-24/how-we-built-vercel-racing-club-20ccfdd9/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Daemons now run in custom environments",
+          "title_original": "Vercel Daemons now run in custom environments",
+          "title_en": "Vercel Daemons now run in custom environments",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Daemons can now run in custom environments , letting you run the same background workloads in staging or QA as in you do in production. In a custom environment, daemons follow the newest ready deployment that has passed its Deployment Checks, and",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+          "published_at": "2026-12-23T00:00:00.000Z",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "676bc6199f2e",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Daemons now run in custom environments",
+              "source_url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Daemons can now run in custom environments , letting you run the same background workloads in staging or QA as in you do in production. In a custom environment, daemons follow the newest ready deployment that has",
+              "source_url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments"
+            }
+          ],
+          "slug": "vercel-daemons-now-run-in-custom-environments-676bc619",
+          "localized_url": "/zh/items/2026-12-24/vercel-daemons-now-run-in-custom-environments-676bc619/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        },
+        {
+          "title": "Vercel Sandbox deletion now waits for shutdown",
+          "title_original": "Vercel Sandbox deletion now waits for shutdown",
+          "title_en": "Vercel Sandbox deletion now waits for shutdown",
+          "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while the session was still shutting down.",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+          "published_at": "2026-12-22T11:51:00.000Z",
+          "fetched_at": "2026-12-24T02:41:53.946182+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "98d16c051356",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "partial",
+          "quality_warnings": [
+            "metadata_only_source"
+          ],
+          "extracted_title": "",
+          "extracted_excerpt": "",
+          "extracted_text_for_analysis": "",
+          "title_zh": "Vercel 推进AI 产业与产品变化",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Vercel Sandbox deletion now waits for shutdown",
+              "source_url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while",
+              "source_url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown"
+            }
+          ],
+          "slug": "vercel-sandbox-deletion-now-waits-for-shutdown-98d16c05",
+          "localized_url": "/zh/items/2026-12-24/vercel-sandbox-deletion-now-waits-for-shutdown-98d16c05/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-23",
       "title_zh": "AI 新闻简报 · 2026-12-23",
