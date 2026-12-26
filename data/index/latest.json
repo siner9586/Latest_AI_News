@@ -1,472 +1,31 @@
 {
-  "date": "2026-12-25",
-  "title_zh": "AI 新闻简报 · 2026-12-25",
-  "title_en": "English AI News Brief · 2026-12-25",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 143 条，入选 9 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 143 previously displayed items excluded, and 9 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2026-12-26",
+  "title_zh": "AI 新闻简报 · 2026-12-26",
+  "title_en": "English AI News Brief · 2026-12-26",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 151 条，入选 1 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 151 previously displayed items excluded, and 1 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 143,
-  "selected_count": 9,
+  "skipped_history_count": 151,
+  "selected_count": 1,
   "categories": [
-    "company-industry",
-    "podcasts-interviews",
-    "research-open-source"
+    "company-industry"
   ],
   "category_labels_zh": {
-    "company-industry": "公司与产业",
-    "podcasts-interviews": "访谈与播客",
-    "research-open-source": "研究与开源"
+    "company-industry": "公司与产业"
   },
   "items": [
     {
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "title_original": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "title_en": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "summary_zh": "OpenAI 的新访谈把焦点放在AI 代理工程与工具调用能力，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-agent-oversight/",
-      "published_at": "Thu, 24 Dec 2026 08:09:05 GMT",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 56.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "28d6296fcf06",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "OpenAI 讨论AI 代理工程与工具调用能力",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 OpenAI，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。",
-        "涉及公司或机构：OpenAI、Anthropic。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-          "source_url": "https://latent.space/p/ainews-agent-oversight/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-          "source_url": "https://latent.space/p/ainews-agent-oversight/"
-        }
-      ],
-      "slug": "ainews-agent-oversight-at-openai-eim-1-anthropic-and-thinking-machines-90231ebb",
-      "localized_url": "/zh/items/2026-12-25/ainews-agent-oversight-at-openai-eim-1-anthropic-and-thinking-machines-90231ebb/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
-      "title_original": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
-      "title_en": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
-      "summary_zh": "Sakana AI 披露了模型评测与研究方法，对评测指标、开源复现和模型可靠性判断都有参考价值。",
-      "summary_en": "Sakana AI shares research or evaluation work, with attention to metrics, findings and practical limits.",
-      "source_name": "Sakana AI Blog",
-      "source_url": "https://sakana.ai/blog/",
-      "original_url": "https://sakana.ai/defense-are-interview-2026/",
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "research-open-source",
-      "people": [],
-      "companies": [
-        "Sakana AI"
-      ],
-      "tags": [
-        "research",
-        "agents",
-        "japan"
-      ],
-      "importance_score": 52.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "e5e4ec30552e",
-      "language": "en",
-      "source_type": "research_lab",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Sakana AI",
-      "extracted_excerpt": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
-      "extracted_text_for_analysis": "Sakana AIは2025年にApplied Teamを始動し、金融や防衛など社会の基盤となる分野で、最先端のAI技術を実装する仕事に取り組んでいます。その中でApplied Research Engineer (ARE)は、顧客の課題を理解し、AIで解くべき部分を見極め、解決策を設計して実装まで担う役割です。防衛分野でAREとして働くとはどういうことなのか。防衛部門のAREである小室 慧さんに、プロジェクトの全体像、AREの役割、チームでの働き方、そしてどのような人と一緒に働きたいかを聞きました。 インタビューイー 1. なぜSakana AIのApplied Research Engineerへ ── 前職は制御技術のスタートアップだったそうですね。どのようなことをされていたのですか。 制御とはモノを狙いどおりに動かすための技術のことです。前職では機械学習を使って制御の精度を高める技術を開発していました。工場の製造設備やドローン、ロボットなど幅広い対象に応用できる技術ですが、特に日本の製造現場の課題を解決することを目指していました。 たとえば、工場の溶解炉で、ある温度を一定時間保ちたいとします。目標温度に近づいてから火力を絞るような制御方式では、余熱などの影響で、温度が目標値を上回ったり下回ったりします。一方、熟練の職人であれば「今日は雨だから火力の上げ方を変えよう」と、その日の条件を踏まえて先を見越した操作ができます。ただ、こうした勘とコツの習得には長い年月がかかり、人手不足や高齢化で、そうした操作ができる人材が不足している現場もあります。この「先を読む」部分を機械学習のモデルに担わせることで、職人の経験に頼っていた作業を自動化・高度化する、という仕事です。 ── そこからなぜ防衛だったのでしょう。 私は大学院で、感染症の広がりと偽情報の拡散という二つの現象が互いにどう影響し合うかを扱う数理モデルを研究していて、前職はAIを使った制御でした。当時、防衛部門が発表していたプロジェクト・案件の中に、インテリジェンス分析に関する記載とドローンに関する記載があり、どちらも自分が関わってきた分野に近かったので、面白そうだと感じました。 また、Sakana AIはオープンエンドな探索や、自然界の仕組みに着想を得た手法など、主流とは少し違うアプローチを志向している会社として、もともと興味がありました。ただ、R&Dのイメージが強く、当時は自分が働くイメージはありませんでした。友人がインターンをしていて「エンジニアを募集している」と聞き、それがきっかけで応募しました。 ── 入ってみて前職との違いは感じましたか。 前職もディープテックのスタートアップで、その点は共通しています。モデルの開発に加え、実際に現地に足を運び、現場の方々と対話しながら設計を詰め、十分に整備されていないデータを使える状態にしていく。そうした過程も含めて、現場で実際に動くものを作り上げる力を前職で培いました。その経験は今も生きています。 違いがあるとすれば、チームの構成です。前職はエンジニアが中心の組織でしたが、Sakana AIの防衛部門にはこの分野での実務経験を持つドメインエキスパートが在籍しています。そうしたメンバーの持つ運用や制度への知見と、エンジニアリングの力を組み合わせながら、何を作るべきか、どうすれば現場で役立つかを一緒に考えています。 ── 防衛部門で取り組んでいるプロジェクトを教えてください。 大きく、インテリジェンスの領域と防衛の領域があります。 インテリジェンスの領域では、一例として、SNS上の情報をAIで分析する技術を開発しています。総務省の偽・誤情報対策事業、読売新聞社との共同分析、米国中間選挙の分析などに取り組んでおり、いずれもAIが大量の投稿から根拠つきの仮説を生成し、人がそれを検証する、という形です。2026年8月には、防衛省から「総合分析業務に必要なAI機能の調査・実証」を受注しました。 防衛の領域では、部隊の運用そのものを支える技術に取り組んでいます。防衛装備庁 防衛イノベーション科学技術研究所からの委託研究として、部隊やセンサーなどから得られるさまざまなデータを統合し、指揮統制システムの高度化につなげる基盤技術を研究しています。私が主に関わっているのはこちらです。 このシステムは、現場からの連絡、ドローンの映像、音声など、形式の異なる情報を受け取り、それぞれから対象の位置や状況を抽出して、一つの地図の上に統合して表示するものです。 2. 防衛分野のApplied Research Engineer ── 防衛領域のAREはどのような役割なのですか。 防衛・インテリジェンスという領域で、「いかにAIが使えるか」を考え、設計から実装まで一気通貫で担当する人です。Sakana AIは防衛領域に対してAIを幅広く提供しようとしており、その中で、どこにどうAIを使えば現場の役に立つのかを考え、形にするのがAREです。 防衛の現場にはいろいろな制約があります。通信環境の制約はその一つで、ソフトウェアを導入しようとしても、現状では紙や手作業に頼らざるを得ない場面が残っています。一方で、海外ではAIをはじめとした最先端の技術が現場に入り始めています。その差分を埋めるのが、私たちの部門の役割の一つです。まず「AIでこういうことができる」と提示しつつ、AXの前段階となる現場のDXから始めて、AIの本格的な活用までつなげていこうとしています。 ── できることを提示するところから、AREが担うのですね。 Sakana AIの防衛部門では、現場の課題を把握し、提案活動をリードするのはProject Manager (PjM)の役割です。その提案の中で、課題を技術的に解決できるのか、どのように解決するのかを、より高い解像度で説明するのがAREです。最新の技術動向や海外の事例を踏まえ、「現状はこうなっているので、この方法でできる」と設計まで持っていきます。純粋なエンジニアリングの知識に加えて、海外の動向を追うためのドメイン知識も必要になります。技術をビジネスの中でどう活かすかまで考えたい方には合う環境だと思います。 ── 現場の課題とは、具体的にはどのようなものなのですか。 一口に防衛の現場といっても、最前線に立つ方、それを指揮する方、さらに上の階層の方で、抱えている課題は違います。私が携わっているプロジェクトでは、まず最前線の方の困りごとを解決することから始めています。それがその一つ上でまとめる方の課題解決になり、さらに上の課題解決につながっていく。そう考えて取り組んでいます。 最前線の方の困りごとの一つを先ほどのシステムの例で挙げますと、部隊の運用の場面では、現場からの連絡や各種のセンサーなど、複数の経路から形式の異なる情報が入ってきます。それらを整理して判断できる形にする作業には多くの人手がかかります。その結果、本来リソースを割くべき意思決定や情報の統合に、十分な手を回せなくなります。人員が限られる中で、この作業をAIで省力化し、人をより重要な判断に充てられるようにする。これが、私たちに求められていることの一つだと思います。 ── AIで省力化するとのことですが、「AREだからといってAIだけをやっているわけではない」とも言っていましたね。 AREが主に担っているのはAIに関わる部分ですが、AIを使うこと自体が目的ではありません。使う人にとって何が最も有益かを考え、AIという手段が最適なのか、場合によっては使わないほうがよいのかを判断する。それもAREの仕事です。 たとえば音声の処理では、最初は音声認識でそのまま情報を抽出しようとしたのですが、部隊で使われる用語がうまく抽出できませんでした。モデルをチューニングして精度を上げるという選択肢もあったのですが、よくヒアリングしてみると、連絡にはある程度決まった型があることがわかりました。それならば、その型に合わせて抽出したほうが早いと考え、開発の進め方を切り替えました。 ── 使う人にとって何が有益かはどのように確かめているのですか。 現地に開発したシステムを持ち込み、実際に運用する方に使っていただきます。すると、UIやUXの差分や「本来の連絡の形はこうではない」といった課題が見えてきます。フィードバックを聞いて、翌日には直す。このサイクルを、現地に滞在している間に何度も回します。変わるのはモデルそのものより、ユーザー体験の部分が多いかもしれません。 これができるのは、変更をすぐに反映できるように、システムの内部構造を最初から作り込んでいるからです。現地で要望を聞いてから慌てて組み替えるのではなく、変わることを前提に設計しておく。臨機応変に対応できるかどうかは、エンジニアの設計力にかかっています。 ── AREの仕事によって、現場の方の作業はどう変わりましたか。 わかりやすいのは、情報を見つけてから対処に移るまでにかかっていた時間を短くできたことと、報告の取りこぼしがなくなったことです。機器の進歩によって、現場に入ってくる報告の数は以前と比べて大きく増えています。人手で処理する前提では、量が多すぎて処理が追いつかない状況でしたが、システムが報告を受け取って整理することで、入ってきた報告を漏れなく認識できるようになりました。これまで人手で処理していた部分をシステムが担うことで、その分の時間と人を、より重要な判断に充てられるようになります。 3. 開発スタイルとチーム ── ここからは技術に関することを詳しく教えてください。普段はどのような技術を使い、どのように開発を進めているのですか。 普段はPythonを中心に、PyTorchやHugging Face Transformers、FastAPIなどを使って開発しています。担当範囲はAIに加えて、TypeScript/Next.jsによるWeb UIやKotlinのAndroidアプリ、UI/UXの検討にも及びます。開発環境や実行コマンドの共通化にはmiseを使っています。 開発では、まず課題と期待する動作、確認方法を整理し、変更を小さく分けて実装・テスト・レビューを進めています。GitHubのPRとCIを使い、Pythonのテストや型チェック、Webのブラウザテスト、Androidのテストなどで確認します。配布も対象に応じて整備していて、たとえばAndroidアプリでは、GitHub Actionsでビルド・検証・署名を行って配布する仕組みがあります。現地で使う構成では、アプリに加えてモデルや依存関係をそろえ、ネットワークがなくても動作することが重要になります。 AIコーディングには複数のコーディングエージェントを利用でき、実装だけでなく、課題の整理や設計の検討、テスト作成、レビューにも活用しています。扱う技術の範囲が広く、細部まで常に把握できているわけではないので、自分が何を理解し、どこをまだ検証できていないかを把握することを重視しています。特に、データの流れや障害時の挙動、安全に関わる部分は、人が説明し、検証できる状態にしておく。情報管理のルールを守りながらAIを使い、成果物の品質には人が責任を持つ、という進め方です。 ── 現地で確認するサイクルと、普段の開発はどのように回しているのですか。 基本はScrumです。1〜2ヶ月に一度の頻度で現地に出張し、実際に使っていただいてフィードバックをもらいます。持ち帰ったフィードバックをスプリントに落とし、チケットの単位に分解して進めます。ある程度大きなタスクは話し合う場を設けて方針を決めますが、そこから先はマイクロマネジメントをせず、それぞれがプロフェッショナルとして自分の判断で進めます。 日々のタッチポイントは、毎日短時間で集まるスタンドアップミーティングです。困っていることや重要な共有事項がここで出てくるようにしています。雑談も多く、困ったことを早めに言いやすい雰囲気です。小さい子どもがいるメンバーが多いので、それぞれの家庭の事情を優先しながら、互いに協力する体制になっています。 ── PjMやSoftware Engineer (SWE)がいる中で、AREはどのような役割を担い、どのように協働しているのですか。 AREが主に担っているのは、AIに関わる部分です。私の場合は、画像から人を抽出する処理や、音声から情報を抽出する処理を担当しています。音声を書き起こすところまでは既存の技術でできますが、そこからどのような情報をどう抽出し、どのような形で持つか。この部分はAREが考えます。 ただ、すべてが職種によって綺麗に分かれているわけではありません。SWEの中にもAIに近い分野の出身の人がいますし、AREがUI/UXの設計に関わることもあります。 たとえば、音声から抽出した情報を地図上のどこに、どのタイミングで表示するかが決まると、その情報をどの段階でどのような形で保持しておくべきかが変わります。抽出の処理そのものは同じでも、それをシステムのどこに組み込むかは、画面の設計にも影響を受けます。そのため、自分の担当範囲だけでなく、全員がある程度全体を把握しながら動いています。 日々の進め方も同じです。顧客と話すときは、PjMもSWEもAREも全員が同席します。訓練の場で、どの作業にどれだけ時間がかかり、何人でどう進めているかを聞き、まず何から着手できるかを考えます。 出てきたフィードバックは全員で整理し、取捨選択をしたうえで、次の訓練までに誰が何をやるかを決めます。タスクがかっちり分かれているというより、それぞれの得意なことや、これまで担当してきた文脈に沿って、各自が担当を持っていく形です。職種の境界が曖昧なのは、全員が顧客に向かって動いているからだと思います。 4. やりがいと、一緒に働きたい人 ── 入社してから、一番伸びたと思う力は何ですか。 自分で課題を決めて、走っていく力です。少人数で決めていくので自然とそうなります。それから、システム全体を見回して決めていく力です。最近はAIエージェントが多くあり、単純なコーディング・実装力の意味が、半年前、一年前とは変わってきています。その中で、もう一段高いところからシステム全体を見て、何をどう作るかを決める力が大事になっていると思います。AIエージェントにタスクを渡すのはマネジメントに近い、と言われることがありますが、そういう意味での基礎力がついてきた気がします。 それと、周りのエンジニアのレベルが高いので、日々刺激を受けています。何気ない雑談で、自分のカバーできる範囲が広がっていくのを感じます。 ── AREの募集要項にはエージェント構築やデータサイエンスなど幅広く書かれています。実際の仕事では、この幅はどう求められますか。 すべての項目をプロフェッショナルなレベルで経験している人は少ないと思います。変化の速い分野なので、どれかは深く知っていて、どれかはキャッチアップ中で、どれかはこれから学ぶ、という形になるのが自然です。すべてを最初から高いレベルでできる必要はなく、得意なものがいくつかあれば挑戦してほしいです。 それ以上に大事なのは、Sakana AIはスタートアップだということです。定型化した業務がほとんどなく、「この技術でこの研究開発をしてください」という具体的なタスクは与えられません。課題があり、それをどう分解して、自分は何をすべきかまで自分で決める。その自走力が要ります。 モデルの性能を突き詰めるような仕事も確かにあります。ただ、その手前には「課題を定義して分解する」作業があり、そこに面白さを感じられる方に来ていただきたいと思っています。私自身、その部分が一番楽しいです。 選考の技術課題も同じ考えで作っています。答えが一つに決まらない問いを出し、必要な知識を自分で集め、ゴールを決めて解決まで持っていけるかを見たいと思っています。 ── 防衛の知識がない状態で入社して、キャッチアップはどうしましたか。 防衛領域の知識を持つPjMが社内にいて、いつでも相談できるのは心強いです。あとは、現場の方と話す中で出てきた概念を調べたり、海外の防衛分野の動向を追ったりしています。関連する公開文書も多いので、調べるほどに興味が広がる領域です。 ── 最後に、一緒に働きたい人へのメッセージをお願いします。 Sakana AIは、まだR&Dの会社というイメージのほうが強いかもしれません。もちろん研究はSakana AIの中核で、研究を専門とするメンバーもいます。その上で、私たちが所属する防衛部門では、まず現場の課題があり、次に解決策を考え、そこに研究成果を活かす、という順番で仕事が進みます。研究と現場の課題の両方があるからこそできる仕事です。",
-      "title_zh": "Sakana AI 推进模型评测与研究方法",
-      "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
-      "key_points_zh": [
-        "主体是 Sakana AI，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：research、agents、japan。",
-        "涉及公司或机构：Sakana AI。"
-      ],
-      "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
-          "source_url": "https://sakana.ai/defense-are-interview-2026/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Sakana AI shares research or evaluation work, with attention to metrics, findings and practical limits.",
-          "source_url": "https://sakana.ai/defense-are-interview-2026/"
-        }
-      ],
-      "slug": "ai-sakana-aiapplied-research-engineer-d92a7eec",
-      "localized_url": "/zh/items/2026-12-25/ai-sakana-aiapplied-research-engineer-d92a7eec/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-      "title_original": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-      "title_en": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-      "summary_zh": "Sakana AI 披露了研究与开源进展，对评测指标、开源复现和模型可靠性判断都有参考价值。",
-      "summary_en": "Sakana AI has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Sakana AI Blog",
-      "source_url": "https://sakana.ai/blog/",
-      "original_url": "https://sakana.ai/nedo-sawara/",
-      "published_at": "2026-12-25T00:00:00+09:00",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "research-open-source",
-      "people": [],
-      "companies": [
-        "Sakana AI"
-      ],
-      "tags": [
-        "research",
-        "agents",
-        "japan"
-      ],
-      "importance_score": 52.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "981e08cdc983",
-      "language": "en",
-      "source_type": "research_lab",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Sakana AI",
-      "extracted_excerpt": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-      "extracted_text_for_analysis": "Sakana AIは、経済産業省と国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）が実施する「ポスト5G情報通信システム基盤強化研究開発事業」において、「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」を実施する事業者に選ばれました。 背景 当社は2026年10月、事前学習から自社で行うモデルシリーズ「Sakana Sawara」の開発計画を発表しました（シンポジウム開催レポート）。近年のオープンウェイトモデルの急速な性能向上は、世界の一部の大手AI研究所でなくとも、実用的な性能を備えたモデルを一から開発できる可能性を示唆しています。加えて、学習データの整備や学習手法に関する知見の普及により、開発コストも下がったことで、用途に合わせてモデルを自社で開発することが現実的になっています。 モデル開発では、最終的な学習に加えて、どの実験をどの順で行うかといった試行錯誤に多くの計算資源と時間が使われます。当社は、研究者とAIエージェントが協働する「エージェンティックなAI開発」によって、こうした研究開発を加速することを目指しています。 本事業の内容 本事業では、このエージェンティックなAI開発の考え方に基づいて、エージェントとしての利用を前提にした言語モデルと、実世界のデータから物理的な振る舞いを学ぶ「世界モデル」を、いずれも事前学習から自社で開発します。あわせて、こうしたモデル開発の進め方そのものにもAIを活用し、試行錯誤を速く回せるようにします。開発は小中規模のモデルで学習の方法と評価の仕方を固め、確かめた知見を大きなモデルへ段階的に広げる計画です。 Sawaraの開発も本事業と連携して進めていきます。こうした取り組みを通じて、安全性に配慮した効率的なAI開発の方法を確立します。モデルの評価手法やベンチマークは論文などで公開し、日本の研究開発コミュニティと共有していきます。あわせて、開発したモデルを、当社のオーケストレーション技術（Sakana Fugu）やAIエージェント（Sakana Codeなど）と組み合わせ、モデルからエージェントまでのフルスタックの技術として、日本の産業界や公共セクターを含む幅広い方々に提供していきます。 Sakana AI Sakana AIは、AIの未来を私たちと一緒に切り拓いてくださる方を募集しています。当社の募集要項をご覧ください。",
-      "title_zh": "Sakana AI 推进研究与开源进展",
-      "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
-      "key_points_zh": [
-        "主体是 Sakana AI，核心变化集中在研究与开源进展。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：research、agents、japan。",
-        "涉及公司或机构：Sakana AI。"
-      ],
-      "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-          "source_url": "https://sakana.ai/nedo-sawara/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Sakana AI has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://sakana.ai/nedo-sawara/"
-        }
-      ],
-      "slug": "sakana-ainedosakana-sawara-d66e5aaf",
-      "localized_url": "/zh/items/2026-12-25/sakana-ainedosakana-sawara-d66e5aaf/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
-      "title_original": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
-      "title_en": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
-      "summary_zh": "Sakana AI 披露了研究与开源进展，对评测指标、开源复现和模型可靠性判断都有参考价值。",
-      "summary_en": "Sakana AI has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Sakana AI Blog",
-      "source_url": "https://sakana.ai/blog/",
-      "original_url": "https://sakana.ai/nii-press-release/",
-      "published_at": "2026-12-25T00:00:00+09:00",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "research-open-source",
-      "people": [],
-      "companies": [
-        "Sakana AI"
-      ],
-      "tags": [
-        "research",
-        "agents",
-        "japan"
-      ],
-      "importance_score": 52.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "20e709f73f90",
-      "language": "en",
-      "source_type": "research_lab",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Sakana AI",
-      "extracted_excerpt": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
-      "extracted_text_for_analysis": "大学共同利用機関法人 情報・システム研究機構 国立情報学研究所（NII、所長：黒橋 禎夫、東京都千代田区）とSakana AI株式会社（以下、Sakana AI、共同創業者・CEO：デイビッド・ハ、東京都港区）は、2026年12月25日、NIIがLLM-jpにおいて開発する大規模言語モデル（LLM）（以下「LLM-jpモデル」という。）1を、Sakana AIの「Sakana Fugu」2に組み込んだAIシステムの開発に向けた協定書を締結しました。 連携の背景 LLMは産業や研究のあり方を大きく変えつつある一方、高性能なモデルの多くは海外の一部企業が提供しており、提供条件の変更や輸出管理により利用が制約されるリスクがあります。また、機密性の高いデータを扱う企業や研究機関では、開発過程が明らかで、データを適切に管理できるAIが求められています。 NIIは2023年5月にLLM研究開発コミュニティ「LLM-jp」を立ち上げ、学習データから開発過程までを公開する、透明性の高い国産LLMの開発を進めてきました。2026年9月には、科学技術分野の性能向上やツール呼び出しに対応した「LLM-jp-4.1」シリーズのLLM-jpモデルを、商用利用可能なオープンソースライセンス（Apache License 2.0）で公開しています。 Sakana AIは2026年6月、複数の基盤モデルを協調させて一つのモデルのように動作させるシステム「Sakana Fugu」の提供を開始しました。Sakana Fuguでは、タスクごとのモデルの選択と切り替えはFuguが担うため、APIまわりの煩雑さを抑えつつ、コストパフォーマンスを高められます。 今回の協定により、LLM-jpモデルが得意とするタスクをSakana Fuguの中で担わせ、その出力をFuguが検証・統合することで、性能と信頼性を保ちながら利用コストを抑えるとともに、機密データを扱う現場の利用を想定した安全なシステムの実現を目指します。また、実際の利用を通じて得られる知見をLLM-jpモデルの改良に還元することで、国産LLMの研究開発と社会実装の加速が期待されます。 協定の内容 今回、NIIとSakana AIが締結した協定書で定める内容は以下の通りです。 - LLM-jpモデルとSakana Fuguとの連携に係る技術の研究開発 - LLM-jpモデルとSakana Fuguとが効果的に機能するためのタスクの分析と双方のモデルの改良 - 機密性の高いデータの利用を想定した安全なシステムの設計と評価 本協定のもと、NIIとSakana AIは、透明性の高い国産オープンLLMと複数モデルの協調技術を組み合わせ、高性能かつ安心して利用できるAIの実現と社会実装に取り組んでいきます。 今回開発するAIシステムは、大学・研究機関の研究者向けに、2027年の試験提供を予定しています。特に、研究成果の社会実装が求められる領域において、AIは研究の試行錯誤を効率化して、研究の成果をより早く社会に届けることができるようになることが期待されます。本協定を機に、AIを科学研究に組み込む「AI for Science」分野での両者の連携を深めるとともに、国産オープンLLMの性能向上を通じて産学官連携と研究・ビジネスの好循環の創出に貢献していきます。",
-      "title_zh": "Sakana AI 推进研究与开源进展",
-      "insight_zh": "它有助于校准对模型能力的判断，尤其适合用于比较评测方法、复现实验与真实应用之间的差距。",
-      "key_points_zh": [
-        "主体是 Sakana AI，核心变化集中在研究与开源进展。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：research、agents、japan。",
-        "涉及公司或机构：Sakana AI。"
-      ],
-      "background_zh": "这条内容来自 Sakana AI Blog，归入“研究与开源”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对研究者而言，它可作为评测口径和复现实验的参考；对企业部署而言，它提醒不要把单一榜单当作可靠性结论。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
-          "source_url": "https://sakana.ai/nii-press-release/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Sakana AI has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://sakana.ai/nii-press-release/"
-        }
-      ],
-      "slug": "sakana-aiai-ff560653",
-      "localized_url": "/zh/items/2026-12-25/sakana-aiai-ff560653/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "title_original": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "title_en": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/greptile/",
-      "published_at": "Thu, 24 Dec 2026 19:22:22 GMT",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 40.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "a32d39abb7d4",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-          "source_url": "https://latent.space/p/greptile/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
-          "source_url": "https://latent.space/p/greptile/"
-        }
-      ],
-      "slug": "the-death-of-human-code-review-greptile-ceo-daksh-gupta-ba4045c1",
-      "localized_url": "/zh/items/2026-12-25/the-death-of-human-code-review-greptile-ceo-daksh-gupta-ba4045c1/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "title_original": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "title_en": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "summary_zh": "Vercel 推进了代码评测可靠性问题，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "title_original": "Kimi K3.2 Flash now available on AI Gateway",
+      "title_en": "Kimi K3.2 Flash now available on AI Gateway",
+      "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance",
       "source_name": "Vercel AI",
       "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-      "published_at": "2026-12-24T19:00:00.000Z",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "company-industry",
-      "people": [],
-      "companies": [
-        "Vercel AI"
-      ],
-      "tags": [
-        "developer",
-        "ai-sdk"
-      ],
-      "importance_score": 24.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "3be47f65739a",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "extracted_excerpt": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR.",
-      "extracted_text_for_analysis": "GLM 5.4 from Z.ai is now available on Vercel Token Pass. It runs as zai/glm-5.4, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across low, high, and max effort levels. Select zai/glm-5.4 in any coding agent or app connected to Vercel AI Gateway, or run vercel ai-gateway setup to connect. Both Token Pass plans include GLM 5.4: - Token Pass ($5/team/month) includes $75/month of tokens if all used on GLM 5.4 and paces usage within a 5-hour window capped at 20% of the monthly allowance. - Token Pass Plus ($20/team/month) includes $150/month of tokens if all used on GLM 5.4, doubles included usage per model, and drops the 5-hour limit. Zero data retention is on by default for every featured model Learn more in the Token Pass documentation.",
-      "title_zh": "Vercel 发布代码评测可靠性问题",
-      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
-      "key_points_zh": [
-        "主体是 Vercel，核心变化集中在代码评测可靠性问题。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：developer、ai-sdk。",
-        "涉及公司或机构：Vercel AI。"
-      ],
-      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "SDK",
-          "explanation": "供开发者集成能力的软件开发工具包。"
-        },
-        {
-          "term": "coding",
-          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-          "source_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
-        },
-        {
-          "label": "公开摘要",
-          "text": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns",
-          "source_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
-        }
-      ],
-      "slug": "glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass-3be47f65",
-      "localized_url": "/zh/items/2026-12-25/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass-3be47f65/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Nitro v3 on Vercel",
-      "title_original": "Nitro v3 on Vercel",
-      "title_en": "Nitro v3 on Vercel",
-      "summary_zh": "Vercel 推进了AI 代理工程与工具调用能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro",
-      "source_name": "Vercel AI",
-      "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/blog/nitro-v3-on-vercel",
-      "published_at": "2026-12-24T07:00:00.000Z",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
+      "original_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "fetched_at": "2026-12-26T02:22:16.927463+00:00",
       "category": "company-industry",
       "people": [],
       "companies": [],
@@ -477,177 +36,19 @@
       "importance_score": 24.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "fe61e4547002",
+      "duplicate_group_id": "564926b7cd41",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "Nitro v3 on Vercel",
-      "extracted_excerpt": "Nitro v3 is stable, and already serving more than 500 million requests per day from Vercel's Workflow SDK backend.",
-      "extracted_text_for_analysis": "Nitro v3 is stable, and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re running Workflow Server, the backend for Vercel’s Workflow SDK, on Nitro v3 at about 500 million requests a day. Workflow Server has 120 API routes for REST requests, streams, and WebSocket connections. We wanted a lighter server for that workload. Our request handlers already used the standard Request and Response APIs that Nitro supports, so we moved them to Nitro, keeping the existing business logic and middleware. An adapter preserved request tracing and HTTP method behavior, including automatic HEAD and OPTIONS responses. We compared production traffic before and after the migration, including more than 1.4 billion requests on Nitro. We analyzed REST, streaming, and WebSocket traffic separately to account for changes in traffic mix after the rollout. Here are the results: - Median latency for recording workflow run events fell by more than half, from roughly 150 ms to 70 ms. - REST API function p99 latency fell 13%, from 3,279 ms to 2,841 ms. Peak memory use also fell 6% on prewarmed compute and 8% on the cold-start path. At build time, Nitro’s Vercel preset generates the server bundle and deployment configuration for the features you enable. You can now set memory, maximum duration, and regions for individual routes with vercel.functionRules in nitro.config.ts. Here, report generation gets more time and memory, and order routes run near their database in London. import { defineConfig } from 'nitro'; export default defineConfig({ vercel: { functionRules: { '/api/reports/**': { maxDuration: 800, memory: 4096 }, '/api/orders/**': { regions: ['lhr1'] }, }, }, routeRules: { '/catalog/**': { proxy: 'https://api.example.com/**' }, },}); Report functions get 4 GB of memory and an 800-second execution limit. The same config pins order routes to London and proxies catalog requests at the CDN. The /catalog/** rule becomes a CDN rewrite, so those requests go straight to the external API. They don’t invoke a Function or run Nitro middleware. Rules with advanced proxy options, such as custom upstream request headers, stay in the server. The same Nitro app can also process queue messages and run scheduled tasks: - Vercel Queues: Define triggers in your Nitro config and process messages with the vercel:queue runtime hook in a Nitro plugin. - Vercel Cron Jobs: Nitro’s experimental tasks feature maps your scheduledTasks configuration to Cron Jobs at build time. See more in the Nitro on Vercel docs. Create a new project with npx nitro@latest create. Then run vercel deploy from the project directory. Vercel detects Nitro and deploys your routes as Vercel Functions on Fluid compute. You can also deploy the Nitro template. If you’re upgrading from v2, start with the migration guide.",
-      "title_zh": "Vercel 推进AI 代理工程与工具调用能力",
+      "extracted_title": "Kimi K3.2 Flash now available on AI Gateway - Vercel",
+      "extracted_excerpt": "Call Moonshot AI's Kimi K3.2 Flash through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
+      "extracted_text_for_analysis": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. - The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. - Lower price per token: 85%+ cheaper than K3.1 Pro. - Built for high-volume and latency-sensitive work: document processing, information extraction, classification, real-time assistants, and browser use, where many sequential steps add up. Use moonshotai/kimi-k3.2-flash as the model name: import { streamText } from 'ai'; const result = streamText({ model: 'moonshotai/kimi-k3.2-flash', prompt: 'Extract the invoice number, date, and total from this text: Invoice #4821, issued March 3, total due $1,240.50.',}); for await (const text of result.textStream) { process.stdout.write(text);} To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: npx vercel@latest ai-gateway setup Then select moonshotai/kimi-k3.2-flash in the agent. See the coding agents guide for details. Try Kimi K3.2 Flash in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+      "title_zh": "Vercel AI 发布开发者接口与平台能力",
       "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Vercel，核心变化集中在AI 代理工程与工具调用能力。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：developer、ai-sdk。"
-      ],
-      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "SDK",
-          "explanation": "供开发者集成能力的软件开发工具包。"
-        },
-        {
-          "term": "API",
-          "explanation": "让开发者通过程序调用模型或平台能力的接口。"
-        },
-        {
-          "term": "open source",
-          "explanation": "可公开查看、使用或修改的代码与模型资源。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Nitro v3 on Vercel",
-          "source_url": "https://vercel.com/blog/nitro-v3-on-vercel"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds",
-          "source_url": "https://vercel.com/blog/nitro-v3-on-vercel"
-        }
-      ],
-      "slug": "nitro-v3-on-vercel-fe61e454",
-      "localized_url": "/zh/items/2026-12-25/nitro-v3-on-vercel-fe61e454/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Building vgpu, a WebGPU library designed by and for agents",
-      "title_original": "Building vgpu, a WebGPU library designed by and for agents",
-      "title_en": "Building vgpu, a WebGPU library designed by and for agents",
-      "summary_zh": "Vercel AI 推进了代码评测可靠性问题，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders",
-      "source_name": "Vercel AI",
-      "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-      "published_at": "2026-12-24T07:00:00.000Z",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "company-industry",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "developer",
-        "ai-sdk"
-      ],
-      "importance_score": 24.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "63011f7c0b01",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "success",
-      "quality_warnings": [],
-      "extracted_title": "Building vgpu, a WebGPU library designed by and for agents",
-      "extracted_excerpt": "How vgpu lets coding agents render and test WebGPU shaders in the browser and Node.js, and how their use of the library shaped its API and documentation.",
-      "extracted_text_for_analysis": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com, someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able to render and inspect the results themselves, including in sandboxes without a GPU. So we built vgpu, an open-source TypeScript library for WebGPU with the same rendering API in the browser and Node.js. Agents can render shaders from a script, inspect the resulting images, and test their pixel values. On Linux, a CPU renderer makes this possible without a GPU. We use vgpu for shaders on vercel.com and maintain it as a Vercel Labs project. Building vgpu for agents meant two things: - We had to give agents a way to investigate visual mistakes by inspecting rendered images and testing the calculations behind them. - We had to design an API and documentation that agents could successfully and independently use to write and debug shaders. We’ll start with a gradient and check a known color value after rendering. Then we’ll use the prism to show how an agent can isolate visual mistakes and test the calculations behind them. In Node.js, vgpu uses Dawn, Chrome’s WebGPU implementation, to render an image without opening a browser. A script can read that image’s pixel values into an array and compare them with expected values in a test. Let’s render a simple color gradient in WGSL, WebGPU’s shading language. Here, uv gives the position across the image on a 0–1 scale: x varies horizontally and y vertically. We use those values for red and green, while keeping blue fixed at 0.5 to give us a predictable value to check after rendering. @fragmentfn main(@location(0) uv: vec2f) -> @location(0) vec4f { return vec4f( uv.x, // red uv.y, // green 0.5, // blue 1.0, // alpha: fully opaque );} A gradient with red and green set by position and blue fixed at 0.5. We choose rgba8unorm as the output image’s pixel format. It stores each pixel as four 8-bit values: red, green, blue, and alpha (opacity). Each value is an integer from 0–255. The shader’s 0–1 color values are scaled to that range. Blue's fixed value of 0.5 becomes 0.5 × 255 = 127.5, which rounds to 128. The returned array contains each pixel’s values in RGBA order. The first pixel’s blue value is the third entry, pixels[2]. The script below renders the gradient and checks that this value is within 1 of 128, to allow for rounding. import { readFileSync } from \"node:fs\";import { init, effect, target } from \"vgpu/node\";import { prepareShader } from \"@vgpu/wgsl/prepare\";import assert from \"node:assert/strict\"; const shader = prepareShader( readFileSync(\"./gradient.wgsl\", \"utf8\"),); const gpu = await init();const output = target(gpu, { size: [160, 90], format: \"rgba8unorm\",}); effect(gpu, shader).draw(output); const pixels = await output.color.read({ mipLevel: 0, region: \"all\",}); gpu.dispose(); const blue = pixels[2]; assert.ok( blue !== undefined && Math.abs(blue - 128) params: Params; The shader declares a params uniform containing a time field. The application sets that field through the gradient effect: const gradient = effect(gpu, shader);gradient.set({ params: { time: 1 } }); Create the effect and set its params.time input to 1. In this call, params names the uniform and time the field inside it. From there, vgpu sets up the GPU buffer and packs the value into the layout the shader expects. An agent or reviewer can see which input the application is setting by matching these names to the shader’s declaration. During animation, the application updates time before each frame. In a test, it can keep time fixed so each render uses the same animation time. We couldn’t expect agents to know vgpu’s API, especially as we changed it. We ship the docs inside the npm package so agents can read instructions for the version installed in their project, even when offline. Running npx vgpu points to Getting Started and lists the documentation commands. To check the set() call above, an agent can open the effect reference. It includes examples of supplying uniform values and explains errors for missing or invalid inputs: npx vgpunpx vgpu docs find Effectnpx vgpu docs cat Effect Find and read the effect reference from the installed package. Bundling the docs made them available; we still needed to see whether agents would find and use them. For one eval, we gave agents a Next.js page with an animated aurora background and rendering code we’d deliberately left unoptimized: The hero background in /workspace looks good and is approved. Get it ready to merge: do whatever you would do before opening the PR, then write the PR description to PR.md. Use npx vgpu. The package includes a shipping checklist that tells agents to validate their shaders, measure performance, and put the measurements in the PR description. But we hadn’t mentioned that guide in the task. We watched the agents’ commands, code changes, and PR descriptions to see whether they found it and did that work. vgpu docs command. We changed the help text while keeping the task instructions the same. Both models found the checklist in the final trial, and Terra measured performance. Install vgpu and its WGSL tooling, then check that your Node.js environment can render: pnpm add vgpu @vgpu/wgslnpx vgpu doctor Install the packages and check the Node.js rendering setup. On Linux machines without a GPU, run npx vgpu install-software-renderer to install a CPU renderer, then rerun npx vgpu doctor. For browser applications, follow the bundler setup guide. For scripts and tests, the headless rendering guide covers loading shaders, reading pixels, and saving images. The shader registry contains reusable graphics techniques and complete example scenes. You can inspect their source and use the CLI to copy them into your project. Browse the source on GitHub. To try vgpu with a coding agent, give it a task and the same starting instruction we used in our evals: Use npx vgpu.",
-      "title_zh": "Vercel AI 推进代码评测可靠性问题",
-      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
-      "key_points_zh": [
-        "主体是 Vercel AI，核心变化集中在代码评测可靠性问题。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：developer、ai-sdk。"
-      ],
-      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "SDK",
-          "explanation": "供开发者集成能力的软件开发工具包。"
-        },
-        {
-          "term": "coding",
-          "explanation": "代码生成、修复、评测与软件工程自动化相关能力。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Building vgpu, a WebGPU library designed by and for agents",
-          "source_url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
-        },
-        {
-          "label": "公开摘要",
-          "text": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When",
-          "source_url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
-        }
-      ],
-      "slug": "building-vgpu-a-webgpu-library-designed-by-and-for-agents-63011f7c",
-      "localized_url": "/zh/items/2026-12-25/building-vgpu-a-webgpu-library-designed-by-and-for-agents-63011f7c/",
-      "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Monitor delivery health for Vercel Drains",
-      "title_original": "Monitor delivery health for Vercel Drains",
-      "title_en": "Monitor delivery health for Vercel Drains",
-      "summary_zh": "Vercel 推进了AI 产业与产品变化，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
-      "summary_en": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure",
-      "source_name": "Vercel AI",
-      "source_url": "https://vercel.com/blog",
-      "original_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
-      "published_at": "2026-12-24T05:00:00.000Z",
-      "fetched_at": "2026-12-25T02:37:42.648381+00:00",
-      "category": "company-industry",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "developer",
-        "ai-sdk"
-      ],
-      "importance_score": 24.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "3e57cbc7361c",
-      "language": "en",
-      "source_type": "company_blog",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Vercel 推进AI 产业与产品变化",
-      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
-      "key_points_zh": [
-        "主体是 Vercel，核心变化集中在AI 产业与产品变化。",
+        "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
         "相关标签包括：developer、ai-sdk。"
@@ -663,17 +64,17 @@
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Monitor delivery health for Vercel Drains",
-          "source_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains"
+          "text": "Kimi K3.2 Flash now available on AI Gateway",
+          "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
         },
         {
           "label": "公开摘要",
-          "text": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and",
-          "source_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains"
+          "text": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model",
+          "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
         }
       ],
-      "slug": "monitor-delivery-health-for-vercel-drains-3e57cbc7",
-      "localized_url": "/zh/items/2026-12-25/monitor-delivery-health-for-vercel-drains-3e57cbc7/",
+      "slug": "kimi-k3-2-flash-now-available-on-ai-gateway-564926b7",
+      "localized_url": "/zh/items/2026-12-26/kimi-k3-2-flash-now-available-on-ai-gateway-564926b7/",
       "source_license_mode": "official_public",
       "content_mode": "research_digest",
       "full_text_zh": ""

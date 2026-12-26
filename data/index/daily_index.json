@@ -1,7 +1,91 @@
 {
-  "updated_at": "2026-12-25T02:37:44.079666+00:00",
-  "count": 190,
+  "updated_at": "2026-12-26T02:22:17.524501+00:00",
+  "count": 191,
   "briefs": [
+    {
+      "date": "2026-12-26",
+      "title_zh": "AI 新闻简报 · 2026-12-26",
+      "title_en": "English AI News Brief · 2026-12-26",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 151 条，入选 1 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 151 previously displayed items excluded, and 1 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 151,
+      "selected_count": 1,
+      "categories": [
+        "company-industry"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业"
+      },
+      "items": [
+        {
+          "title": "Kimi K3.2 Flash now available on AI Gateway",
+          "title_original": "Kimi K3.2 Flash now available on AI Gateway",
+          "title_en": "Kimi K3.2 Flash now available on AI Gateway",
+          "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+          "published_at": "2026-12-25T00:00:00.000Z",
+          "fetched_at": "2026-12-26T02:22:16.927463+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "564926b7cd41",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "Kimi K3.2 Flash now available on AI Gateway - Vercel",
+          "extracted_excerpt": "Call Moonshot AI's Kimi K3.2 Flash through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
+          "extracted_text_for_analysis": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. - The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. - Lower price per token: 85%+ cheaper than K3.1 Pro. - Built for high-volume and latency-sensitive work: document processing, information extraction, classification, real-time assistants, and browser use, where many sequential steps add up. Use moonshotai/kimi-k3.2-flash as the model name: import { streamText } from 'ai'; const result = streamText({ model: 'moonshotai/kimi-k3.2-flash', prompt: 'Extract the invoice number, date, and total from this text: Invoice #4821, issued March 3, total due $1,240.50.',}); for await (const text of result.textStream) { process.stdout.write(text);} To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: npx vercel@latest ai-gateway setup Then select moonshotai/kimi-k3.2-flash in the agent. See the coding agents guide for details. Try Kimi K3.2 Flash in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+          "title_zh": "Vercel AI 发布开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "Kimi K3.2 Flash now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model",
+              "source_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "kimi-k3-2-flash-now-available-on-ai-gateway-564926b7",
+          "localized_url": "/zh/items/2026-12-26/kimi-k3-2-flash-now-available-on-ai-gateway-564926b7/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2026-12-25",
       "title_zh": "AI 新闻简报 · 2026-12-25",
