@@ -1,363 +1,81 @@
 {
-  "date": "2027-01-01",
-  "title_zh": "AI 新闻简报 · 2027-01-01",
-  "title_en": "English AI News Brief · 2027-01-01",
-  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 147 条，入选 5 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
-  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 147 previously displayed items excluded, and 5 selected items. Chinese pages link to internal research digests while preserving original source links.",
+  "date": "2027-01-02",
+  "title_zh": "AI 新闻简报 · 2027-01-02",
+  "title_en": "English AI News Brief · 2027-01-02",
+  "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 151 条，入选 1 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+  "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 151 previously displayed items excluded, and 1 selected items. Chinese pages link to internal research digests while preserving original source links.",
   "source_count": 181,
   "candidate_count": 152,
-  "skipped_history_count": 147,
-  "selected_count": 5,
+  "skipped_history_count": 151,
+  "selected_count": 1,
   "categories": [
-    "models-products",
-    "podcasts-interviews"
+    "company-industry"
   ],
   "category_labels_zh": {
-    "models-products": "模型与产品",
-    "podcasts-interviews": "访谈与播客"
+    "company-industry": "公司与产业"
   },
   "items": [
     {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "title_original": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "title_en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary_zh": "Hugging Face Blog 更新了AI 代理工程与工具调用能力，关键在于模型能力、部署成本、权限控制或开发者工作流的实际变化。",
-      "summary_en": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-      "source_name": "Hugging Face Blog",
-      "source_url": "https://huggingface.co/blog",
-      "original_url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "published_at": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2027-01-01T02:46:31.101191+00:00",
-      "category": "models-products",
+      "title": "River-1-Base now available on AI Gateway",
+      "title_original": "River-1-Base now available on AI Gateway",
+      "title_en": "River-1-Base now available on AI Gateway",
+      "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+      "summary_en": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it",
+      "source_name": "Vercel AI",
+      "source_url": "https://vercel.com/blog",
+      "original_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "published_at": "2027-01-01T00:00:00.000Z",
+      "fetched_at": "2027-01-02T02:43:07.520709+00:00",
+      "category": "company-industry",
       "people": [],
       "companies": [],
       "tags": [
-        "open-source",
-        "models",
-        "developer"
+        "developer",
+        "ai-sdk"
       ],
-      "importance_score": 44.0,
+      "importance_score": 24.0,
       "freshness_score": 72.0,
       "credibility_score": 90.0,
-      "duplicate_group_id": "5ad9c8e16bd3",
+      "duplicate_group_id": "be52d4d70c14",
       "language": "en",
       "source_type": "company_blog",
       "translation_status": "fallback",
       "extraction_status": "success",
       "quality_warnings": [],
-      "extracted_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "extracted_excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "extracted_text_for_analysis": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs. Try it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required. Back in June, we introduced Agentic Resource Discovery alongside hf discover, giving agents a standard way to search for MCP servers, Agent Skills, and Spaces at runtime rather than hardcoding every capability in a config file or crowding thousands of tool descriptions into the context window. ARD reaches 1.0, stabilizing the protocol around three core pieces: - One entry model with AI Catalog (ai-catalog.json). Every ARD entry—and every search result—is now a standard AI Catalog entry (/.well-known/ai-catalog.json), sharing publisher-bound urn:air identifiers, semantic multi-version resolution, and trustManifests for contributor identity, provenance, and compliance attestations. - Open vocabularies via JSON-LD (@context). Entries keep a compact default envelope while letting domains attach typed metadata—such as okf:* fields for statistical tables and financial concepts—that registries can index and filter on without changing the core specification. - Built-in federation with provenance. Registries expose a simple HTTP POST /search baseline and can federate queries across upstream services while preserving source attribution and keeping credentials scoped to each boundary. Because ARD envelopes are keyed by media type, the exact same discovery layer that surfaces an MCP server or an Agent Skill can also surface a dataset. That's where OKF (the Open Knowledge Format) comes in: if MCP describes tools and Skills describe instructions, OKF describes data—what a variable measures, its units and caveats, where it comes from, and how to query it—in plain Markdown and frontmatter that language models read naturally. To put ARD 1.0 and OKF to work together, we're making Banyan, which was first published at banyan.neuralweb.dev available on Hugging Face, and federating Hugging Face's existing Discover endpoint with it so agents can search across tools, skills, and open data in one place. With Banyan connected, ask your agent a question—without giving it any SEC or World Bank connectors, custom prompts, or pre-configured API docs: Did Apple spend more on R&D in 2023 than the whole of Spain? Using Banyan's search_datasets tool (backed by ARD 1.0 search), the agent looks up Apple's research and development expense, R&D expenditure as a share of GDP, and GDP in current US dollars. Instead of returning a scraped web page or a pre-chunked passage, Banyan returns the matching OKF data records—concise variable cards paired with source-level access templates and caveats: --- type: Financial Statement Concept title: Research and Development Expense — SEC EDGAR description: Amount of expense for research and development. Includes cost for computer software product to be sold, leased, or otherwise marketed... source: ./_access.md taxonomy: us-gaap concept: ResearchAndDevelopmentExpense periodType: duration unit: currency representativeQueries: - What is the total expense for research and development? - Can you tell me the amount spent on research and development this period? --- Reports `us-gaap:ResearchAndDevelopmentExpense` (duration) per company, by fiscal period, from SEC XBRL filings: GET https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:0>10}/us-gaap/{concept}.json Caveats (from sec-edgar/_access.md): - Zero-pad `cik` to 10 digits (`{cik:0>10}`) after resolving ticker via company_tickers.json. - Do not rely on `frame` (`CY `) for non-calendar fiscal years; select `10-K` / `20-F` filings (~350–380 day duration) and read the fiscal year from `end[:4]`. With the exact concept name, URL template, and filing caveats in hand—plus the corresponding OKF cards for the World Bank's GB.XPD.RSDV.GD.ZS and NY.GDP.MKTP.CD indicators—the agent calls the original publishers directly: GET https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/ResearchAndDevelopmentExpense.json GET https://api.worldbank.org/v2/country/ESP/indicator/GB.XPD.RSDV.GD.ZS;NY.GDP.MKTP.CD?format=json&source=2&date=2020:2023&per_page=1000 And synthesizes the answer: Apple's R&D expense for fiscal 2023 (year ended 2023-09-30) was $29.915B from its 10-K at the SEC. Spain's 2023 R&D expenditure was 1.49% of a $1,619B GDP—about $24.2B—from the World Bank WDI. So yes, by roughly $5.7B. Nothing about the SEC or the World Bank had to be hardcoded into the agent. Banyan is retrieval-augmented generation, except what gets retrieved is a description of a data source rather than a passage of text—the agent still goes straight to the publisher for live numbers. Even frontier models that can hunt down public data with a shell and an internet connection routinely burn turns rediscovering unfamiliar schemas from scratch. On one of our test questions about sled-dog populations in Greenland, a frontier model went straight to Statistics Greenland, checked \"farm animals\", came up empty, and spent extra turns exploring before finding the table filed under \"tourism\". Handing the model the right OKF record skips that guesswork. For smaller open-weight models, the effect is even more pronounced. Knowledge of which publisher holds which indicator, under what table code and API convention, no longer needs to sit inside model weights—and adding new data sources requires zero retraining. Across 18 multi-step public-data questions (five runs per model, 720 attempts per setup), giving agents live discovery cut average wall time by 65% (130.8s to 45.9s), agent context and output tokens by 56% (41.2k to 18.3k uncached + output tokens, and 83% fewer cumulative input tokens across turns), and average inference cost by 50% (4.30¢ to 2.15¢, including discovery inference)—while matching or improving accuracy on every model tested. Looking at the OKF snippet above makes another finding easy to understand: at Banyan's current size, if you sync the huggingface/banyan-okf bucket straight to disk and let a coding agent access the directory, it already works remarkably well. Because OKF records are plain, self-contained Markdown files, even simple file search gets agents to the right API fast. Wrapping OKF in an ARD 1.0 service solves everything that breaks once you move past a single local directory: - Catalogs grow, and not every agent has a filesystem. Syncing hundreds of thousands of files to every machine turns into hosts.txt before DNS—and assistants in browsers, mobile apps, or remote MCP",
-      "title_zh": "Hugging Face 推进AI 代理工程与工具调用能力",
-      "insight_zh": "这条动态的价值不只在发布本身，而在于 Hugging Face 如何把模型能力转成可部署、可计费、可管理的产品能力。",
+      "extracted_title": "River-1-Base now available on AI Gateway - Vercel",
+      "extracted_excerpt": "Call River AI's River-1-Base through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request.",
+      "extracted_text_for_analysis": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and long documents. - Sparse mixture of experts: each layer routes a token to 16 of its 1,536 experts, and about 235B parameters sit in Engram lookup tables that improve recall with little added compute. - Compute-efficient training: River says it outperforms models trained with 2x to 10x more compute. - Open weights from a US lab: River AI developed the model in the United States and released the weights on Hugging Face. River-1-Base has no instruction tuning, so it continues the text you send rather than following instructions. Start a document or function and let the model finish it. It does not support tool calling, structured outputs, image input, or reasoning. Output stops at 16 tokens unless you set a maximum, and a stop sequence keeps it from running past the answer. Set providerOptions.river.logprobs to get token log probabilities. Use river/river-1-base as the model name: import { streamText } from 'ai'; const result = streamText({ model: 'river/river-1-base', prompt: 'The prime numbers below 20 are 2, 3, 5,',}); for await (const text of result.textStream) { process.stdout.write(text);} Try River-1-Base in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+      "title_zh": "Vercel AI 发布开发者接口与平台能力",
+      "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
       "key_points_zh": [
-        "主体是 Hugging Face，核心变化集中在AI 代理工程与工具调用能力。",
+        "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
         "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
         "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：open-source、models、developer。"
+        "相关标签包括：developer、ai-sdk。"
       ],
-      "background_zh": "这条内容来自 Hugging Face Blog，归入“模型与产品”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "对开发者而言，重点是接口、成本、上下文能力和工具链兼容性；对企业而言，重点是权限、审计、稳定性和实际 ROI。",
+      "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+      "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
       "terms_zh": [
         {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
+          "term": "SDK",
+          "explanation": "供开发者集成能力的软件开发工具包。"
         }
       ],
       "evidence_zh": [
         {
           "label": "原始来源",
-          "text": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-          "source_url": "https://huggingface.co/blog/agentic-resource-discovery"
+          "text": "River-1-Base now available on AI Gateway",
+          "source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
         },
         {
           "label": "公开摘要",
-          "text": "Hugging Face Blog has an AI update relevant to product, industry or technical direction.",
-          "source_url": "https://huggingface.co/blog/agentic-resource-discovery"
+          "text": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native",
+          "source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
         }
       ],
-      "slug": "agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-5ad9c8e1",
-      "localized_url": "/zh/items/2027-01-01/agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-5ad9c8e1/",
+      "slug": "river-1-base-now-available-on-ai-gateway-be52d4d7",
+      "localized_url": "/zh/items/2027-01-02/river-1-base-now-available-on-ai-gateway-be52d4d7/",
       "source_license_mode": "official_public",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
-      "title_original": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
-      "title_en": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
-      "summary_zh": "Lex Fridman Podcast 的新访谈把焦点放在政府与国家安全合作原则，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more",
-      "source_name": "Lex Fridman Podcast",
-      "source_url": "https://lexfridman.com/podcast/",
-      "original_url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
-      "published_at": "Thu, 31 Dec 2026 23:31:18 +0000",
-      "fetched_at": "2027-01-01T02:46:31.101191+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "interview",
-        "agi",
-        "research"
-      ],
-      "importance_score": 40.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "d0fc8c7c7f40",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Lex Fridman Podcast 讨论政府与国家安全合作原则",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Lex Fridman Podcast，核心变化集中在政府与国家安全合作原则。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：interview、agi、research。"
-      ],
-      "background_zh": "这条内容来自 Lex Fridman Podcast，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
-          "source_url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier"
-        },
-        {
-          "label": "公开摘要",
-          "text": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems",
-          "source_url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier"
-        }
-      ],
-      "slug": "508-ai-breaking-cryptography-encryption-security-hacking-spying-privacy-cdef90f5",
-      "localized_url": "/zh/items/2027-01-01/508-ai-breaking-cryptography-encryption-security-hacking-spying-privacy-cdef90f5/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "title_original": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "title_en": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/2026-recap/",
-      "published_at": "Thu, 31 Dec 2026 21:37:40 GMT",
-      "fetched_at": "2027-01-01T02:46:31.101191+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 40.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "36bb13ccfdd5",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-          "source_url": "https://latent.space/p/2026-recap/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz",
-          "source_url": "https://latent.space/p/2026-recap/"
-        }
-      ],
-      "slug": "creating-luck-and-latent-space-ft-gergely-orosz-and-2026-greatest-hits-y-b0884786",
-      "localized_url": "/zh/items/2027-01-01/creating-luck-and-latent-space-ft-gergely-orosz-and-2026-greatest-hits-y-b0884786/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-      "title_original": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-      "title_en": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-      "summary_zh": "Latent Space 的新访谈把焦点放在行业访谈中的判断与经验，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-      "published_at": "Thu, 31 Dec 2026 06:33:49 GMT",
-      "fetched_at": "2027-01-01T02:46:31.101191+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 40.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "e0dbd7b60689",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Latent Space 讨论行业访谈中的判断与经验",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Latent Space，核心变化集中在行业访谈中的判断与经验。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-          "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-          "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
-        }
-      ],
-      "slug": "ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-cbb13dcd",
-      "localized_url": "/zh/items/2027-01-01/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-cbb13dcd/",
-      "source_license_mode": "summary_only",
-      "content_mode": "research_digest",
-      "full_text_zh": ""
-    },
-    {
-      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-      "title_original": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-      "title_en": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-      "summary_zh": "Claude 的新访谈把焦点放在模型评测与研究方法，适合观察 AI 产品负责人、创业者和研究者如何判断下一阶段应用边界。",
-      "summary_en": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-      "source_name": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "original_url": "https://latent.space/p/ainews-grok-5/",
-      "published_at": "Fri, 01 Jan 2027 02:03:22 GMT",
-      "fetched_at": "2027-01-01T02:46:31.101191+00:00",
-      "category": "podcasts-interviews",
-      "people": [],
-      "companies": [],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-engineering"
-      ],
-      "importance_score": 40.0,
-      "freshness_score": 72.0,
-      "credibility_score": 90.0,
-      "duplicate_group_id": "44ad8013e6c9",
-      "language": "en",
-      "source_type": "podcast",
-      "translation_status": "fallback",
-      "extraction_status": "partial",
-      "quality_warnings": [
-        "metadata_only_source"
-      ],
-      "extracted_title": "",
-      "extracted_excerpt": "",
-      "extracted_text_for_analysis": "",
-      "title_zh": "Claude 讨论模型评测与研究方法",
-      "insight_zh": "访谈类内容的意义在于暴露一线建设者的真实取舍，可补足正式公告中过于简化的产品叙事。",
-      "key_points_zh": [
-        "主体是 Claude，核心变化集中在模型评测与研究方法。",
-        "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
-        "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
-        "相关标签包括：llm、agents、ai-engineering。"
-      ],
-      "background_zh": "这条内容来自 Latent Space，归入“访谈与播客”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
-      "impact_zh": "它更适合用作趋势判断材料，而不是单独作为事实依据；关键是和正式公告、产品文档及开源实现交叉验证。",
-      "terms_zh": [
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        },
-        {
-          "term": "AI Agent",
-          "explanation": "能够调用工具、拆解任务并持续执行的 AI 系统。"
-        }
-      ],
-      "evidence_zh": [
-        {
-          "label": "原始来源",
-          "text": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-          "source_url": "https://latent.space/p/ainews-grok-5/"
-        },
-        {
-          "label": "公开摘要",
-          "text": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-          "source_url": "https://latent.space/p/ainews-grok-5/"
-        }
-      ],
-      "slug": "ainews-grok-5-beats-neon-puts-spacexsi-back-on-the-frontier-3-overall-1-46ef7cd5",
-      "localized_url": "/zh/items/2027-01-01/ainews-grok-5-beats-neon-puts-spacexsi-back-on-the-frontier-3-overall-1-46ef7cd5/",
-      "source_license_mode": "summary_only",
       "content_mode": "research_digest",
       "full_text_zh": ""
     }

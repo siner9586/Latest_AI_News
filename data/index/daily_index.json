@@ -1,7 +1,91 @@
 {
-  "updated_at": "2027-01-01T02:46:31.635939+00:00",
-  "count": 197,
+  "updated_at": "2027-01-02T02:43:08.091774+00:00",
+  "count": 198,
   "briefs": [
+    {
+      "date": "2027-01-02",
+      "title_zh": "AI 新闻简报 · 2027-01-02",
+      "title_en": "English AI News Brief · 2027-01-02",
+      "overview_zh": "本期从 181 个结构化来源中生成，候选 152 条，跨期排除历史已展示 151 条，入选 1 条。首页标题进入站内中文研究页，原始来源在详情页保留，可追溯、不伪造、不绕过付费墙。",
+      "overview_en": "This brief is generated from 181 structured sources with 152 candidates, 151 previously displayed items excluded, and 1 selected items. Chinese pages link to internal research digests while preserving original source links.",
+      "source_count": 181,
+      "candidate_count": 152,
+      "skipped_history_count": 151,
+      "selected_count": 1,
+      "categories": [
+        "company-industry"
+      ],
+      "category_labels_zh": {
+        "company-industry": "公司与产业"
+      },
+      "items": [
+        {
+          "title": "River-1-Base now available on AI Gateway",
+          "title_original": "River-1-Base now available on AI Gateway",
+          "title_en": "River-1-Base now available on AI Gateway",
+          "summary_zh": "Vercel AI 推进了开发者接口与平台能力，需要关注它对 AI 产品落地、企业采用和产业竞争节奏的影响。",
+          "summary_en": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it",
+          "source_name": "Vercel AI",
+          "source_url": "https://vercel.com/blog",
+          "original_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+          "published_at": "2027-01-01T00:00:00.000Z",
+          "fetched_at": "2027-01-02T02:43:07.520709+00:00",
+          "category": "company-industry",
+          "people": [],
+          "companies": [],
+          "tags": [
+            "developer",
+            "ai-sdk"
+          ],
+          "importance_score": 24.0,
+          "freshness_score": 72.0,
+          "credibility_score": 90.0,
+          "duplicate_group_id": "be52d4d70c14",
+          "language": "en",
+          "source_type": "company_blog",
+          "translation_status": "fallback",
+          "extraction_status": "success",
+          "quality_warnings": [],
+          "extracted_title": "River-1-Base now available on AI Gateway - Vercel",
+          "extracted_excerpt": "Call River AI's River-1-Base through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request.",
+          "extracted_text_for_analysis": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and long documents. - Sparse mixture of experts: each layer routes a token to 16 of its 1,536 experts, and about 235B parameters sit in Engram lookup tables that improve recall with little added compute. - Compute-efficient training: River says it outperforms models trained with 2x to 10x more compute. - Open weights from a US lab: River AI developed the model in the United States and released the weights on Hugging Face. River-1-Base has no instruction tuning, so it continues the text you send rather than following instructions. Start a document or function and let the model finish it. It does not support tool calling, structured outputs, image input, or reasoning. Output stops at 16 tokens unless you set a maximum, and a stop sequence keeps it from running past the answer. Set providerOptions.river.logprobs to get token log probabilities. Use river/river-1-base as the model name: import { streamText } from 'ai'; const result = streamText({ model: 'river/river-1-base', prompt: 'The prime numbers below 20 are 2, 3, 5,',}); for await (const text of result.textStream) { process.stdout.write(text);} Try River-1-Base in the model playground. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+          "title_zh": "Vercel AI 发布开发者接口与平台能力",
+          "insight_zh": "它提供了观察 AI 产业链变化的一个窗口，尤其适合跟踪企业采用、开发者生态和商业化节奏。",
+          "key_points_zh": [
+            "主体是 Vercel AI，核心变化集中在开发者接口与平台能力。",
+            "原始链接已保留，当前页面只提供中文研究解读与必要证据摘录。",
+            "判断价值应放在真实部署、成本、可靠性和生态影响上，而不是只看发布措辞。",
+            "相关标签包括：developer、ai-sdk。"
+          ],
+          "background_zh": "这条内容来自 Vercel AI，归入“公司与产业”。中文页基于公开标题、摘要、元数据和可抽取正文生成，不绕过付费墙，也不把不可验证内容包装成事实。",
+          "impact_zh": "影响主要体现在产品路线、产业竞争、企业采用节奏和开发者生态预期上，需要结合后续真实发布和用户反馈继续观察。",
+          "terms_zh": [
+            {
+              "term": "SDK",
+              "explanation": "供开发者集成能力的软件开发工具包。"
+            }
+          ],
+          "evidence_zh": [
+            {
+              "label": "原始来源",
+              "text": "River-1-Base now available on AI Gateway",
+              "source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
+            },
+            {
+              "label": "公开摘要",
+              "text": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native",
+              "source_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
+            }
+          ],
+          "slug": "river-1-base-now-available-on-ai-gateway-be52d4d7",
+          "localized_url": "/zh/items/2027-01-02/river-1-base-now-available-on-ai-gateway-be52d4d7/",
+          "source_license_mode": "official_public",
+          "content_mode": "research_digest",
+          "full_text_zh": ""
+        }
+      ],
+      "failures": []
+    },
     {
       "date": "2027-01-01",
       "title_zh": "AI 新闻简报 · 2027-01-01",
